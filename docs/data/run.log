@@ -1,40 +1,40 @@
-2026-12-01 13:02:40,794 INFO ==== 酒條通 609 開始 ====
-2026-12-01 13:24:12,191 INFO 609 開了 150 頁，找到 697 件
-2026-12-01 13:24:12,278 INFO ==== 酒條通 609 結束：ok 697 筆，1291 秒 ====
-2026-12-01 13:24:12,278 INFO ==== iShopChangi 開始 ====
-2026-12-01 13:26:12,216 INFO ==== iShopChangi 結束：ok 1120 筆，120 秒 ====
-2026-12-01 13:26:12,216 INFO ==== DUTY ZERO 香港 開始 ====
-2026-12-01 13:26:35,019 INFO hk w.dutyzero.com.hk/showactivity/威士忌-11828：0 件
-2026-12-01 13:26:47,871 INFO hk w.dutyzero.com.hk/showactivity/中國酒-18566：3 件
-2026-12-01 13:27:00,597 INFO hk w.dutyzero.com.hk/showactivity/葡萄酒-22911：84 件
-2026-12-01 13:27:14,037 INFO hk w.dutyzero.com.hk/showactivity/威士忌-18623：0 件
-2026-12-01 13:27:26,778 INFO hk ww.dutyzero.com.hk/showactivity/干邑-23089：0 件
-2026-12-01 13:27:39,180 INFO hk utyzero.com.hk/showactivity/香檳-起泡酒-43795：26 件
-2026-12-01 13:27:51,551 INFO hk tyzero.com.hk/showactivity/氈酒-其他酒類-43797：0 件
-2026-12-01 13:28:03,531 INFO hk .dutyzero.com.hk/showactivity/優惠組合-58225：0 件
-2026-12-01 13:28:15,945 INFO hk dutyzero.com.hk/showactivity/葡萄酒香檳-58233：51 件
-2026-12-01 13:28:28,071 INFO hk .dutyzero.com.hk/showactivity/烈酒狂歡-58230：0 件
-2026-12-01 13:28:39,214 INFO hk .dutyzero.com.hk/showactivity/買一送一-58808：0 件
-2026-12-01 13:28:39,268 INFO hk 開了 11 個分類頁，共 78 件
-2026-12-01 13:28:39,281 INFO ==== DUTY ZERO 香港 結束：ok 78 筆，147 秒 ====
-2026-12-01 13:28:39,281 INFO ==== 買酒網 MY9 開始 ====
-2026-12-01 13:28:59,722 INFO ==== 買酒網 MY9 結束：ok 2479 筆，20 秒 ====
-2026-12-01 13:28:59,924 INFO 清理完成：保留 4943 筆，剔除 30 筆（無效品名、促銷公告、非酒類、重複）
-2026-12-01 13:28:59,997 INFO 共 4943 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
-2026-12-01 13:29:00,071 INFO 品質檢查 609：697 筆，嚴重問題 無
-2026-12-01 13:29:00,071 INFO 品質檢查 changi：1120 筆，嚴重問題 無
-2026-12-01 13:29:00,071 INFO 品質檢查 hk：77 筆，嚴重問題 無
-2026-12-01 13:29:00,071 INFO 品質檢查 9city：599 筆，嚴重問題 無
-2026-12-01 13:29:00,071 INFO 品質檢查 my9：2450 筆，嚴重問題 無
-2026-12-01 13:29:00,139 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
-2026-12-01 13:30:54,872 INFO Excel 縮圖 1483 / 1500
-2026-12-01 13:30:59,927 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
+2026-12-02 19:13:59,456 INFO ==== 酒條通 609 開始 ====
+2026-12-02 19:32:44,534 INFO 609 開了 150 頁，找到 698 件
+2026-12-02 19:32:44,622 INFO ==== 酒條通 609 結束：ok 698 筆，1125 秒 ====
+2026-12-02 19:32:44,622 INFO ==== iShopChangi 開始 ====
+2026-12-02 19:34:44,564 INFO ==== iShopChangi 結束：ok 1107 筆，120 秒 ====
+2026-12-02 19:34:44,565 INFO ==== DUTY ZERO 香港 開始 ====
+2026-12-02 19:35:04,736 INFO hk w.dutyzero.com.hk/showactivity/威士忌-11828：0 件
+2026-12-02 19:35:17,386 INFO hk w.dutyzero.com.hk/showactivity/中國酒-18566：3 件
+2026-12-02 19:35:29,994 INFO hk w.dutyzero.com.hk/showactivity/葡萄酒-22911：84 件
+2026-12-02 19:35:43,349 INFO hk w.dutyzero.com.hk/showactivity/威士忌-18623：0 件
+2026-12-02 19:35:55,573 INFO hk ww.dutyzero.com.hk/showactivity/干邑-23089：0 件
+2026-12-02 19:36:07,644 INFO hk utyzero.com.hk/showactivity/香檳-起泡酒-43795：26 件
+2026-12-02 19:36:19,765 INFO hk tyzero.com.hk/showactivity/氈酒-其他酒類-43797：0 件
+2026-12-02 19:36:30,739 INFO hk .dutyzero.com.hk/showactivity/優惠組合-58225：0 件
+2026-12-02 19:36:42,670 INFO hk dutyzero.com.hk/showactivity/葡萄酒香檳-58233：51 件
+2026-12-02 19:36:54,501 INFO hk .dutyzero.com.hk/showactivity/烈酒狂歡-58230：0 件
+2026-12-02 19:37:05,703 INFO hk .dutyzero.com.hk/showactivity/買一送一-58808：0 件
+2026-12-02 19:37:05,754 INFO hk 開了 11 個分類頁，共 77 件
+2026-12-02 19:37:05,767 INFO ==== DUTY ZERO 香港 結束：ok 77 筆，141 秒 ====
+2026-12-02 19:37:05,767 INFO ==== 買酒網 MY9 開始 ====
+2026-12-02 19:37:27,057 INFO ==== 買酒網 MY9 結束：ok 2478 筆，21 秒 ====
+2026-12-02 19:37:27,256 INFO 清理完成：保留 4929 筆，剔除 30 筆（無效品名、促銷公告、非酒類、重複）
+2026-12-02 19:37:27,331 INFO 共 4929 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
+2026-12-02 19:37:27,406 INFO 品質檢查 609：698 筆，嚴重問題 無
+2026-12-02 19:37:27,406 INFO 品質檢查 changi：1107 筆，嚴重問題 無
+2026-12-02 19:37:27,406 INFO 品質檢查 hk：76 筆，嚴重問題 無
+2026-12-02 19:37:27,406 INFO 品質檢查 9city：599 筆，嚴重問題 無
+2026-12-02 19:37:27,406 INFO 品質檢查 my9：2449 筆，嚴重問題 無
+2026-12-02 19:37:27,478 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
+2026-12-02 19:38:56,609 INFO Excel 縮圖 1484 / 1500
+2026-12-02 19:39:01,686 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
 
-=== 609（697 筆）===
-  [可疑] 品牌未轉成英文: 125 筆（18%）
+=== 609（698 筆）===
+  [可疑] 品牌未轉成英文: 124 筆（18%）
          諾蒂絲 | 諾蒂絲琴酒700ml | 700.0 | None | 999.0/None
          圖卡納 | 南非圖卡納白稍南白葡萄酒750ml | 750.0 | None | 699.0/None
-  [可疑] 沒有容量: 78 筆（11%）
+  [可疑] 沒有容量: 79 筆（11%）
          The Whistler | 吹哨者Amontillado雪莉桶羊年台灣限定版愛爾蘭威士忌 | None | None | 1374.0/1099.0
          Kentucky Owl | 肯塔基貓頭鷹Confiscated禁酒紀念波本威士忌 | None | None | 2499.0/1999.0
   [可疑] 沒有價格: 5 筆（1%）
@@ -46,14 +46,14 @@
   [可疑] 品牌全大寫: 1 筆（0%）
          JD&S | JD&S大豐收Greign20年單一穀物威士忌700ml | 700.0 | None | 874.0/699.0
 
-=== changi（1120 筆）===
+=== changi（1107 筆）===
   [可疑] 沒有容量: 5 筆（0%）
          Ca Del Bosco Srl | CUVE'E PRESTIGE EXTRA BRUT EDIZIONE 44 | None | None | 50.0/None
          The Dalmore | The Dalmore Portfolio Series No.1 Bordeaux Wine Cask Fi | None | None | 839.0/None
   [可疑] 品牌含數字: 1 筆（0%）
          23rd Street Distillery | TWENTY THIRD STREET MULBERRY GIN 700ML | 700.0 | None | 48.0/None
 
-=== hk（77 筆）===
+=== hk（76 筆）===
   [可疑] 沒有圖片: 1 筆（1%）
          Cloudy Bay | Cloudy Bay 雲霧之灣 長相思白葡萄酒 750毫升 l Cloudy Bay Sauvignon Bl | 750.0 | None | 260.0/None
   [可疑] 沒有容量: 1 筆（1%）
@@ -72,7 +72,7 @@
   [可疑] 品牌含數字: 1 筆（0%）
          1792 小批次 | 1792 小批次 波本威士忌 | 700.0 | 46.85 | 1180.0/1047.0
 
-=== my9（2450 筆）===
+=== my9（2449 筆）===
   [可疑] 品牌未轉成英文: 186 筆（8%）
          天上夢幻 | 天上夢幻 小雪人濁酒 *季節限定 | 720.0 | None | 1080.0/800.0
          白真弓 | 白真弓 羊年干支 純米吟釀 | 720.0 | None | 1500.0/1280.0
