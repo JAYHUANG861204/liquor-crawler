@@ -1,8 +1,8 @@
 """香港 DUTY ZERO by cdf (https://www.dutyzero.com.hk/) — 香港機場免稅店的網上商店。
 
 （原本的 hkairportshop.com 有阿里雲滑塊驗證，改抓這個網站。）
-做法：從首頁找出各酒類分類頁（/showactivity/威士忌-11828 這種），
-用瀏覽器逐頁打開、捲到底，抓商品卡。卡片上依序是：品牌 / 品名 / SALE / HK$ 價格 / 原價。
+做法：從首頁選單找出各酒類分類頁（/showactivity/威士忌-11828 這種），
+用瀏覽器逐頁打開、捲到底，抓商品卡；分類頁只放精選商品，所以再逛分類頁上連到的品牌頁（/brand/…）。卡片上依序是：品牌 / 品名 / SALE / HK$ 價格 / 原價。
 """
 from __future__ import annotations
 
@@ -27,7 +27,12 @@ MENU_TEXT = re.compile(r"^(中國酒|葡萄酒|威士忌|干邑|白蘭地|香檳
 JS_MENU = """(pat) => [...document.querySelectorAll('a[href]')]
   .filter(a => new RegExp(pat).test((a.innerText || '').trim()))
   .map(a => [(a.innerText || '').trim(), a.href.split('#')[0]])"""
-MAX_PAGES = 120
+MAX_PAGES = 300
+# 分類頁上只放「精選品牌」的幾件商品，完整商品在各品牌頁（/brand/Moutai-27173），所以也要逛品牌頁
+BRAND_RE = r"dutyzero\.com\.hk/brand/"
+JS_BRANDS = """(pat) => [...document.querySelectorAll('a[href]')]
+  .filter(a => new RegExp(pat).test(a.href))
+  .map(a => [(a.innerText || '').trim(), a.href.split('#')[0].split('?')[0]])"""
 
 JS_LINKS = """(pat) => [...new Set([...document.querySelectorAll('a[href]')]
   .map(a => a.href.split('#')[0]).filter(h => new RegExp(pat).test(h)))]"""
@@ -70,6 +75,17 @@ def crawl(limit: int | None = None) -> list[Product]:
                     if same and x not in seen and x not in queue and re.search(r"page|pageNo|p=", x, re.I):
                         queue.append(x)
                 log.info("hk %s：%d 件", unquote(u)[-40:], len(found))
+                # 只從酒類分類頁收品牌頁連結（品牌頁上的推薦品牌可能跑到食品去）
+                if "/showactivity/" in u:
+                    new = 0
+                    for t, b in page.evaluate(JS_BRANDS, BRAND_RE):
+                        if SKIP_CATEGORY.search(t) or SKIP_CATEGORY.search(unquote(b)):
+                            continue
+                        if b not in seen and b not in queue:
+                            queue.append(b)
+                            new += 1
+                    if new:
+                        log.info("hk   這頁新增 %d 個品牌頁", new)
                 # 記下這頁上各種連結的格式（例如品牌頁），之後判斷要不要往下抓
                 try:
                     pats = page.evaluate("""() => { const c = {}; for (const a of document.querySelectorAll('a[href]')) {
@@ -87,7 +103,8 @@ def crawl(limit: int | None = None) -> list[Product]:
                 log.warning("hk 頁面失敗 %s: %s", u, e)
             if limit and len(cards) >= limit:
                 break
-    log.info("hk 開了 %d 個分類頁，共 %d 件", len(seen), len(cards))
+    log.info("hk 開了 %d 頁（分類 %d、品牌 %d），共 %d 件", len(seen),
+             sum("/brand/" not in x for x in seen), sum("/brand/" in x for x in seen), len(cards))
     out = [parse_card(c) for c in cards.values()]
     return [p for p in out if p.name][: limit or None]
 
