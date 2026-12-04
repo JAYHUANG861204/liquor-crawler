@@ -1,55 +1,80 @@
-2026-12-04 15:50:17,391 INFO ==== 夏朵 Chateaux 開始 ====
-2026-12-04 15:51:23,068 INFO 夏朵 開了 36 個列表頁，找到 11807 個商品
-2026-12-04 15:51:23,135 INFO 夏朵 這次打開 2000 個商品頁（其餘沿用上次）
-2026-12-04 15:53:40,890 INFO 夏朵 商品頁進度 100 / 2000
-2026-12-04 15:56:01,382 INFO 夏朵 商品頁進度 200 / 2000
-2026-12-04 15:58:25,049 INFO 夏朵 商品頁進度 300 / 2000
-2026-12-04 16:00:41,104 INFO 夏朵 商品頁進度 400 / 2000
-2026-12-04 16:02:59,954 INFO 夏朵 商品頁進度 500 / 2000
-2026-12-04 16:05:15,958 INFO 夏朵 商品頁進度 600 / 2000
-2026-12-04 16:07:32,130 INFO 夏朵 商品頁進度 700 / 2000
-2026-12-04 16:09:53,468 INFO 夏朵 商品頁進度 800 / 2000
-2026-12-04 16:12:10,913 INFO 夏朵 商品頁進度 900 / 2000
-2026-12-04 16:14:32,848 INFO 夏朵 商品頁進度 1000 / 2000
-2026-12-04 16:16:45,892 INFO 夏朵 商品頁進度 1100 / 2000
-2026-12-04 16:19:04,682 INFO 夏朵 商品頁進度 1200 / 2000
-2026-12-04 16:21:19,215 INFO 夏朵 商品頁進度 1300 / 2000
-2026-12-04 16:23:40,793 INFO 夏朵 商品頁進度 1400 / 2000
-2026-12-04 16:25:55,042 INFO 夏朵 商品頁進度 1500 / 2000
-2026-12-04 16:28:17,763 INFO 夏朵 商品頁進度 1600 / 2000
-2026-12-04 16:30:39,639 INFO 夏朵 商品頁進度 1700 / 2000
-2026-12-04 16:33:06,086 INFO 夏朵 商品頁進度 1800 / 2000
-2026-12-04 16:35:29,138 INFO 夏朵 商品頁進度 1900 / 2000
-2026-12-04 16:37:46,417 INFO 夏朵 商品頁進度 2000 / 2000
-2026-12-04 16:37:48,107 INFO ==== 夏朵 Chateaux 結束：ok 11685 筆，2851 秒 ====
-2026-12-04 16:37:48,108 INFO ==== wine0222 開始 ====
-2026-12-04 16:37:52,402 INFO wine0222 找到 15 個酒類分類
-2026-12-04 16:39:45,467 INFO wine0222 找到 536 個品牌頁
-2026-12-04 16:58:07,850 INFO wine0222 找到 2914 個商品
-2026-12-04 16:58:07,900 INFO wine0222 這次打開 800 個商品頁（其餘沿用上次）
-2026-12-04 17:01:17,388 INFO wine0222 商品頁進度 100 / 800
-2026-12-04 17:04:34,145 INFO wine0222 商品頁進度 200 / 800
-2026-12-04 17:07:44,414 INFO wine0222 商品頁進度 300 / 800
-2026-12-04 17:11:00,911 INFO wine0222 商品頁進度 400 / 800
-2026-12-04 17:14:20,870 INFO wine0222 商品頁進度 500 / 800
-2026-12-04 17:17:37,732 INFO wine0222 商品頁進度 600 / 800
-2026-12-04 17:20:51,300 INFO wine0222 商品頁進度 700 / 800
-2026-12-04 17:24:07,744 INFO wine0222 商品頁進度 800 / 800
-2026-12-04 17:24:09,698 INFO ==== wine0222 結束：ok 2914 筆，2782 秒 ====
-2026-12-04 17:24:10,230 INFO 清理完成：保留 18039 筆，剔除 1656 筆（無效品名、促銷公告、非酒類、重複）
-2026-12-04 17:24:10,362 INFO 共 18039 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
-2026-12-04 17:24:10,514 INFO 品質檢查 609：698 筆，嚴重問題 無
-2026-12-04 17:24:10,514 INFO 品質檢查 changi：1113 筆，嚴重問題 無
-2026-12-04 17:24:10,514 INFO 品質檢查 hk：235 筆，嚴重問題 無
-2026-12-04 17:24:10,514 INFO 品質檢查 9city：599 筆，嚴重問題 無
-2026-12-04 17:24:10,515 INFO 品質檢查 my9：2451 筆，嚴重問題 無
-2026-12-04 17:24:10,515 INFO 品質檢查 chateaux：10029 筆，嚴重問題 無
-2026-12-04 17:24:10,515 INFO 品質檢查 wine0222：2914 筆，嚴重問題 無
-2026-12-04 17:24:10,624 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
-2026-12-04 17:25:55,742 INFO Excel 縮圖 1487 / 1500
-2026-12-04 17:26:05,368 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
+2026-12-04 17:28:27,459 INFO ==== DUTY ZERO 香港 開始 ====
+2026-12-04 17:28:35,786 INFO hk 選單分類：中國酒、葡萄酒、威士忌、干邑、香檳/起泡酒、氈酒/其他酒類、中國酒、葡萄酒、威士忌、干邑、香檳/起泡酒、氈酒/其他酒類
+2026-12-04 17:28:48,683 INFO hk w.dutyzero.com.hk/showactivity/中國酒-18566：32 件
+2026-12-04 17:28:48,684 INFO hk   這頁新增 7 個品牌頁
+2026-12-04 17:29:02,262 INFO hk w.dutyzero.com.hk/showactivity/葡萄酒-22911：84 件
+2026-12-04 17:29:02,263 INFO hk   這頁新增 12 個品牌頁
+2026-12-04 17:29:15,621 INFO hk w.dutyzero.com.hk/showactivity/威士忌-18623：44 件
+2026-12-04 17:29:15,622 INFO hk   這頁新增 11 個品牌頁
+2026-12-04 17:29:27,656 INFO hk ww.dutyzero.com.hk/showactivity/干邑-23089：29 件
+2026-12-04 17:29:27,657 INFO hk   這頁新增 3 個品牌頁
+2026-12-04 17:29:39,800 INFO hk utyzero.com.hk/showactivity/香檳-起泡酒-43795：26 件
+2026-12-04 17:29:39,801 INFO hk   這頁新增 4 個品牌頁
+2026-12-04 17:29:51,897 INFO hk tyzero.com.hk/showactivity/氈酒-其他酒類-43797：28 件
+2026-12-04 17:29:51,898 INFO hk   這頁新增 5 個品牌頁
+2026-12-04 17:30:04,002 INFO hk w.dutyzero.com.hk/showactivity/威士忌-11828：26 件
+2026-12-04 17:30:14,831 INFO hk .dutyzero.com.hk/showactivity/優惠組合-58225：6 件
+2026-12-04 17:30:26,848 INFO hk dutyzero.com.hk/showactivity/葡萄酒香檳-58233：51 件
+2026-12-04 17:30:38,728 INFO hk .dutyzero.com.hk/showactivity/烈酒狂歡-58230：25 件
+2026-12-04 17:30:49,579 INFO hk .dutyzero.com.hk/showactivity/買一送一-58808：12 件
+2026-12-04 17:31:00,010 INFO hk //www.dutyzero.com.hk/brand/Moutai-27173：2 件
+2026-12-04 17:31:10,525 INFO hk tyzero.com.hk/brand/Shui-Jing-Fang-28090：2 件
+2026-12-04 17:31:21,275 INFO hk .dutyzero.com.hk/brand/Wu-Liang-Ye-27174：3 件
+2026-12-04 17:31:31,913 INFO hk zero.com.hk/brand/Lu-zhou-Lao-jiao-28043：2 件
+2026-12-04 17:31:42,566 INFO hk /www.dutyzero.com.hk/brand/Fen-Jiu-28001：1 件
+2026-12-04 17:31:53,431 INFO hk /www.dutyzero.com.hk/brand/Yang-He-28047：7 件
+2026-12-04 17:32:04,126 INFO hk www.dutyzero.com.hk/brand/Lang-Jiu-28042：2 件
+2026-12-04 17:32:15,917 INFO hk www.dutyzero.com.hk/brand/Penfolds-14303：40 件
+2026-12-04 17:32:26,605 INFO hk s://www.dutyzero.com.hk/brand/Masi-30942：10 件
+2026-12-04 17:32:37,243 INFO hk w.dutyzero.com.hk/brand/Cloudy-Bay-27959：8 件
+2026-12-04 17:32:47,937 INFO hk www.dutyzero.com.hk/brand/Paul-Mas-11292：6 件
+2026-12-04 17:32:58,835 INFO hk dutyzero.com.hk/brand/Louis-Latour-27926：6 件
+2026-12-04 17:33:09,540 INFO hk //www.dutyzero.com.hk/brand/Torres-27944：6 件
+2026-12-04 17:33:20,518 INFO hk com.hk/brand/DBR-Rothschild-Lafite-28019：6 件
+2026-12-04 17:33:31,037 INFO hk dutyzero.com.hk/brand/Amuse-Bouche-30884：6 件
+2026-12-04 17:33:41,950 INFO hk w.dutyzero.com.hk/brand/Wolf-Blass-27208：4 件
+2026-12-04 17:33:52,816 INFO hk om.hk/brand/Maison-de-Grand-Esprit-27941：4 件
+2026-12-04 17:34:03,781 INFO hk dutyzero.com.hk/brand/Pascual-Toso-31014：1 件
+2026-12-04 17:34:14,364 INFO hk .dutyzero.com.hk/brand/PEOS-ESTATE-31568：1 件
+2026-12-04 17:34:25,425 INFO hk utyzero.com.hk/brand/The-Singleton-30932：6 件
+2026-12-04 17:34:36,238 INFO hk dutyzero.com.hk/brand/The-Macallan-27936：5 件
+2026-12-04 17:34:47,505 INFO hk dutyzero.com.hk/brand/The-Balvenie-27998：5 件
+2026-12-04 17:34:57,961 INFO hk utyzero.com.hk/brand/Highland-Park-28016：5 件
+2026-12-04 17:35:09,308 INFO hk utyzero.com.hk/brand/Bruichladdich-30875：5 件
+2026-12-04 17:35:19,919 INFO hk //www.dutyzero.com.hk/brand/Matsui-30990：5 件
+2026-12-04 17:35:30,565 INFO hk dutyzero.com.hk/brand/Hunter-Laing-31298：5 件
+2026-12-04 17:35:41,003 INFO hk utyzero.com.hk/brand/Jack-Daniel's-11983：4 件
+2026-12-04 17:35:51,966 INFO hk .dutyzero.com.hk/brand/The-Dalmore-27446：3 件
+2026-12-04 17:36:02,576 INFO hk utyzero.com.hk/brand/The-Glenlivet-27938：1 件
+2026-12-04 17:36:13,043 INFO hk www.dutyzero.com.hk/brand/YAMAZAKI-31147：1 件
+2026-12-04 17:36:23,813 INFO hk /www.dutyzero.com.hk/brand/Martell-26391：3 件
+2026-12-04 17:36:34,379 INFO hk .dutyzero.com.hk/brand/Remy-Martin-27140：3 件
+2026-12-04 17:36:44,969 INFO hk www.dutyzero.com.hk/brand/Hennessy-26390：1 件
+2026-12-04 17:36:55,431 INFO hk tyzero.com.hk/brand/Moet-&-Chandon-27957：10 件
+2026-12-04 17:37:06,215 INFO hk utyzero.com.hk/brand/Perrier-Jouet-26678：8 件
+2026-12-04 17:37:17,361 INFO hk tyzero.com.hk/brand/Louis-Roederer-30883：8 件
+2026-12-04 17:37:27,892 INFO hk ero.com.hk/brand/Armand-de-Brignac-30958：4 件
+2026-12-04 17:37:39,766 INFO hk yzero.com.hk/brand/Bombay-Sapphire-31511：6 件
+2026-12-04 17:37:50,430 INFO hk /www.dutyzero.com.hk/brand/Bacardi-27977：6 件
+2026-12-04 17:38:00,897 INFO hk ww.dutyzero.com.hk/brand/Belvedere-27955：4 件
+2026-12-04 17:38:11,660 INFO hk dutyzero.com.hk/brand/Four-Pillars-31181：5 件
+2026-12-04 17:38:22,541 INFO hk dutyzero.com.hk/brand/Jagermeister-26910：1 件
+2026-12-04 17:38:22,587 INFO hk 開了 53 頁（分類 11、品牌 42），共 306 件
+2026-12-04 17:38:22,616 INFO ==== DUTY ZERO 香港 結束：ok 306 筆，595 秒 ====
+2026-12-04 17:38:23,072 INFO 清理完成：保留 18126 筆，剔除 1 筆（無效品名、促銷公告、非酒類、重複）
+2026-12-04 17:38:23,179 INFO 共 18126 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
+2026-12-04 17:38:23,304 INFO 品質檢查 609：697 筆，嚴重問題 無
+2026-12-04 17:38:23,304 INFO 品質檢查 changi：1114 筆，嚴重問題 無
+2026-12-04 17:38:23,304 INFO 品質檢查 hk：305 筆，嚴重問題 無
+2026-12-04 17:38:23,304 INFO 品質檢查 9city：599 筆，嚴重問題 無
+2026-12-04 17:38:23,304 INFO 品質檢查 my9：2468 筆，嚴重問題 無
+2026-12-04 17:38:23,304 INFO 品質檢查 chateaux：10029 筆，嚴重問題 無
+2026-12-04 17:38:23,304 INFO 品質檢查 wine0222：2914 筆，嚴重問題 無
+2026-12-04 17:38:23,420 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
+2026-12-04 17:39:51,568 INFO Excel 縮圖 1491 / 1500
+2026-12-04 17:39:59,650 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
 
-=== 609（698 筆）===
+=== 609（697 筆）===
   [可疑] 品牌未轉成英文: 124 筆（18%）
          諾蒂絲 | 諾蒂絲琴酒700ml | 700.0 | None | 999.0/None
          圖卡納 | 南非圖卡納白稍南白葡萄酒750ml | 750.0 | None | 699.0/None
@@ -65,19 +90,17 @@
   [可疑] 品牌全大寫: 1 筆（0%）
          JD&S | JD&S大豐收Greign20年單一穀物威士忌700ml | 700.0 | None | 874.0/699.0
 
-=== changi（1113 筆）===
+=== changi（1114 筆）===
   [可疑] 沒有容量: 5 筆（0%）
          Ca Del Bosco Srl | CUVE'E PRESTIGE EXTRA BRUT EDIZIONE 44 | None | None | 50.0/None
          The Dalmore | The Dalmore Portfolio Series No.1 Bordeaux Wine Cask Fi | None | None | 839.0/None
   [可疑] 品牌含數字: 1 筆（0%）
          23rd Street Distillery | TWENTY THIRD STREET MULBERRY GIN 700ML | 700.0 | None | 48.0/None
 
-=== hk（235 筆）===
+=== hk（305 筆）===
   [可疑] 沒有容量: 2 筆（1%）
          Tomintoul | Tomintoul 托明多 1998 初次波本桶單桶單一麥芽威士忌 桶號(18/439)-17 | Tomin | None | None | 3825.0/None
          Perrier-Jouët | Perrier Jouet 巴黎之花美麗時光香檳 - 香檳杯禮盒裝 | Perrier Jouet Belle | None | None | 1980.0/None
-  [可疑] 沒有圖片: 1 筆（0%）
-         Cloudy Bay | Cloudy Bay 雲霧之灣 長相思白葡萄酒 750毫升 l Cloudy Bay Sauvignon Bl | 750.0 | None | 260.0/None
 
 === 9city（599 筆）===
   [可疑] 品牌未轉成英文: 29 筆（5%）
@@ -90,7 +113,7 @@
          波爾多 | 波爾多 Bordeaux 半導體 紅酒櫃 JC-65BNW 28入 | None | None | 14800.0/14060.0
          CASO | CASO 德國 雙溫控紅酒櫃 SW-38 38入 | None | None | 35380.0/25800.0
 
-=== my9（2451 筆）===
+=== my9（2468 筆）===
   [可疑] 品牌未轉成英文: 186 筆（8%）
          天上夢幻 | 天上夢幻 小雪人濁酒 *季節限定 | 720.0 | None | 1080.0/800.0
          白真弓 | 白真弓 羊年干支 純米吟釀 | 720.0 | None | 1500.0/1280.0
@@ -111,22 +134,22 @@
          Fruko Schulz | 火焰艾碧斯 / Fruko Schulz Absinth Red | None | None | 1100.0/1030.0
 
 === chateaux（10029 筆）===
-  [可疑] 沒有圖片: 7035 筆（70%）
-         Lien | Lien 銀蜥蜴旗艦紅酒 2019 | None | None | 2200.0/None
-         銀面具 | Gran Reserva Cabernet Sauvignon 銀面具特選卡本內蘇維翁 2019 | None | None | 1300.0/None
-  [可疑] 沒有容量: 6979 筆（70%）
-         Lien | Lien 銀蜥蜴旗艦紅酒 2019 | None | None | 2200.0/None
-         銀面具 | Gran Reserva Cabernet Sauvignon 銀面具特選卡本內蘇維翁 2019 | None | None | 1300.0/None
-  [可疑] 沒有價格: 6967 筆（69%）
-         Bordeaux Collection | Bordeaux Collection 波爾多珍藏版(一套9瓶) | None | None | None/None
-         Bordeaux Collection | Bordeaux Collection 波爾多珍藏版(一套12瓶) | None | None | None/None
-  [可疑] 品牌長度異常: 227 筆（2%）
+  [可疑] 沒有圖片: 8729 筆（87%）
+         Lien | Lien 銀蜥蜴旗艦紅酒 2019 | None | None | None/None
+         銀面具 | Gran Reserva Cabernet Sauvignon 銀面具特選卡本內蘇維翁 2019 | None | None | None/None
+  [可疑] 沒有價格: 8709 筆（87%）
+         Lien | Lien 銀蜥蜴旗艦紅酒 2019 | None | None | None/None
+         銀面具 | Gran Reserva Cabernet Sauvignon 銀面具特選卡本內蘇維翁 2019 | None | None | None/None
+  [可疑] 沒有容量: 8708 筆（87%）
+         Lien | Lien 銀蜥蜴旗艦紅酒 2019 | None | None | None/None
+         銀面具 | Gran Reserva Cabernet Sauvignon 銀面具特選卡本內蘇維翁 2019 | None | None | None/None
+  [可疑] 品牌長度異常: 312 筆（3%）
          Châteauneuf-du-Pape Croix | Châteauneuf-du-Pape Croix de Bois 教皇新堡木十字園 | None | None | None/None
          Châteauneuf-du-Pape Croix | Châteauneuf-du-Pape Croix de Bois 教皇新堡木十字園 | None | None | None/None
-  [可疑] 品牌未轉成英文: 137 筆（1%）
-         銀面具 | Gran Reserva Cabernet Sauvignon 銀面具特選卡本內蘇維翁 2019 | None | None | 1300.0/None
+  [可疑] 品牌未轉成英文: 140 筆（1%）
+         銀面具 | Gran Reserva Cabernet Sauvignon 銀面具特選卡本內蘇維翁 2019 | None | None | None/None
          葛拉漢 | 30 Years Old Tawny Port 葛拉漢30年陳年波特 | None | None | None/None
-  [可疑] 品牌全大寫: 16 筆（0%）
+  [可疑] 品牌全大寫: 13 筆（0%）
          S.L.F | S.L.F Cote du Rhone Rouge 釀酒師精選隆河紅酒 | None | None | None/None
          JS-150 | JS-150 Pouilly Fumé La Demoiselle de Bourgeois 風土JS-150 | None | None | None/None
   [可疑] 品名只有品牌: 5 筆（0%）
@@ -139,7 +162,7 @@
   [可疑] 品牌未轉成英文: 147 筆（5%）
          大牛哥 | 大牛哥 精選卡密尼紅葡萄酒 750ml | 750.0 | 13.0 | 12.0/None
          泰國 | 泰國 滿月白葡萄汽泡酒 275ml | 275.0 | 2.0 | 24.0/None
-  [可疑] 沒有價格: 131 筆（4%）
+  [可疑] 沒有價格: 124 筆（4%）
          D | 吉亞尼 格力亞朶酒莊 酒莊精選 D3 蜜思嘉甜白酒 750ml | 750.0 | 3.0 | None/None
          D | 吉亞尼 格力亞朶酒莊 酒莊精選 D3 甜紅葡萄酒 750ml | 750.0 | 3.0 | None/None
   [可疑] 沒有容量: 30 筆（1%）
@@ -159,7 +182,5 @@
          D | 吉亞尼 格力亞朶酒莊 酒莊精選 D3 甜紅葡萄酒 750ml | 750.0 | 3.0 | None/None
   [可疑] 品名只有品牌: 1 筆（0%）
          多穗威士忌 | 多穗威士忌 | 700.0 | 40.0 | 1150.0/None
-  [可疑] 沒有圖片: 1 筆（0%）
-         高粱酒(組) | 八八坑道 經典迷你酒組 | 50.0 | None | 478.0/None
 
 嚴重問題合計：0 筆
