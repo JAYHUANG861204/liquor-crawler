@@ -33,7 +33,9 @@ def test_brands():
         ("The Glen Grant", ""): "Glen Grant", ("Ch. Lafite Rothschild", ""): "Château Lafite Rothschild",
         ("中野BC", "中野BC 綠茶梅酒"): "Nakano BC", (None, "天文台 The Observatory 20年 單一穀物"): "The Observatory",
         (None, "卡賽瑞 Marqués de Cáceres 西班牙 粉紅葡萄酒"): "Marqués de Cáceres", (None, "威斯德 Westward 單一麥芽"): "Westward",
-        (None, "極 CRAFT 蒔香琴酒"): "極", ("1792", ""): "1792", (None, "野格 迷你酒 / Jägermeister Mini Size"): "Jägermeister",
+        (None, "極 CRAFT 蒔香琴酒"): "極", (None, "10 Years Old Tawny Port 道斯10年陳年波特(盒裝)"): "Dow's",
+        (None, "Gran Reserva Cabernet Sauvignon 銀面具特選卡本內蘇維翁 2019"): "銀面具",
+        (None, "Léoville Las-Cases 拉斯卡斯堡 2018"): "Léoville Las-Cases", ("1792", ""): "1792", (None, "野格 迷你酒 / Jägermeister Mini Size"): "Jägermeister",
     }
     for (b, n), want in cases.items():
         assert brands.normalize(b, n) == want, (b, n, brands.normalize(b, n), want)
@@ -125,6 +127,8 @@ def test_chateaux():
     assert (p.name, p.brand, p.volume_ml, p.list_price, p.stock) == ("Lien銀蜥蜴旗艦紅酒 2019", "Maquis", 750, 2200, "有貨")
     p = c.build(items["13293"], None, None)            # 還沒打開商品頁：用列表上的資料
     assert (p.name, p.list_price, p.stock) == ("Léoville Las-Cases 2018", 8900, "有貨")
+    from crawler.sites.chateaux import split_link_text
+    assert split_link_text("Léoville Las-Cases 拉斯卡斯堡 2018 $8900 (庫存67)") == ("Léoville Las-Cases 拉斯卡斯堡 2018", 8900, "有貨")
     assert c.build(items["24499"], None, None).stock == "缺貨"
     old = {"brand": "Lanessan", "volume_ml": 750, "image": "x.jpg", "list_price": 1}
     p = c.build(items["13293"], None, old)              # 沿用上次商品頁的廠牌、容量、圖片，價格用最新的

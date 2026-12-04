@@ -66,7 +66,7 @@ ZH_EN = {
     "孟買藍寶石": "Bombay Sapphire", "猴子47": "Monkey 47", "水井坊": "Shui Jing Fang", "洋河": "Yang He",
     "塔牌": "Tapai", "馬爹利": "Martell",
     # 日本梅酒 / 果實酒
-    "國盛": "Kunizakari", "蝶矢": "Choya", "中野BC": "Nakano BC", "大七": "Daishichi", "梅乃宿": "Umenoyado",
+    "國盛": "Kunizakari", "蝶矢": "Choya", "中野BC": "Nakano BC", "道斯": "Dow's", "歌雅": "Gaja", "大七": "Daishichi", "梅乃宿": "Umenoyado",
 }
 _ZH_SORTED = sorted(ZH_EN, key=len, reverse=True)
 
@@ -95,7 +95,10 @@ UNITS = re.compile(r"^(ml|cl|l|abv|vol|yo|years?|x)$", re.I)
 # 英文描述字，不能單獨當品牌（品名「極 CRAFT 琴酒」的 CRAFT 不是品牌）
 GENERIC_EN = re.compile(r"^(craft|gin|whisky|whiskey|vodka|rum|single|malt|reserve|select|selection|limited|edition|"
                         r"special|original|classic|premium|blend|blended|cask|sherry|port|gift|box|set|new|old|"
-                        r"red|white|rose|rosé|brut|dry|extra|grand|cru|vintage|xo|vsop|vs|no|batch|small)$", re.I)
+                        r"red|white|rose|rosé|brut|dry|extra|grand|cru|vintage|xo|vsop|vs|no|batch|small|years?|old|aged|"
+                        r"gran|reserva|riserva|tawny|ruby|late|harvest|blanc|noir|rouge|cabernet|sauvignon|merlot|chardonnay|pinot|"
+                        r"syrah|shiraz|grenache|riesling|malbec|zinfandel|tempranillo|sangiovese|nebbiolo|franc|"
+                        r"bordeaux|bourgogne|champagne|cuvee|cuvée|brut|blend)$", re.I)
 _DESCRIPTOR = re.compile(r"極品|極上|特選|莊園|系列|限定|限量|珍藏|典藏|原酒|單桶|雙桶|酒莊|蒸餾所|酒廠|紅牌|白牌|黑牌|調和|單一|純麥|麥芽|年|週年|版")
 
 
@@ -110,9 +113,12 @@ def _english_brand(text: str) -> str:
             return b
     # 品名像「AS WE GET IT高地雪莉桶…」：英文片語後面直接接中文，整段（4 個字內、不含數字）就是品牌
     m = re.match(r"^([A-Za-zÀ-ÿ'’&.\- ]{2,40}?)\s*[\u3400-\u9fff]", text.strip())
-    if m and not re.search(r"\d", m.group(1)) and 1 <= len(m.group(1).split()) <= 4:
+    if m and not re.search(r"\d", m.group(1)) and 1 <= len(m.group(1).split()) <= 4 \
+            and not GENERIC_EN.match(m.group(1).split()[0]):
         return m.group(1).strip()
-    words = re.sub(r"\d+$", "", en).split()
+    words = [w for w in re.sub(r"\d+$", "", en).split()]
+    while words and (GENERIC_EN.match(words[0]) or re.fullmatch(r"\d+", words[0])):
+        words = words[1:]           # 「10 Years Old Tawny Port」開頭的描述字不是品牌
     if not words:
         return ""
     if words[0].lower() == "the" and len(words) > 1:
@@ -206,7 +212,7 @@ def _normalize(brand: str | None, name: str = "") -> str:
         for b in _EN_MULTI_L:
             if low.startswith(b.lower()):
                 return b
-        if not UNITS.match(seg) and not GENERIC_EN.match(seg.split()[0] if len(seg.split()) == 1 else "x"):
+        if not UNITS.match(seg) and not GENERIC_EN.match(seg.split()[0]):
             return _fix_case(seg)
     head = _chinese_head(name)
     if head:
@@ -214,6 +220,12 @@ def _normalize(brand: str | None, name: str = "") -> str:
     en = _english_brand(name)
     if en:
         return _fix_case(en)
+    # 英文部分都是等級／品種（例如「Gran Reserva Cabernet Sauvignon 銀面具特選…」）：改用中文名稱
+    cjk = re.search(r"[\u3400-\u9fff][\u3400-\u9fff\w]*", name)
+    if cjk and not CJK.match(name[0]):
+        h = _chinese_head(cjk.group(0))
+        if h:
+            return h
     # 品名開頭就是酒類名稱（例如「梅酒王720ml」）：去掉容量和數字後的整段
     return re.split(r"\d|\s|（|\(", name)[0][:8] or name[:8]
 

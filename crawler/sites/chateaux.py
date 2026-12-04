@@ -25,7 +25,7 @@ DETAIL_RE = re.compile(r"products\.php\?type=detail&(?:amp;)?pro_id=(\d+)")
 LIST_RE = re.compile(r"products\.php\?(?!type=detail)[^\"'#\s]*(type_id|page|p)=[^\"'#\s]*")
 SKIP_LIST = re.compile(r"雪茄|cigar", re.I)
 MAX_LIST_PAGES = 400
-MAX_DETAILS = 1500          # 每天打開的商品頁數（輪流）
+MAX_DETAILS = 2000          # 每天打開的商品頁數（輪流；約 45 分鐘）
 BAD_NAME = re.compile(r"夏朵菸酒|股份有限公司|產品報價|產品介紹|首頁|more|詳細|^\$?[\d,]+$", re.I)
 
 
@@ -50,16 +50,33 @@ def parse_list(html: str, base: str):
         m = DETAIL_RE.search(href)
         if m:
             pid = m.group(1)
-            name = clean(a.get_text(" "))
-            row = clean(_row_of(a).get_text(" "))
-            cur = items.setdefault(pid, {"url": urljoin(base, href), "name": "", "row": ""})
+            raw = clean(a.get_text(" "))
+            name, price, stock = split_link_text(raw)
+            row = clean(_row_of(a).get_text(" "))[:1500]
+            cur = items.setdefault(pid, {"url": urljoin(base, href), "name": "", "row": "", "price": None, "stock": None})
             if name and not BAD_NAME.search(name) and len(name) > len(cur["name"]):
                 cur["name"] = name
-            if len(row) > len(cur["row"]) and len(row) < 400:
+            cur["price"] = cur.get("price") or price
+            cur["stock"] = cur.get("stock") or stock
+            if len(row) > len(cur["row"]):
                 cur["row"] = row
         elif LIST_RE.search(href) and not SKIP_LIST.search(a.get_text(" ")):
             lists.add(urljoin(base, href))
     return items, lists
+
+
+def split_link_text(raw: str):
+    """「Léoville Las-Cases 拉斯卡斯堡 2018 $8900 (庫存67)」→ (品名, 價格, 庫存)。"""
+    m = re.search(r"\s*\$\s*([\d,]{2,9})", raw)
+    price = to_num(m.group(1)) if m else None
+    name = raw[:m.start()].strip() if m else raw.strip()
+    stock = None
+    k = re.search(r"庫存\s*[:：]?\s*(\d+)", raw)
+    if k:
+        stock = "有貨" if int(k.group(1)) > 0 else "缺貨"
+    elif re.search(r"缺貨|售完|已售罄", raw):
+        stock = "缺貨"
+    return name, price, stock
 
 
 def _row_price_stock(row: str, name: str):
@@ -138,7 +155,13 @@ def build(it: dict, detail: dict | None, prev: dict | None) -> Product | None:
     name = it.get("name") or (detail or {}).get("name") or (prev or {}).get("name")
     if not name or BAD_NAME.search(name):
         return None
-    price, stock = _row_price_stock(it.get("row", ""), name)
+    price, stock = it.get("price"), it.get("stock")
+    if price is None:
+        # 分類頁是表格時，價格在同一列的其他格：取品名後面第一個 $ 金額
+        row = it.get("row", "")
+        i = row.find(name)
+        rp, rs = _row_price_stock(row[i + len(name):i + len(name) + 120] if i >= 0 else row[:200], "")
+        price, stock = rp, stock or rs
     d = detail or {}
     pv = prev or {}
     price = price or d.get("price") or pv.get("list_price")

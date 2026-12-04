@@ -63,6 +63,11 @@ def clean_product(p: dict) -> dict | None:
     """回傳清理後的商品；不該出現在比價表的回傳 None。"""
     p = dict(p)
     name = re.sub(r"\s+", " ", (p.get("name") or "")).strip()
+    # 去掉開頭的標點和「(箱購優惠)」這類促銷前綴
+    name = re.sub(r"^[.．·•\-–\s]+", "", name)
+    name = re.sub(r"^[（(【\[](箱購|限時|限量|特價|優惠|預購|新品)[^)）】\]]{0,8}[)）】\]]\s*", "", name)
+    if "$" in name and p.get("site") == "chateaux":
+        name = re.split(r"\s*\$\s*\d", name)[0].strip()
     if not name or GENERIC_NAME.match(name) or PRICE_NAME.match(name):
         name = name_from_image(p.get("image"))      # 卡片上沒品名時，改用圖片檔名
     # 沒有商品網址又沒有容量的，通常是活動橫幅（例如「9週年精選香檳」），不是商品
