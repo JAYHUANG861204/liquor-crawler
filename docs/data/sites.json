@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:02:20+08:00",
+ "updated": "2026-12-04T20:46:01+08:00",
  "sites": [
   {
    "id": "609",
@@ -31,11 +31,11 @@
    "home": "https://www.dutyzero.com.hk/",
    "currency": "HKD",
    "how": "瀏覽器抓分類頁（香港機場免稅店網店）",
-   "last_success": "2026-12-04T17:57:21+08:00",
-   "count": 233,
+   "last_success": "2026-12-04T18:06:45+08:00",
+   "count": 235,
    "status": "ok",
-   "message": "234 筆，148 秒",
-   "last_run": "2026-12-04T17:57:21+08:00"
+   "message": "236 筆，144 秒",
+   "last_run": "2026-12-04T18:06:45+08:00"
   },
   {
    "id": "9city",
@@ -78,12 +78,12 @@
    "name": "夏朵 Chateaux",
    "home": "https://www.chateaux.com.tw/",
    "currency": "TWD",
-   "how": "分類頁＋商品頁",
-   "last_success": "2026-12-04T16:33:22+08:00",
-   "count": 0,
-   "status": "error",
-   "message": "第一次試跑品名抓錯，已修正，等待重抓",
-   "last_run": "2026-12-04T16:33:22+08:00"
+   "how": "列表頁全部更新＋商品頁每天輪流 1500 個",
+   "last_success": "2026-12-04T18:06:45+08:00",
+   "count": 10029,
+   "status": "ok",
+   "message": "11685 筆，2163 秒",
+   "last_run": "2026-12-04T18:06:45+08:00"
   },
   {
    "id": "wine0222",
@@ -91,11 +91,11 @@
    "home": "https://www.wine0222.com/",
    "currency": "TWD",
    "how": "品牌頁＋商品頁（價格僅供參考）",
-   "last_success": "2026-12-04T16:33:22+08:00",
-   "count": 0,
-   "status": "error",
-   "message": "第一次試跑品名抓錯，已修正，等待重抓",
-   "last_run": "2026-12-04T16:33:22+08:00"
+   "last_success": "2026-12-04T18:06:45+08:00",
+   "count": 2914,
+   "status": "ok",
+   "message": "2914 筆，7014 秒",
+   "last_run": "2026-12-04T18:06:45+08:00"
   },
   {
    "id": "cdf",
