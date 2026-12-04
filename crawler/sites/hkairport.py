@@ -70,6 +70,18 @@ def crawl(limit: int | None = None) -> list[Product]:
                     if same and x not in seen and x not in queue and re.search(r"page|pageNo|p=", x, re.I):
                         queue.append(x)
                 log.info("hk %s：%d 件", unquote(u)[-40:], len(found))
+                # 記下這頁上各種連結的格式（例如品牌頁），之後判斷要不要往下抓
+                try:
+                    pats = page.evaluate("""() => { const c = {}; for (const a of document.querySelectorAll('a[href]')) {
+                        const h = a.href.split('#')[0]; if (!h.includes('dutyzero.com.hk')) continue;
+                        const k = new URL(h).pathname.split('/').slice(0, 2).join('/');
+                        (c[k] = c[k] || []).length < 3 && c[k].push([(a.innerText || '').trim().slice(0, 20), h]); }
+                        return c; }""")
+                    from ..browser import SAMPLES
+                    if len(SAMPLES.setdefault("dutyzero links", [])) < 3:
+                        SAMPLES["dutyzero links"].append({"page": unquote(u), "patterns": pats})
+                except Exception:  # noqa: BLE001
+                    pass
                 page.close()
             except Exception as e:  # noqa: BLE001
                 log.warning("hk 頁面失敗 %s: %s", u, e)
