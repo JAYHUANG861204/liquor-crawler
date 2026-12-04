@@ -69,8 +69,8 @@
    "how": "網站地圖＋商品頁，每天輪流抓 1000 個",
    "last_success": null,
    "count": 0,
-   "status": "error",
-   "message": "RuntimeError: 讀不到 iCheers 網站地圖",
+   "status": "local-none",
+   "message": "網站擋 GitHub，改在自己電腦執行（run_windows.bat / 排程）",
    "last_run": "2026-12-04T16:33:22+08:00"
   },
   {
@@ -80,9 +80,9 @@
    "currency": "TWD",
    "how": "分類頁＋商品頁",
    "last_success": "2026-12-04T16:33:22+08:00",
-   "count": 3000,
-   "status": "ok",
-   "message": "3000 筆，4215 秒",
+   "count": 0,
+   "status": "error",
+   "message": "第一次試跑品名抓錯，已修正，等待重抓",
    "last_run": "2026-12-04T16:33:22+08:00"
   },
   {
@@ -92,9 +92,9 @@
    "currency": "TWD",
    "how": "品牌頁＋商品頁（價格僅供參考）",
    "last_success": "2026-12-04T16:33:22+08:00",
-   "count": 6,
-   "status": "ok",
-   "message": "6 筆，17 秒",
+   "count": 0,
+   "status": "error",
+   "message": "第一次試跑品名抓錯，已修正，等待重抓",
    "last_run": "2026-12-04T16:33:22+08:00"
   },
   {

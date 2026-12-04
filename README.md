@@ -13,8 +13,8 @@
 | 代號 | 網站 | 抓法 | 狀態 |
 |---|---|---|---|
 | `my9` | [買酒網 MY9](https://www.my9.com.tw/) | Shopify 公開 JSON | 穩定 |
-| `icheers` | [iCheers 愛酒窩](https://www.icheers.tw/) | 網站地圖＋商品頁，每天輪流抓 1000 個 | 新增 |
-| `chateaux` | [夏朵 Chateaux](https://www.chateaux.com.tw/) | 分類頁＋商品頁 | 新增 |
+| `icheers` | [iCheers 愛酒窩](https://www.icheers.tw/) | 網站地圖＋商品頁，每次輪流抓 1000 個 | **自己電腦跑**（網站擋 GitHub） |
+| `chateaux` | [夏朵 Chateaux](https://www.chateaux.com.tw/) | 列表頁每天全部更新價格庫存，商品頁每天輪流 1500 個 | 新增 |
 | `wine0222` | [wine0222](https://www.wine0222.com/) | 品牌頁＋商品頁（價格僅供參考、無庫存） | 新增 |
 | `9city` | [洋酒城 9city](https://www.9city.com.tw/) | 逐一抓商品頁 | **自己電腦跑**（網站擋 GitHub） |
 | `changi` | [iShopChangi](https://www.ishopchangi.com/en/category/wine-and-spirits) | 瀏覽器開分類頁、按 LOAD MORE | 需要觀察 |
@@ -124,7 +124,7 @@ GitHub 用 UTC 時間，台灣時間要減 8 小時，例如晚上 9 點 → `0 
 2. 把**金鑰**和**ZIP 下載方式**交給對方，請對方照上面「一～四」做。
 3. 金鑰外流時：到同一頁面把那組金鑰刪掉（Revoke），再產生新的。
 
-GitHub 上的每日排程（Actions）會繼續自動跑 609、Changi、DUTY ZERO、MY9；9city 需要在對方電腦用排程跑。
+GitHub 上的每日排程（Actions）會自動跑 609、Changi、DUTY ZERO、MY9、夏朵、wine0222；**9city 和 iCheers 會擋 GitHub，需要在對方電腦用排程跑**（選單「新增每日排程」選這兩站）。
 
 ---
 

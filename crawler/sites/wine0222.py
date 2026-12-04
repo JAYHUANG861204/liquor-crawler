@@ -20,7 +20,8 @@ from .. import brands
 SITE = "wine0222"
 BASE = "https://www.wine0222.com/"
 SKIP_CAT = re.compile(r"氣泡水|sparklingwater|無酒精|Non-Alcoholic|Merchandise|周邊", re.I)
-MAX_PAGES = 400
+MAX_PAGES = 600
+BAD_NAME = re.compile(r"^(產品介紹|商品介紹|產品資訊|首頁|special offer|限量特惠|買酒推薦.*)$", re.I)
 MAX_DETAILS = 3000
 
 
@@ -28,26 +29,42 @@ def _soup(s, url):
     return BeautifulSoup(get(s, url, retries=2).text, "html.parser")
 
 
-def brand_pages(s) -> dict[str, str]:
-    """{品牌頁網址: 品牌名稱}"""
-    out = {}
-    for n in range(1, 60):
-        url = f"{BASE}products_cata/all/{n}.htm"
+def _pages(s, first_url: str, max_pages: int = 30):
+    """依序打開 …/1.htm、…/2.htm …，直到沒有下一頁。"""
+    url, n = first_url, 0
+    while url and n < max_pages:
+        n += 1
         try:
             soup = _soup(s, url)
         except Exception as e:  # noqa: BLE001
-            log.warning("wine0222 品牌列表 %s 失敗：%s", url, e)
-            break
-        found = 0
+            log.warning("wine0222 頁面失敗 %s：%s", url, e)
+            return
+        yield url, soup
+        nxt = re.sub(r"/(\d+)\.htm$", lambda m: f"/{int(m.group(1)) + 1}.htm", url)
+        hrefs = {unquote(urljoin(url, a["href"])) for a in soup.find_all("a", href=True)}
+        url = nxt if unquote(nxt) in hrefs else None
+
+
+def brand_pages(s) -> dict[str, str]:
+    """{品牌頁網址: 品牌名稱}。結構：全部 → 酒類分類（products_cata）→ 品牌（products/分類_品牌）。"""
+    cats, out = [], {}
+    for url, soup in _pages(s, f"{BASE}products_cata/all/1.htm", 5):
         for a in soup.find_all("a", href=True):
             href = urljoin(url, a["href"])
-            if "/products/" in href and not SKIP_CAT.search(unquote(href)):
+            if "/products_cata/" in href and "/all/" not in href and not SKIP_CAT.search(unquote(href)):
                 key = re.sub(r"/\d+\.htm$", "/1.htm", href)
-                if key not in out:
-                    out[key] = clean(a.get_text(" ")) or (a.find("img") or {}).get("alt", "")
-                    found += 1
-        if not found:
-            break
+                if key not in cats:
+                    cats.append(key)
+    log.info("wine0222 找到 %d 個酒類分類", len(cats))
+    for cat in cats:
+        for url, soup in _pages(s, cat, 30):
+            for a in soup.find_all("a", href=True):
+                href = urljoin(url, a["href"])
+                if "/products/" in href and not SKIP_CAT.search(unquote(href)):
+                    key = re.sub(r"/\d+\.htm$", "/1.htm", href)
+                    name = clean(a.get_text(" ")) or ((a.find("img") or {}).get("alt") or "")
+                    if key not in out or (name and not out[key]):
+                        out[key] = name
     log.info("wine0222 找到 %d 個品牌頁", len(out))
     return out
 
@@ -111,9 +128,11 @@ def crawl(limit: int | None = None) -> list[Product]:
             og = soup.find("meta", attrs={"property": "og:image"})
             if og and og.get("content"):
                 c["img"] = abs_url(c["url"], og["content"])
-            h = soup.find(["h1", "h2", "h3"])
-            if h and clean(h.get_text()):
-                c["name"] = clean(h.get_text())
+            og_t = soup.find("meta", attrs={"property": "og:title"})
+            t = clean(og_t.get("content")) if og_t and og_t.get("content") else (clean(soup.title.get_text()) if soup.title else "")
+            t = re.split(r"\s*[|｜\-–]\s*(?:wine0222|酒|.*有限公司)", t)[0].strip()
+            if t and not BAD_NAME.search(t):
+                c["name"] = t
         except Exception as e:  # noqa: BLE001
             log.warning("wine0222 商品頁失敗 %s：%s", c["url"], e)
         sample(SITE, c["url"], detail or c["text"])
@@ -127,7 +146,7 @@ def parse(c: dict, detail: str) -> Product | None:
     text = c["text"]
     name = c.get("name") or re.split(r"優惠價|\$", text)[0].strip()
     name = re.sub(r"\s*(詢問商品|加入詢價|歡迎詢價).*$", "", name).strip()
-    if not name:
+    if not name or BAD_NAME.search(name):
         return None
     price = None
     for src in (detail, text):
@@ -150,6 +169,8 @@ def parse(c: dict, detail: str) -> Product | None:
         abv = float(m.group(1))
     # 品牌：品牌頁的名字，例如「美國勝駿馬酒廠 Sagamore」→ Sagamore
     bname = c.get("brand") or ""
+    if BAD_NAME.search(bname) or re.search(r"special offer|特惠|優惠|推薦", bname, re.I):
+        bname = ""
     return Product(
         site=SITE, brand=brands.normalize(bname or None, name), name=name,
         volume_ml=vol or parse_volume(name), abv=abv, list_price=lp, promo_price=pp,

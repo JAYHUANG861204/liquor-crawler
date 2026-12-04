@@ -17,7 +17,8 @@ from .common import parse_volume
 
 UNIT_OR_NUM = re.compile(r"^(\d+\s*)?(ml|cl|l|lt|ltr|abv|vol|yo|yrs?|years?|x|毫升|公升)$|^[\d\W_]+$", re.I)
 PROMO = re.compile(r"^[+\-–•]|折|滿\s*\d|贈|送|活動|優惠|特價|限時|指定產品|gift ?wrap|exclusive|buy \d|get \d|% off", re.I)
-GENERIC_NAME = re.compile(r"^(img|image|pic|photo|picture|product|thumb|商品|圖片|商品圖)[-_ ]?[\w-]*$", re.I)
+GENERIC_NAME = re.compile(r"^(img|image|pic|photo|picture|product|thumb|商品|圖片|商品圖)[-_ ]?[\w-]*$"
+                          r"|^(產品介紹|商品介紹|產品資訊|首頁|special offer|限量特惠)$|股份有限公司$", re.I)
 PROMO_NAME = re.compile(r"^[\-–•*]|滿\s*(HK\$|NT\$|\$)?\s*[\d,]+.{0,12}(送|贈|折)|即送|即贈|購買.{0,20}滿", re.I)
 NOT_LIQUOR = re.compile(r"開瓶器|酒杯|杯組|醒酒器|冰桶|酒架|禮袋|提袋|購物袋|紅櫻桃|糖漿|小菜|零食|雪茄剪|"
                         r"opener|decanter|corkscrew|wine glass|tumbler|ice bucket", re.I)
@@ -120,7 +121,12 @@ def clean_product(p: dict) -> dict | None:
 
 
 def clean_all(products: list[dict]) -> tuple[list[dict], int]:
-    out, dropped, seen = [], 0, set()
+    # 同一網站同一個品名出現 30 次以上，幾乎一定是抓到網頁標題（例如公司名稱），整批剔除
+    from collections import Counter
+    rep = Counter((p.get("site"), (p.get("name") or "").strip()) for p in products)
+    bad = {k for k, c in rep.items() if c >= 30}
+    products = [p for p in products if (p.get("site"), (p.get("name") or "").strip()) not in bad]
+    out, dropped, seen = [], sum(c for k, c in rep.items() if k in bad), set()
     for p in products:
         c = clean_product(p)
         key = (c["site"], c.get("url") or c["name"]) if c else None

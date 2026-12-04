@@ -1,18 +1,22 @@
 """夏朵菸酒 Chateaux (https://www.chateaux.com.tw/)
 
-做法：從首頁收集各分類頁（products.php?n=…&type_id=…&prolevel=…），
-分類頁和首頁上的商品連結（products.php?type=detail&pro_id=…）逐一打開。
-商品頁欄位：「廠牌 / Maquis」「容量 / 750ml」「含稅特惠價 / $2,200」「庫存 / OK 或數量」、商品圖。
-雪茄、酒櫃、酒杯等周邊（products2.php、雪茄分類）不抓。
+商品超過一萬個，所以分兩層：
+1. 列表頁（首頁 + 各分類頁）：每個商品連結的文字就是完整品名（含年份），同一列有價格和庫存
+   → 每次都全部更新，價格、庫存都是最新的
+2. 商品頁：補廠牌、容量、圖片 → 每天輪流打開 MAX_DETAILS 個，沒輪到的沿用上次抓到的內容
+雪茄等周邊不抓。
 """
 from __future__ import annotations
 
 import re
+import time
+from datetime import date
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
-from ..common import Product, session, get, parse_volume, parse_abv, to_num, clean, abs_url, log, sample
+from ..common import (Product, session, get, parse_volume, parse_abv, to_num, clean, abs_url, log, sample,
+                      previous_products, load_state, save_state)
 from .. import brands
 
 SITE = "chateaux"
@@ -20,26 +24,60 @@ BASE = "https://www.chateaux.com.tw/"
 DETAIL_RE = re.compile(r"products\.php\?type=detail&(?:amp;)?pro_id=(\d+)")
 LIST_RE = re.compile(r"products\.php\?(?!type=detail)[^\"'#\s]*(type_id|page|p)=[^\"'#\s]*")
 SKIP_LIST = re.compile(r"雪茄|cigar", re.I)
-MAX_LIST_PAGES = 300
-MAX_PRODUCTS = 3000
+MAX_LIST_PAGES = 400
+MAX_DETAILS = 1500          # 每天打開的商品頁數（輪流）
+BAD_NAME = re.compile(r"夏朵菸酒|股份有限公司|產品報價|產品介紹|首頁|more|詳細|^\$?[\d,]+$", re.I)
 
 
-def _links(html: str, base: str):
+def _row_of(a):
+    """商品連結所在的那一列（表格的 tr，或包住它的卡片）。"""
+    el = a
+    for _ in range(6):
+        if el.parent is None:
+            break
+        el = el.parent
+        if el.name in ("tr", "li") or (el.name == "div" and "$" in el.get_text()):
+            return el
+    return a.parent or a
+
+
+def parse_list(html: str, base: str):
+    """回傳 ({pro_id: 列表上的資料}, {分類頁網址})。"""
     soup = BeautifulSoup(html, "html.parser")
-    details, lists = {}, set()
+    items, lists = {}, set()
     for a in soup.find_all("a", href=True):
         href = a["href"].replace("&amp;", "&")
         m = DETAIL_RE.search(href)
         if m:
-            details[m.group(1)] = urljoin(base, href)
+            pid = m.group(1)
+            name = clean(a.get_text(" "))
+            row = clean(_row_of(a).get_text(" "))
+            cur = items.setdefault(pid, {"url": urljoin(base, href), "name": "", "row": ""})
+            if name and not BAD_NAME.search(name) and len(name) > len(cur["name"]):
+                cur["name"] = name
+            if len(row) > len(cur["row"]) and len(row) < 400:
+                cur["row"] = row
         elif LIST_RE.search(href) and not SKIP_LIST.search(a.get_text(" ")):
             lists.add(urljoin(base, href))
-    return details, lists
+    return items, lists
+
+
+def _row_price_stock(row: str, name: str):
+    rest = row.replace(name, " ") if name else row
+    prices = [to_num(x) for x in re.findall(r"\$\s*([\d,]{2,9})", rest)]
+    prices = [p for p in prices if p]
+    stock = None
+    nums = re.findall(r"(?<![\d$,])(\d{1,5})(?![\d,])", re.sub(r"\$\s*[\d,]+", " ", rest))
+    if re.search(r"\bOK\b", rest, re.I):
+        stock = "有貨"
+    elif nums:
+        stock = "有貨" if int(nums[-1]) > 0 else "缺貨"
+    return (max(prices) if prices else None), stock
 
 
 def crawl(limit: int | None = None) -> list[Product]:
     s = session()
-    details: dict[str, str] = {}
+    items: dict[str, dict] = {}
     queue, seen = [BASE], set()
     while queue and len(seen) < MAX_LIST_PAGES:
         u = queue.pop(0)
@@ -51,27 +89,69 @@ def crawl(limit: int | None = None) -> list[Product]:
         except Exception as e:  # noqa: BLE001
             log.warning("夏朵 列表頁失敗 %s：%s", u, e)
             continue
-        d, l = _links(html, u)
-        details.update(d)
-        queue += sorted(x for x in l if x not in seen and x not in queue)
-        if limit and len(details) >= limit:
-            break
-    log.info("夏朵 開了 %d 個列表頁，找到 %d 個商品", len(seen), len(details))
-    if not details:
+        found, lists = parse_list(html, u)
+        for pid, it in found.items():
+            cur = items.setdefault(pid, it)
+            if len(it["name"]) > len(cur["name"]):
+                cur["name"] = it["name"]
+            if len(it["row"]) > len(cur["row"]):
+                cur["row"] = it["row"]
+        queue += sorted(x for x in lists if x not in seen and x not in queue)
+    log.info("夏朵 開了 %d 個列表頁，找到 %d 個商品", len(seen), len(items))
+    if not items:
         raise RuntimeError("找不到任何商品連結")
-    out = []
-    todo = list(details.items())[: (limit or MAX_PRODUCTS)]
-    for i, (pid, url) in enumerate(todo, 1):
-        if i % 100 == 0:
-            log.info("夏朵 商品頁進度 %d / %d", i, len(todo))
-        try:
-            p = parse_product(get(s, url, retries=2).text, url)
-        except Exception as e:  # noqa: BLE001
-            log.warning("夏朵 商品頁失敗 %s：%s", url, e)
-            continue
+
+    # 上次商品頁抓到的廠牌 / 容量 / 圖片（沒輪到的商品沿用）
+    prev = {}
+    for p in previous_products(SITE):
+        m = DETAIL_RE.search(p.get("url") or "")
+        if m:
+            prev[m.group(1)] = p
+    state = load_state(SITE)
+    fetched = state.setdefault("fetched", {})
+    order = sorted(items, key=lambda pid: (pid in fetched, fetched.get(pid, ""), -int(pid)))
+    todo = set(order[: (limit or MAX_DETAILS)])
+    log.info("夏朵 這次打開 %d 個商品頁（其餘沿用上次）", len(todo))
+    today = date.today().isoformat()
+    out, n = [], 0
+    for pid, it in items.items():
+        if limit and len(out) >= limit:
+            break
+        detail = None
+        if pid in todo:
+            n += 1
+            if n % 100 == 0:
+                log.info("夏朵 商品頁進度 %d / %d", n, len(todo))
+            try:
+                detail = parse_detail(get(s, it["url"], retries=2).text, it["url"])
+                fetched[pid] = today
+            except Exception as e:  # noqa: BLE001
+                log.warning("夏朵 商品頁失敗 %s：%s", it["url"], e)
+        p = build(it, detail, prev.get(pid))
         if p:
             out.append(p)
+    save_state(SITE, state)
     return out
+
+
+def build(it: dict, detail: dict | None, prev: dict | None) -> Product | None:
+    name = it.get("name") or (detail or {}).get("name") or (prev or {}).get("name")
+    if not name or BAD_NAME.search(name):
+        return None
+    price, stock = _row_price_stock(it.get("row", ""), name)
+    d = detail or {}
+    pv = prev or {}
+    price = price or d.get("price") or pv.get("list_price")
+    stock = stock or d.get("stock") or pv.get("stock")
+    brand_field = d.get("brand") or None
+    brand = brands.normalize(brand_field, name) if brand_field else (pv.get("brand") or brands.normalize(None, name))
+    return Product(
+        site=SITE, brand=brand, name=name,
+        volume_ml=d.get("volume") or pv.get("volume_ml") or parse_volume(name),
+        abv=d.get("abv") or pv.get("abv"),
+        list_price=price, promo_price=None, currency="TWD", stock=stock,
+        image=d.get("image") or pv.get("image"), url=it["url"],
+    )
 
 
 def _field(flat: str, label: str) -> str:
@@ -80,36 +160,28 @@ def _field(flat: str, label: str) -> str:
     return m.group(1).strip() if m else ""
 
 
-def parse_product(html: str, url: str) -> Product | None:
+def parse_detail(html: str, url: str) -> dict:
     soup = BeautifulSoup(html, "html.parser")
     for t in soup(["script", "style", "noscript"]):
         t.decompose()
     flat = clean(soup.get_text(" "))
     sample(SITE, url, flat)
-    h = soup.find(["h1", "h2", "h3"], string=True)
-    og = soup.find("meta", attrs={"property": "og:title"})
-    name = clean(h.get_text()) if h else ""
-    if not name and og:
-        name = clean(og.get("content"))
-    if not name or len(name) < 2:
-        return None
-    brand_field = _field(flat, "廠牌")
-    vol = parse_volume(_field(flat, "容量")) or parse_volume(name)
+    name = ""
+    for h in soup.find_all(["h1", "h2", "h3", "h4"]):
+        t = clean(h.get_text(" "))
+        if t and not BAD_NAME.search(t) and len(t) >= 3:
+            name = t
+            break
     price = None
     m = re.search(r"(?:含稅)?特惠價\s*[/／:：]?\s*\$?\s*([\d,]{2,9})", flat)
     if m:
         price = to_num(m.group(1))
-    list_price = None
-    m = re.search(r"(?:建議售價|原價|定價|市價)\s*[/／:：]?\s*\$?\s*([\d,]{2,9})", flat)
-    if m:
-        list_price = to_num(m.group(1))
-    lp, pp = (list_price, price) if (list_price and price and price < list_price) else (price or list_price, None)
     st = _field(flat, "庫存")
     if re.fullmatch(r"\d+", st or ""):
         stock = "有貨" if int(st) > 0 else "缺貨"
     elif re.search(r"OK|有", st or "", re.I):
         stock = "有貨"
-    elif re.search(r"缺|無|售完|0", st or ""):
+    elif re.search(r"缺|無|售完", st or ""):
         stock = "缺貨"
     else:
         stock = None
@@ -121,8 +193,5 @@ def parse_product(html: str, url: str) -> Product | None:
         if re.search(r"(^|/)chateaux/|/upload|/product", src, re.I):
             img = abs_url(url, src.replace(" ", "%20"))
             break
-    return Product(
-        site=SITE, brand=brands.normalize(brand_field or None, name), name=name,
-        volume_ml=vol, abv=parse_abv(_field(flat, "酒精") or name),
-        list_price=lp, promo_price=pp, currency="TWD", stock=stock, image=img, url=url,
-    )
+    return {"name": name, "brand": _field(flat, "廠牌"), "volume": parse_volume(_field(flat, "容量")),
+            "abv": parse_abv(_field(flat, "酒精")), "price": price, "stock": stock, "image": img}

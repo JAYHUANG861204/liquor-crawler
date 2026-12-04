@@ -107,14 +107,43 @@ def test_icheers():
     assert [x[0] for x in icheers.pick(urls, state, 4)] == ["2", "3", "4", "1"]   # 沒抓過 → 有更新 → 最久沒抓
 
 
+CHATEAUX_LIST = """<html><body><h1>夏朵菸酒股份有限公司</h1><table>
+<tr><td><a href="products.php?type=detail&amp;pro_id=13293">Léoville Las-Cases 2018</a></td><td>$8,900</td><td>67</td></tr>
+<tr><td><a href="products.php?type=detail&amp;pro_id=24499">La Mission Haut Brion 2018</a></td><td>$15,700</td><td>0</td></tr>
+<tr><td><a href="products.php?type=detail&amp;pro_id=30665">Lien銀蜥蜴旗艦紅酒 2019</a></td><td>$2,200</td><td>OK</td></tr>
+</table><a href="products.php?n=7&type_id=8&prolevel=6">烈酒</a><a href="products.php?n=9&type_id=12&prolevel=1">雪茄</a></body></html>"""
+
+
 def test_chateaux():
-    from crawler.sites import chateaux
-    p = chateaux.parse_product(CHATEAUX, "https://www.chateaux.com.tw/products.php?type=detail&pro_id=30665")
-    assert (p.brand, p.volume_ml, p.list_price, p.promo_price, p.stock) == ("Maquis", 750, 2200, None, "有貨")
-    assert p.image == "https://www.chateaux.com.tw/chateaux/Maquis%20lien.png"
-    d, l = chateaux._links('<a href="products.php?type=detail&amp;pro_id=13293">x</a><a href="products.php?n=7&type_id=8&prolevel=6">烈酒</a>'
-                           '<a href="products.php?n=9&type_id=12&prolevel=1">雪茄</a>', chateaux.BASE)
-    assert list(d) == ["13293"] and len(l) == 1
+    from crawler.sites import chateaux as c
+    items, lists = c.parse_list(CHATEAUX_LIST, c.BASE)
+    assert sorted(items) == ["13293", "24499", "30665"] and len(lists) == 1
+    d = c.parse_detail("<html><body><h2>夏朵菸酒股份有限公司</h2>" + CHATEAUX.split("<body>")[1], c.BASE)
+    assert (d["brand"], d["volume"], d["price"], d["stock"]) == ("Maquis", 750, 2200, "有貨")
+    assert d["image"] == "https://www.chateaux.com.tw/chateaux/Maquis%20lien.png"
+    p = c.build(items["30665"], d, None)
+    assert (p.name, p.brand, p.volume_ml, p.list_price, p.stock) == ("Lien銀蜥蜴旗艦紅酒 2019", "Maquis", 750, 2200, "有貨")
+    p = c.build(items["13293"], None, None)            # 還沒打開商品頁：用列表上的資料
+    assert (p.name, p.list_price, p.stock) == ("Léoville Las-Cases 2018", 8900, "有貨")
+    assert c.build(items["24499"], None, None).stock == "缺貨"
+    old = {"brand": "Lanessan", "volume_ml": 750, "image": "x.jpg", "list_price": 1}
+    p = c.build(items["13293"], None, old)              # 沿用上次商品頁的廠牌、容量、圖片，價格用最新的
+    assert (p.brand, p.volume_ml, p.image, p.list_price) == ("Lanessan", 750, "x.jpg", 8900)
+
+
+def test_wine0222_structure():
+    from crawler.sites import wine0222 as w
+    pages = {
+        w.BASE + "products_cata/all/1.htm": '<a href="/products_cata/威士忌Whisky/1.htm">威士忌</a><a href="/products/買酒推薦-酒優惠/1.htm">特惠</a>'
+                                           '<a href="/products_cata/氣泡水sparklingwater/1.htm">氣泡水</a>',
+        w.BASE + "products_cata/威士忌Whisky/1.htm": '<a href="/products/威士忌Whisky_哈德森/1.htm">哈德森 Hudson</a><a href="/products_cata/威士忌Whisky/2.htm">2</a>',
+        w.BASE + "products_cata/威士忌Whisky/2.htm": '<a href="/products/威士忌Whisky_美國勝駿馬酒廠Sagamore/1.htm">美國勝駿馬酒廠 Sagamore</a>',
+    }
+    from bs4 import BeautifulSoup
+    from urllib.parse import unquote
+    w._soup = lambda s, url: BeautifulSoup(pages.get(unquote(url), ""), "html.parser")
+    b = w.brand_pages(None)
+    assert sorted(b.values()) == ["哈德森 Hudson", "美國勝駿馬酒廠 Sagamore"], b
 
 
 def test_wine0222():
@@ -123,6 +152,8 @@ def test_wine0222():
          "img": "https://www.wine0222.com//upload/t_x.png", "brand": "美國勝駿馬酒廠 Sagamore"}
     p = wine0222.parse(c, W0222_DETAIL)
     assert (p.brand, p.volume_ml, p.abv, p.list_price, p.promo_price) == ("Sagamore", 750, 12.5, 850, None)
+
+
 
 
 if __name__ == "__main__":  # noqa

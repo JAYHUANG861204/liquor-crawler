@@ -44,7 +44,7 @@ def problems(p: dict) -> list[tuple[str, str]]:
         if b.isupper() and len(b) > 3:
             out.append(("warn", "品牌全大寫"))
     # 品名
-    if not n or GENERIC_NAME.match(n) or re.match(r"^(建議價|建議售價|會員價|售價|特價|優惠價|價格|NT\$|S\$|HK\$)\s*[:：]?\s*(NT\$|\$)?\s*[\d,]", n):
+    if not n or GENERIC_NAME.match(n) or re.search(r"^(產品介紹|商品介紹|special offer)$|股份有限公司$", n, re.I) or re.match(r"^(建議價|建議售價|會員價|售價|特價|優惠價|價格|NT\$|S\$|HK\$)\s*[:：]?\s*(NT\$|\$)?\s*[\d,]", n):
         out.append(("error", "品名無效"))
     elif re.search(r"(NT|S|HK)\$\s*[\d,]+\s*/\s*瓶", n):
         out.append(("error", "品名含價格"))
@@ -111,6 +111,11 @@ def audit(products: list[dict], samples: int = 3) -> dict:
                 if len(ex[code]) < samples:
                     ex[code].append(f'{p.get("brand")!s:.25} | {p.get("name")!s:.55} | {p.get("volume_ml")} | '
                                     f'{p.get("abv")} | {p.get("list_price")}/{p.get("promo_price")}')
+        # 同站同一個品名大量重複（通常是抓到網頁標題）
+        names = collections.Counter((p.get("name") or "").strip() for p in ps)
+        top, c = names.most_common(1)[0] if names else ("", 0)
+        if c >= 10 and c >= len(ps) * 0.05:
+            cnt[("error", f"品名大量重複：「{top[:20]}」")] = c
         # 同站重複網址
         urls = collections.Counter(p.get("url") for p in ps if p.get("url"))
         dup = sum(c - 1 for c in urls.values() if c > 1)
