@@ -62,7 +62,7 @@ def main(argv=None) -> int:
         alias = {k.lower(): k for k in SITES}
         alias.update({"dutyzero": "hk", "dz": "hk", "香港": "hk", "609": "609", "changi": "changi",
                       "樟宜": "changi", "9city": "9city", "洋酒城": "9city", "my9": "my9", "買酒網": "my9",
-                      "cdf": "cdf", "中免": "cdf"})
+                      "cdf": "cdf", "中免": "cdf", "愛酒窩": "icheers", "夏朵": "chateaux"})
         raw = [x.strip() for x in re.split(r"[,，、\s]+", a.sites) if x.strip()]
         wanted = [alias[x.lower()] for x in raw if x.lower() in alias]
         bad = [x for x in raw if x.lower() not in alias]

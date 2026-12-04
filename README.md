@@ -13,6 +13,9 @@
 | 代號 | 網站 | 抓法 | 狀態 |
 |---|---|---|---|
 | `my9` | [買酒網 MY9](https://www.my9.com.tw/) | Shopify 公開 JSON | 穩定 |
+| `icheers` | [iCheers 愛酒窩](https://www.icheers.tw/) | 網站地圖＋商品頁，每天輪流抓 1000 個 | 新增 |
+| `chateaux` | [夏朵 Chateaux](https://www.chateaux.com.tw/) | 分類頁＋商品頁 | 新增 |
+| `wine0222` | [wine0222](https://www.wine0222.com/) | 品牌頁＋商品頁（價格僅供參考、無庫存） | 新增 |
 | `9city` | [洋酒城 9city](https://www.9city.com.tw/) | 逐一抓商品頁 | **自己電腦跑**（網站擋 GitHub） |
 | `changi` | [iShopChangi](https://www.ishopchangi.com/en/category/wine-and-spirits) | 瀏覽器開分類頁、按 LOAD MORE | 需要觀察 |
 | `609` | [酒條通 609](https://www.609.com.tw/) | 瀏覽器開分類頁 | 需要觀察 |

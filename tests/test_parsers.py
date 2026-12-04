@@ -85,6 +85,46 @@ def test_clean():
     assert C(dict(base, site="hk", brand="WARWICK", name="Warwick 白葡萄酒"))["brand"] == "Warwick"
 
 
+ICHEERS = """<html><head><meta property="og:title" content="約翰走路．「XR」21年調和蘇格蘭威士忌 | iCheers愛酒窩">
+<meta name="description" content="約翰走路 XR 21年 有庫存"><meta property="og:image" content="https://www.icheers.tw/fileserver/Upload/x/a.jpg"></head>
+<body><h1>約翰走路．「XR」21年調和蘇格蘭威士忌</h1><div>Johnnie Walker, "XR" Aged 21 Years Blended Scotch Whisky 21</div>
+<div>750ml</div><div>#12206</div><div>酒精濃度：</div><div>40%</div><div>定價 <b>$ 2,900</b></div><div>酒窩價 <b>$</b> <b>2,298</b></div>
+<div>加購價 $960</div></body></html>"""
+
+CHATEAUX = """<html><body><h2>Lien銀蜥蜴旗艦紅酒</h2><div>產國 / 智利 產區 / Valley de Aconcagua 年份 / 2019 評分 / JS:94
+廠牌 / Maquis 容量 / 750ml 含稅特惠價 / $2,200 庫存 / OK</div><img src="/images/logo.png"><img src="chateaux/Maquis lien.png"></body></html>"""
+
+W0222_DETAIL = "瑪格麗朵酒莊 精選DOC黑皮諾紅酒 Borgo Magredo Pinot Nero 容量：750ML 酒精：12.5% 優惠價：$850 歡迎詢價！"
+
+
+def test_icheers():
+    from crawler.sites import icheers
+    p = icheers.parse_product(ICHEERS, "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/12206")
+    assert (p.brand, p.volume_ml, p.abv, p.list_price, p.promo_price, p.stock) == ("Johnnie Walker", 750, 40, 2900, 2298, "有貨")
+    assert p.image.endswith("a.jpg")
+    urls = [("1", "u1", "2026-11-30", 1), ("2", "u2", "2026-11-30", 0), ("3", "u3", "2026-12-01", 0), ("4", "u4", "2026-11-01", 0)]
+    state = {"fetched": {"3": "2026-11-20", "4": "2026-11-25", "1": "2026-12-02"}}
+    assert [x[0] for x in icheers.pick(urls, state, 4)] == ["2", "3", "4", "1"]   # 沒抓過 → 有更新 → 最久沒抓
+
+
+def test_chateaux():
+    from crawler.sites import chateaux
+    p = chateaux.parse_product(CHATEAUX, "https://www.chateaux.com.tw/products.php?type=detail&pro_id=30665")
+    assert (p.brand, p.volume_ml, p.list_price, p.promo_price, p.stock) == ("Maquis", 750, 2200, None, "有貨")
+    assert p.image == "https://www.chateaux.com.tw/chateaux/Maquis%20lien.png"
+    d, l = chateaux._links('<a href="products.php?type=detail&amp;pro_id=13293">x</a><a href="products.php?n=7&type_id=8&prolevel=6">烈酒</a>'
+                           '<a href="products.php?n=9&type_id=12&prolevel=1">雪茄</a>', chateaux.BASE)
+    assert list(d) == ["13293"] and len(l) == 1
+
+
+def test_wine0222():
+    from crawler.sites import wine0222
+    c = {"url": "https://www.wine0222.com/products_detail/x.htm", "text": "瑪格麗朵酒莊 精選DOC黑皮諾紅酒 優惠價：$850",
+         "img": "https://www.wine0222.com//upload/t_x.png", "brand": "美國勝駿馬酒廠 Sagamore"}
+    p = wine0222.parse(c, W0222_DETAIL)
+    assert (p.brand, p.volume_ml, p.abv, p.list_price, p.promo_price) == ("Sagamore", 750, 12.5, 850, None)
+
+
 if __name__ == "__main__":  # noqa
     for k, f in list(globals().items()):
         if k.startswith("test_"):

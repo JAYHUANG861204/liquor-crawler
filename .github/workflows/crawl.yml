@@ -29,7 +29,7 @@ concurrency:
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v5
 
@@ -46,9 +46,12 @@ jobs:
       - name: 執行爬蟲
         env:
           SITES: ${{ github.event.inputs.sites }}
+          EVENT: ${{ github.event_name }}
           LIMIT: ${{ github.event.inputs.limit }}
         run: |
           ARGS=""
+          # 由 .github/run-now.txt 觸發時，可以在檔案裡寫一行 sites=xxx,yyy 只跑指定網站
+          if [ "$EVENT" = "push" ]; then SITES=$(grep -oP '^sites=\K.*' .github/run-now.txt || true); fi
           [ -n "$SITES" ] && ARGS="$ARGS --sites $SITES"
           [ -n "$LIMIT" ] && ARGS="$ARGS --limit $LIMIT"
           python -m crawler.run $ARGS 2>&1 | tee crawl-output.log

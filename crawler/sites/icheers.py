@@ -1,0 +1,175 @@
+"""iCheers 愛酒窩 (https://www.icheers.tw/)
+
+列表頁的商品是 JavaScript 載入的，但網站有公開的網站地圖（robots.txt 有列出），
+裡面有每個商品頁的網址和最後更新日期。商品頁是一般 HTML，有：
+  定價、酒窩價（網站售價）、容量、酒精濃度、庫存、og:image
+
+商品有好幾萬個，所以「每天輪流抓一部分」：
+- 每次最多抓 MAX_PER_RUN 個商品頁（約 1 秒一頁）
+- 優先順序：沒抓過的 → 網站地圖顯示有更新的 → 最久沒抓的；烈酒優先於葡萄酒
+- 沒輪到的商品沿用上次的資料
+robots.txt 禁止的內部資料介面（data lookups 等）不使用。
+"""
+from __future__ import annotations
+
+import re
+import time
+import xml.etree.ElementTree as ET
+from datetime import date
+
+from bs4 import BeautifulSoup
+
+from ..common import (Product, session, get, parse_volume, parse_abv, to_num, clean, abs_url, log,
+                      previous_products, load_state, save_state, sample)
+from .. import brands
+
+SITE = "icheers"
+BASE = "https://www.icheers.tw"
+# 烈酒在前：比價表其他網站以烈酒為主
+SITEMAPS = ["sitemap_Spirits01.xml", "sitemap_Wine01.xml", "sitemap_Wine02.xml", "sitemap_Wine03.xml",
+            "sitemap_Sake01.xml"]
+MAX_PER_RUN = 1000
+NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+DETAIL_RE = re.compile(r"/iCheers/m?(Wine|Spirits|Sake|Beer)/WineDetail/wine_detail/(\d+)", re.I)
+
+
+def sitemap_urls(s) -> list[tuple[str, str, str, int]]:
+    """回傳 [(商品編號, 網址, lastmod, 地圖順序)]。"""
+    out, seen = [], set()
+    for order, sm in enumerate(SITEMAPS):
+        try:
+            xml = get(s, f"{BASE}/{sm}").content
+            root = ET.fromstring(xml)
+        except Exception as e:  # noqa: BLE001
+            log.warning("iCheers 網站地圖 %s 失敗：%s", sm, e)
+            continue
+        n = 0
+        for u in root.findall("s:url", NS):
+            loc = (u.findtext("s:loc", default="", namespaces=NS) or "").strip()
+            m = DETAIL_RE.search(loc)
+            if not m or m.group(2) in seen:
+                continue
+            seen.add(m.group(2))
+            # 用電腦版網址（m 開頭的是手機版，內容相同）
+            url = re.sub(r"/iCheers/m(Wine|Spirits|Sake|Beer)/", r"/iCheers/\1/", loc)
+            out.append((m.group(2), url, (u.findtext("s:lastmod", default="", namespaces=NS) or "")[:10], order))
+            n += 1
+        log.info("iCheers %s：%d 個商品頁", sm, n)
+    return out
+
+
+def pick(urls, state: dict, limit: int) -> list[tuple[str, str]]:
+    """決定這次要抓哪些：沒抓過的 → 有更新的 → 最久沒抓的；同等級烈酒優先。"""
+    fetched = state.get("fetched", {})
+    def key(x):
+        pid, _, lastmod, order = x
+        last = fetched.get(pid)
+        if last is None:
+            return (0, order, "", pid)
+        if lastmod and lastmod > last:
+            return (1, order, last, pid)
+        return (2, last, order, pid)
+    return [(pid, url) for pid, url, _, _ in sorted(urls, key=key)[:limit]]
+
+
+def crawl(limit: int | None = None) -> list[Product]:
+    s = session()
+    urls = sitemap_urls(s)
+    if not urls:
+        raise RuntimeError("讀不到 iCheers 網站地圖")
+    state = load_state(SITE)
+    todo = pick(urls, state, limit or MAX_PER_RUN)
+    log.info("iCheers 共 %d 個商品，這次抓 %d 個（已抓過 %d 個）", len(urls), len(todo), len(state.get("fetched", {})))
+    fresh: dict[str, Product] = {}
+    gone: set[str] = set()
+    today = date.today().isoformat()
+    t0 = time.time()
+    for i, (pid, url) in enumerate(todo, 1):
+        if i % 100 == 0:
+            log.info("iCheers 進度 %d / %d（%.0f 秒）", i, len(todo), time.time() - t0)
+        try:
+            r = s.get(url, timeout=30)
+            time.sleep(0.8)
+            if r.status_code == 404:
+                gone.add(pid)
+                state.setdefault("fetched", {})[pid] = today   # 記下來，網站地圖沒更新前不再重試
+                continue
+            r.raise_for_status()
+            p = parse_product(r.text, url)
+        except Exception as e:  # noqa: BLE001
+            log.warning("iCheers 商品頁失敗 %s：%s", url, e)
+            continue
+        state.setdefault("fetched", {})[pid] = today
+        if p:
+            fresh[pid] = p
+        else:
+            gone.add(pid)
+    save_state(SITE, state)
+    # 合併：這次抓到的 + 上次的（沒輪到的）；網站地圖已經沒有、或這次確認下架的拿掉
+    alive = {pid for pid, *_ in urls} - gone
+    out = list(fresh.values())
+    for old in previous_products(SITE):
+        m = DETAIL_RE.search(old.get("url") or "")
+        if m and m.group(2) in alive and m.group(2) not in fresh:
+            out.append(Product(**{k: v for k, v in old.items() if k in Product.__dataclass_fields__}))
+    log.info("iCheers 這次新抓 %d 筆，合計 %d 筆", len(fresh), len(out))
+    return out
+
+
+def _meta(soup, prop):
+    t = soup.find("meta", attrs={"property": prop}) or soup.find("meta", attrs={"name": prop})
+    return (t.get("content") or "").strip() if t else ""
+
+
+def parse_product(html: str, url: str) -> Product | None:
+    soup = BeautifulSoup(html, "html.parser")
+    for t in soup(["script", "style", "noscript"]):
+        t.decompose()
+    text = soup.get_text("\n")
+    flat = clean(text)
+    sample(SITE, url, flat)
+    title = _meta(soup, "og:title") or (soup.title.get_text() if soup.title else "")
+    title = clean(re.split(r"\s[|｜\-–]\s|｜", title)[0])
+    h1 = soup.find(["h1", "h2"])
+    zh = clean(h1.get_text()) if h1 else ""
+    name = zh or title
+    if not name:
+        return None
+    # 英文名：「Johnnie Walker, "XR" Aged 21 Years …」逗號前是品牌
+    en = ""
+    m = re.search(r"\n\s*([A-Z][A-Za-zÀ-ÿ'’&.\- ]{2,60}),\s*[\"“A-Za-z0-9]", text)
+    if m:
+        en = m.group(1).strip()
+    if en and en.lower() not in name.lower():
+        full_name = f"{name} / {en}" if len(name) < 60 else name
+    else:
+        full_name = name
+    # 價格：定價 $2,900 / 酒窩價 $ 2,298（只取主商品那一段，加購價不算）
+    list_price = _price_after(flat, r"定價")
+    own = _price_after(flat, r"酒窩價")
+    if list_price and own and own < list_price:
+        lp, pp = list_price, own
+    else:
+        lp, pp = (own or list_price), None
+    vol = None
+    m = re.search(r"(\d{2,4})\s*ml\b", flat, re.I)
+    if m:
+        vol = float(m.group(1))
+    abv = None
+    m = re.search(r"酒精濃度\s*[:：]?\s*(\d{1,2}(?:\.\d+)?)\s*%", flat)
+    if m:
+        abv = float(m.group(1))
+    desc = _meta(soup, "description")
+    stock = "有貨" if re.search(r"有庫存|現貨", desc + flat[:3000]) else ("缺貨" if re.search(r"缺貨|售完|無庫存|補貨中", desc + flat[:3000]) else None)
+    brand_hint = en or None
+    return Product(
+        site=SITE, brand=brands.normalize(brand_hint, name), name=full_name,
+        volume_ml=vol or parse_volume(name), abv=abv or parse_abv(name),
+        list_price=lp, promo_price=pp, currency="TWD", stock=stock,
+        image=abs_url(url, _meta(soup, "og:image")) or None, url=url,
+    )
+
+
+def _price_after(flat: str, label: str):
+    m = re.search(label + r"\s*[:：]?\s*(?:NT)?\$?\s*\$?\s*([\d,]{2,9})", flat)
+    return to_num(m.group(1)) if m else None

@@ -124,9 +124,22 @@ def merge_and_save(ran: list[str], mine_products: list[dict], mine_status: dict,
         excel.write(merged, {k: v[1] for k, v in SITES.items()}, run.XLSX, images=False)
 
 
+def state_files(ran: list[str]) -> dict[str, bytes]:
+    """輪流抓的網站（例如 iCheers）有進度檔，上傳時要一起帶上。"""
+    out = {}
+    for sid in ran:
+        rel = f"docs/data/state_{sid}.json"
+        p = os.path.join(ROOT, rel)
+        if os.path.exists(p):
+            with open(p, "rb") as f:
+                out[rel] = f.read()
+    return out
+
+
 def publish(message: str, extra_files: dict[str, bytes] | None = None) -> bool:
     """上傳這次跑完的網站資料。成功回傳 True。extra_files：要一起放回去的檔案（例如 run.log）。"""
     ran, mine_products, mine_status = ran_sites()
+    extra_files = {**(extra_files or {}), **state_files(ran)}
     if not mine_status:
         print("  這次沒有執行任何網站，不上傳。")
         return False

@@ -109,7 +109,9 @@ def publish_via_api(message: str, cfg: dict | None = None) -> bool:
     if not cfg:
         return False
     gh = GitHub(cfg)
+    from .publish import state_files
     ran, mine_products, mine_status = ran_sites()
+    states = state_files(ran)
     if not mine_status:
         print("  這次沒有執行任何網站，不上傳。")
         return False
@@ -123,7 +125,7 @@ def publish_via_api(message: str, cfg: dict | None = None) -> bool:
                     with open(local, "wb") as f:
                         f.write(data)
             merge_and_save(ran, mine_products, mine_status)
-            payload = {}
+            payload = dict(states)
             for rel in FILES:
                 p = os.path.join(ROOT, rel)
                 if os.path.exists(p):

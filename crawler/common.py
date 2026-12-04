@@ -154,3 +154,45 @@ def split_prices(prices: list[float]) -> tuple[Optional[float], Optional[float]]
     if len(ps) == 1:
         return ps[0], None
     return ps[-1], ps[0]
+
+
+# ---------- 給「每天輪流抓一部分」的網站用 ----------
+
+import json as _json
+import os as _os
+
+_DATA = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "docs", "data")
+
+
+def previous_products(site: str) -> list[dict]:
+    """上一次存檔中這個網站的商品（輪流抓的網站，沒輪到的商品沿用舊資料）。"""
+    try:
+        with open(_os.path.join(_DATA, "products.json"), encoding="utf-8") as f:
+            return [p for p in _json.load(f) if p.get("site") == site]
+    except Exception:  # noqa: BLE001
+        return []
+
+
+def load_state(site: str) -> dict:
+    try:
+        with open(_os.path.join(_DATA, f"state_{site}.json"), encoding="utf-8") as f:
+            return _json.load(f)
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def save_state(site: str, state: dict) -> None:
+    _os.makedirs(_DATA, exist_ok=True)
+    with open(_os.path.join(_DATA, f"state_{site}.json"), "w", encoding="utf-8", newline="\n") as f:
+        _json.dump(state, f, ensure_ascii=False, separators=(",", ":"))
+
+
+def sample(site: str, url: str, text: str) -> None:
+    """留幾頁原始文字到 debug_samples.json，方便之後調整解析規則。"""
+    try:
+        from .browser import SAMPLES
+        b = SAMPLES.setdefault(site, [])
+        if len(b) < 3:
+            b.append({"url": url, "text": text[:2500]})
+    except Exception:  # noqa: BLE001
+        pass
