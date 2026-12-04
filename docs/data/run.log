@@ -1,34 +1,82 @@
-2026-12-03 22:50:16,999 INFO ==== 酒條通 609 開始 ====
-2026-12-03 23:09:33,852 INFO 609 開了 150 頁，找到 698 件
-2026-12-03 23:09:33,913 INFO ==== 酒條通 609 結束：ok 698 筆，1157 秒 ====
-2026-12-03 23:09:33,913 INFO ==== iShopChangi 開始 ====
-2026-12-03 23:11:31,286 INFO ==== iShopChangi 結束：ok 1113 筆，117 秒 ====
-2026-12-03 23:11:31,286 INFO ==== DUTY ZERO 香港 開始 ====
-2026-12-03 23:11:51,455 INFO hk w.dutyzero.com.hk/showactivity/威士忌-11828：0 件
-2026-12-03 23:12:04,136 INFO hk w.dutyzero.com.hk/showactivity/中國酒-18566：3 件
-2026-12-03 23:12:16,641 INFO hk w.dutyzero.com.hk/showactivity/葡萄酒-22911：84 件
-2026-12-03 23:12:29,677 INFO hk w.dutyzero.com.hk/showactivity/威士忌-18623：0 件
-2026-12-03 23:12:41,711 INFO hk ww.dutyzero.com.hk/showactivity/干邑-23089：0 件
-2026-12-03 23:12:53,840 INFO hk utyzero.com.hk/showactivity/香檳-起泡酒-43795：26 件
-2026-12-03 23:13:05,937 INFO hk tyzero.com.hk/showactivity/氈酒-其他酒類-43797：0 件
-2026-12-03 23:13:16,703 INFO hk .dutyzero.com.hk/showactivity/優惠組合-58225：0 件
-2026-12-03 23:13:28,656 INFO hk dutyzero.com.hk/showactivity/葡萄酒香檳-58233：51 件
-2026-12-03 23:13:40,497 INFO hk .dutyzero.com.hk/showactivity/烈酒狂歡-58230：0 件
-2026-12-03 23:13:51,239 INFO hk .dutyzero.com.hk/showactivity/買一送一-58808：0 件
-2026-12-03 23:13:51,284 INFO hk 開了 11 個分類頁，共 78 件
-2026-12-03 23:13:51,293 INFO ==== DUTY ZERO 香港 結束：ok 78 筆，140 秒 ====
-2026-12-03 23:13:51,293 INFO ==== 買酒網 MY9 開始 ====
-2026-12-03 23:14:09,550 INFO ==== 買酒網 MY9 結束：ok 2480 筆，18 秒 ====
-2026-12-03 23:14:09,703 INFO 清理完成：保留 4938 筆，剔除 30 筆（無效品名、促銷公告、非酒類、重複）
-2026-12-03 23:14:09,768 INFO 共 4938 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
-2026-12-03 23:14:09,826 INFO 品質檢查 609：698 筆，嚴重問題 無
-2026-12-03 23:14:09,826 INFO 品質檢查 changi：1113 筆，嚴重問題 無
-2026-12-03 23:14:09,826 INFO 品質檢查 hk：77 筆，嚴重問題 無
-2026-12-03 23:14:09,826 INFO 品質檢查 9city：599 筆，嚴重問題 無
-2026-12-03 23:14:09,826 INFO 品質檢查 my9：2451 筆，嚴重問題 無
-2026-12-03 23:14:09,882 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
-2026-12-03 23:15:39,623 INFO Excel 縮圖 1487 / 1500
-2026-12-03 23:15:43,118 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
+2026-12-04 08:33:22,869 INFO ==== iCheers 愛酒窩 開始 ====
+2026-12-04 08:33:54,195 WARNING GET 失敗 (1/3) https://www.icheers.tw/sitemap_Spirits01.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Spirits01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad95c2900>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:34:27,700 WARNING GET 失敗 (2/3) https://www.icheers.tw/sitemap_Spirits01.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Spirits01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad9766ea0>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:35:03,382 WARNING GET 失敗 (3/3) https://www.icheers.tw/sitemap_Spirits01.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Spirits01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad84b72c0>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:35:09,382 WARNING iCheers 網站地圖 sitemap_Spirits01.xml 失敗：HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Spirits01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad84b72c0>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:35:41,139 WARNING GET 失敗 (1/3) https://www.icheers.tw/sitemap_Wine01.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad84b75f0>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:36:14,443 WARNING GET 失敗 (2/3) https://www.icheers.tw/sitemap_Wine01.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad90d1610>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:36:50,283 WARNING GET 失敗 (3/3) https://www.icheers.tw/sitemap_Wine01.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad8b28830>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:36:56,283 WARNING iCheers 網站地圖 sitemap_Wine01.xml 失敗：HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad8b28830>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:37:28,123 WARNING GET 失敗 (1/3) https://www.icheers.tw/sitemap_Wine02.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine02.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad84b71a0>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:38:01,661 WARNING GET 失敗 (2/3) https://www.icheers.tw/sitemap_Wine02.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine02.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad84b79b0>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:38:36,597 WARNING GET 失敗 (3/3) https://www.icheers.tw/sitemap_Wine02.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine02.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad84b7ce0>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:38:42,597 WARNING iCheers 網站地圖 sitemap_Wine02.xml 失敗：HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine02.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad84b7ce0>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:39:14,445 WARNING GET 失敗 (1/3) https://www.icheers.tw/sitemap_Wine03.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine03.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad8310080>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:39:48,156 WARNING GET 失敗 (2/3) https://www.icheers.tw/sitemap_Wine03.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine03.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad8310590>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:40:23,851 WARNING GET 失敗 (3/3) https://www.icheers.tw/sitemap_Wine03.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine03.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad83108f0>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:40:29,851 WARNING iCheers 網站地圖 sitemap_Wine03.xml 失敗：HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Wine03.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad83108f0>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:41:01,718 WARNING GET 失敗 (1/3) https://www.icheers.tw/sitemap_Sake01.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Sake01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad8310cb0>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:41:35,472 WARNING GET 失敗 (2/3) https://www.icheers.tw/sitemap_Sake01.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Sake01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad8310f20>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:42:11,509 WARNING GET 失敗 (3/3) https://www.icheers.tw/sitemap_Sake01.xml: HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Sake01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad84b7f80>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:42:17,510 WARNING iCheers 網站地圖 sitemap_Sake01.xml 失敗：HTTPSConnectionPool(host='www.icheers.tw', port=443): Max retries exceeded with url: /sitemap_Sake01.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icheers.tw', port=443) at 0x740ad84b7f80>, 'Connection to www.icheers.tw timed out. (connect timeout=30)'))
+2026-12-04 08:42:17,510 ERROR iCheers 愛酒窩 失敗
+Traceback (most recent call last):
+  File "/home/runner/work/liquor-crawler/liquor-crawler/crawler/run.py", line 98, in main
+    items = [p.to_dict() for p in mod.crawl(limit=a.limit)]
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/liquor-crawler/liquor-crawler/crawler/sites/icheers.py", line 79, in crawl
+    raise RuntimeError("讀不到 iCheers 網站地圖")
+RuntimeError: 讀不到 iCheers 網站地圖
+2026-12-04 08:42:17,511 INFO ==== iCheers 愛酒窩 結束：error RuntimeError: 讀不到 iCheers 網站地圖 ====
+2026-12-04 08:42:17,511 INFO ==== 夏朵 Chateaux 開始 ====
+2026-12-04 08:43:22,363 INFO 夏朵 開了 36 個列表頁，找到 11807 個商品
+2026-12-04 08:45:32,257 INFO 夏朵 商品頁進度 100 / 3000
+2026-12-04 08:47:50,085 INFO 夏朵 商品頁進度 200 / 3000
+2026-12-04 08:50:07,242 INFO 夏朵 商品頁進度 300 / 3000
+2026-12-04 08:52:24,794 INFO 夏朵 商品頁進度 400 / 3000
+2026-12-04 08:54:46,670 INFO 夏朵 商品頁進度 500 / 3000
+2026-12-04 08:57:07,054 INFO 夏朵 商品頁進度 600 / 3000
+2026-12-04 08:59:27,582 INFO 夏朵 商品頁進度 700 / 3000
+2026-12-04 09:01:44,280 INFO 夏朵 商品頁進度 800 / 3000
+2026-12-04 09:04:03,426 INFO 夏朵 商品頁進度 900 / 3000
+2026-12-04 09:06:18,310 INFO 夏朵 商品頁進度 1000 / 3000
+2026-12-04 09:08:36,285 INFO 夏朵 商品頁進度 1100 / 3000
+2026-12-04 09:10:54,650 INFO 夏朵 商品頁進度 1200 / 3000
+2026-12-04 09:13:14,419 INFO 夏朵 商品頁進度 1300 / 3000
+2026-12-04 09:15:35,223 INFO 夏朵 商品頁進度 1400 / 3000
+2026-12-04 09:17:50,530 INFO 夏朵 商品頁進度 1500 / 3000
+2026-12-04 09:20:04,741 INFO 夏朵 商品頁進度 1600 / 3000
+2026-12-04 09:22:27,168 INFO 夏朵 商品頁進度 1700 / 3000
+2026-12-04 09:24:46,621 INFO 夏朵 商品頁進度 1800 / 3000
+2026-12-04 09:26:58,245 INFO 夏朵 商品頁進度 1900 / 3000
+2026-12-04 09:29:21,158 INFO 夏朵 商品頁進度 2000 / 3000
+2026-12-04 09:31:43,604 INFO 夏朵 商品頁進度 2100 / 3000
+2026-12-04 09:33:58,649 INFO 夏朵 商品頁進度 2200 / 3000
+2026-12-04 09:36:15,733 INFO 夏朵 商品頁進度 2300 / 3000
+2026-12-04 09:38:33,163 INFO 夏朵 商品頁進度 2400 / 3000
+2026-12-04 09:40:50,258 INFO 夏朵 商品頁進度 2500 / 3000
+2026-12-04 09:43:07,227 INFO 夏朵 商品頁進度 2600 / 3000
+2026-12-04 09:45:31,784 INFO 夏朵 商品頁進度 2700 / 3000
+2026-12-04 09:47:49,743 INFO 夏朵 商品頁進度 2800 / 3000
+2026-12-04 09:50:06,675 INFO 夏朵 商品頁進度 2900 / 3000
+2026-12-04 09:52:30,781 INFO 夏朵 商品頁進度 3000 / 3000
+2026-12-04 09:52:32,322 INFO ==== 夏朵 Chateaux 結束：ok 3000 筆，4215 秒 ====
+2026-12-04 09:52:32,323 INFO ==== wine0222 開始 ====
+2026-12-04 09:52:36,909 INFO wine0222 找到 1 個品牌頁
+2026-12-04 09:52:39,281 INFO wine0222 找到 6 個商品
+2026-12-04 09:52:49,560 INFO ==== wine0222 結束：ok 6 筆，17 秒 ====
+2026-12-04 09:52:49,796 INFO 清理完成：保留 7944 筆，剔除 0 筆（無效品名、促銷公告、非酒類、重複）
+2026-12-04 09:52:49,881 INFO 共 7944 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
+2026-12-04 09:52:49,970 INFO 品質檢查 609：698 筆，嚴重問題 無
+2026-12-04 09:52:49,970 INFO 品質檢查 changi：1113 筆，嚴重問題 無
+2026-12-04 09:52:49,970 INFO 品質檢查 hk：77 筆，嚴重問題 無
+2026-12-04 09:52:49,970 INFO 品質檢查 9city：599 筆，嚴重問題 無
+2026-12-04 09:52:49,970 INFO 品質檢查 my9：2451 筆，嚴重問題 無
+2026-12-04 09:52:49,971 INFO 品質檢查 chateaux：3000 筆，嚴重問題 無
+2026-12-04 09:52:49,971 INFO 品質檢查 wine0222：6 筆，嚴重問題 無
+2026-12-04 09:52:50,038 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
+2026-12-04 09:54:48,218 INFO Excel 縮圖 1487 / 1500
+2026-12-04 09:54:53,725 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
 
 === 609（698 筆）===
   [可疑] 品牌未轉成英文: 124 筆（18%）
@@ -91,5 +139,21 @@
   [可疑] 沒有容量: 2 筆（0%）
          Tequila Rose | 龍舌蘭玫瑰草莓奶酒 / Tequila Rose Strawberry Cream | None | None | 650.0/620.0
          Fruko Schulz | 火焰艾碧斯 / Fruko Schulz Absinth Red | None | None | 1100.0/1030.0
+
+=== chateaux（3000 筆）===
+  [可疑] 沒有圖片: 135 筆（4%）
+         Haut Brion | 夏朵菸酒股份有限公司 | 750.0 | None | 21700.0/None
+         Haut Brion | 夏朵菸酒股份有限公司 | 750.0 | None | 26700.0/None
+  [可疑] 品牌未轉成英文: 2 筆（0%）
+         夏朵菸酒股份有限 | 夏朵菸酒股份有限公司 | 750.0 | None | 1800.0/None
+         夏朵菸酒股份有限 | 夏朵菸酒股份有限公司 | 750.0 | None | 2000.0/None
+
+=== wine0222（6 筆）===
+  [可疑] 價格過低（< NT$30）: 4 筆（67%）
+         Special Offer | 產品介紹 | 275.0 | 2.0 | 24.0/None
+         Special Offer | 產品介紹 | 275.0 | 2.0 | 24.0/None
+  [可疑] 沒有價格: 2 筆（33%）
+         Special Offer | 產品介紹 | 750.0 | 3.0 | None/None
+         Special Offer | 產品介紹 | 750.0 | 3.0 | None/None
 
 嚴重問題合計：0 筆
