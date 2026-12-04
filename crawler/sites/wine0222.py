@@ -14,7 +14,10 @@ from urllib.parse import urljoin, unquote
 
 from bs4 import BeautifulSoup
 
-from ..common import Product, session, get, parse_volume, to_num, clean, abs_url, log, sample
+from datetime import date
+
+from ..common import (Product, session, get, parse_volume, to_num, clean, abs_url, log, sample,
+                      previous_products, load_state, save_state)
 from .. import brands
 
 SITE = "wine0222"
@@ -22,7 +25,7 @@ BASE = "https://www.wine0222.com/"
 SKIP_CAT = re.compile(r"氣泡水|sparklingwater|無酒精|Non-Alcoholic|Merchandise|周邊", re.I)
 MAX_PAGES = 600
 BAD_NAME = re.compile(r"^(產品介紹|商品介紹|產品資訊|首頁|special offer|限量特惠|買酒推薦.*)$", re.I)
-MAX_DETAILS = 3000
+MAX_DETAILS = 800          # 每天輪流打開的商品頁數（補容量、濃度）
 
 
 def _soup(s, url):
@@ -115,30 +118,48 @@ def crawl(limit: int | None = None) -> list[Product]:
     log.info("wine0222 找到 %d 個商品", len(cards))
     if not cards:
         raise RuntimeError("找不到任何商品")
-    out = []
-    for i, c in enumerate(list(cards.values())[: (limit or MAX_DETAILS)], 1):
-        if i % 100 == 0:
-            log.info("wine0222 商品頁進度 %d / %d", i, min(len(cards), limit or MAX_DETAILS))
+    # 商品頁每天只輪流打開一部分：沒抓過的優先，其次最久沒抓的；沒輪到的沿用上次的容量、濃度
+    prev = {p["url"]: p for p in previous_products(SITE) if p.get("url")}
+    state = load_state(SITE)
+    fetched = state.setdefault("fetched", {})
+    urls = list(cards)
+    todo = set(sorted(urls, key=lambda u: (u in fetched, fetched.get(u, "")))[: (limit or MAX_DETAILS)])
+    log.info("wine0222 這次打開 %d 個商品頁（其餘沿用上次）", len(todo))
+    today = date.today().isoformat()
+    out, n = [], 0
+    for c in cards.values():
         detail = ""
-        try:
-            soup = _soup(s, c["url"])
-            for t in soup(["script", "style"]):
-                t.decompose()
-            detail = clean(soup.get_text(" "))
-            og = soup.find("meta", attrs={"property": "og:image"})
-            if og and og.get("content"):
-                c["img"] = abs_url(c["url"], og["content"])
-            og_t = soup.find("meta", attrs={"property": "og:title"})
-            t = clean(og_t.get("content")) if og_t and og_t.get("content") else (clean(soup.title.get_text()) if soup.title else "")
-            t = re.split(r"\s*[|｜\-–]\s*(?:wine0222|酒|.*有限公司)", t)[0].strip()
-            if t and not BAD_NAME.search(t):
-                c["name"] = t
-        except Exception as e:  # noqa: BLE001
-            log.warning("wine0222 商品頁失敗 %s：%s", c["url"], e)
-        sample(SITE, c["url"], detail or c["text"])
+        if c["url"] in todo:
+            n += 1
+            if n % 100 == 0:
+                log.info("wine0222 商品頁進度 %d / %d", n, len(todo))
+            try:
+                soup = _soup(s, c["url"])
+                for t in soup(["script", "style"]):
+                    t.decompose()
+                detail = clean(soup.get_text(" "))
+                og = soup.find("meta", attrs={"property": "og:image"})
+                if og and og.get("content"):
+                    c["img"] = abs_url(c["url"], og["content"])
+                og_t = soup.find("meta", attrs={"property": "og:title"})
+                t = clean(og_t.get("content")) if og_t and og_t.get("content") else (clean(soup.title.get_text()) if soup.title else "")
+                t = re.split(r"\s*[|｜\-–]\s*(?:wine0222|酒|.*有限公司)", t)[0].strip()
+                if t and not BAD_NAME.search(t):
+                    c["name"] = t
+                fetched[c["url"]] = today
+            except Exception as e:  # noqa: BLE001
+                log.warning("wine0222 商品頁失敗 %s：%s", c["url"], e)
+            sample(SITE, c["url"], detail or c["text"])
         p = parse(c, detail)
         if p:
+            old = prev.get(p.url) or {}
+            if not detail:                   # 沒輪到：沿用上次商品頁的資料
+                p.volume_ml = p.volume_ml or old.get("volume_ml")
+                p.abv = p.abv or old.get("abv")
+                if old.get("name") and not c.get("name"):
+                    p.name = old["name"]
             out.append(p)
+    save_state(SITE, state)
     return out
 
 
