@@ -22,7 +22,12 @@ CATEGORY_RE = r"dutyzero\.com\.hk/showactivity/"
 PRODUCT_RE = r"dutyzero\.com\.hk/(item|product|goods|detail)s?/"
 PRICE_JS = r"HK\$\s*[\d,]+"   # 一張商品卡有 1～2 個 HK$ 價格
 SKIP_CATEGORY = re.compile(r"food|食品|toy|玩具|cigar|雪茄|cigarette|香煙", re.I)
-MAX_PAGES = 80
+# 網站上方選單的酒類分類（依連結文字找，不管網址長什麼樣子）
+MENU_TEXT = re.compile(r"^(中國酒|葡萄酒|威士忌|干邑|白蘭地|香檳|香檳/起泡酒|起泡酒|氈酒|氈酒/其他酒類|其他酒類|烈酒|清酒|日本酒|啤酒)$")
+JS_MENU = """(pat) => [...document.querySelectorAll('a[href]')]
+  .filter(a => new RegExp(pat).test((a.innerText || '').trim()))
+  .map(a => [(a.innerText || '').trim(), a.href.split('#')[0]])"""
+MAX_PAGES = 120
 
 JS_LINKS = """(pat) => [...new Set([...document.querySelectorAll('a[href]')]
   .map(a => a.href.split('#')[0]).filter(h => new RegExp(pat).test(h)))]"""
@@ -32,7 +37,14 @@ def crawl(limit: int | None = None) -> list[Product]:
     cards: dict[str, dict] = {}
     with browser() as ctx:
         home = open_page(ctx, BASE, wait_ms=3000)
-        queue = SEEDS + [u for u in home.evaluate(JS_LINKS, CATEGORY_RE) if not SKIP_CATEGORY.search(unquote(u))]
+        menu = home.evaluate(JS_MENU, MENU_TEXT.pattern)
+        menu_urls = list(dict.fromkeys(u for _, u in menu if u.startswith("http")))
+        log.info("hk 選單分類：%s", "、".join(f"{t}" for t, _ in menu[:12]) or "（沒找到）")
+        from ..browser import SAMPLES
+        SAMPLES.setdefault("dutyzero menu", []).extend([{"text": t, "url": u} for t, u in menu[:20]])
+        # 先逛選單上的完整分類，再逛首頁上的活動頁
+        queue = menu_urls + SEEDS + [u for u in home.evaluate(JS_LINKS, CATEGORY_RE)
+                                     if not SKIP_CATEGORY.search(unquote(u)) and u not in menu_urls]
         for c in extract_cards(home, PRODUCT_RE):
             cards.setdefault(c["url"], c)
         home.close()
@@ -53,8 +65,9 @@ def crawl(limit: int | None = None) -> list[Product]:
                     if not old or (c.get("img") and not old.get("img")):
                         cards[key] = c
                 # 同一分類的分頁連結（?page=2 之類）
-                for x in page.evaluate(JS_LINKS, CATEGORY_RE):
-                    if x not in seen and x not in queue and x.split("?")[0] == u.split("?")[0]:
+                for x in page.evaluate(JS_LINKS, r"dutyzero\.com\.hk/"):
+                    same = x.split("?")[0] == u.split("?")[0] and x != u
+                    if same and x not in seen and x not in queue and re.search(r"page|pageNo|p=", x, re.I):
                         queue.append(x)
                 log.info("hk %s：%d 件", unquote(u)[-40:], len(found))
                 page.close()

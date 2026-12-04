@@ -310,14 +310,17 @@ JS_EXTRACT_BY_PRICE = r"""
     if (m) return base + 'item/' + (m[1].startsWith('p') ? m[1] : 'p' + m[1]);
     return '';
   };
+  // 商品卡要有一行像品名的字（8 個字以上、不是價格），只有價格的那一列不算
+  const hasName = t => t.split('\n').some(l => { l = l.trim();
+    return l.length >= 8 && !/^(HK\$|S\$|NT\$|\$)?\s*[\d,.]+$/.test(l) && /[A-Za-z\u3400-\u9fff]{3,}/.test(l); });
   const out = [], seen = new Set();
   for (const el of document.querySelectorAll('body *')) {
     const n = count(el);
-    if (n < 1 || n > 2 || !el.querySelector('img')) continue;
+    if (n < 1 || n > 2) continue;
     const p = el.parentElement;
-    if (p && count(p) <= n && p.querySelector('img')) continue;   // 父層還是同一張卡 → 繼續往上
+    if (p && count(p) <= n) continue;            // 父層還是同一張卡 → 交給父層
     const text = (el.innerText || '').trim();
-    if (!text || text.length > 600 || seen.has(text)) continue;
+    if (!text || text.length > 600 || seen.has(text) || !hasName(text)) continue;
     seen.add(text);
     out.push({url: urlOf(el), text, img: imgOf(el), title: ''});
   }
