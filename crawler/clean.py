@@ -22,6 +22,8 @@ GENERIC_NAME = re.compile(r"^(img|image|pic|photo|picture|product|thumb|商品|�
 PROMO_NAME = re.compile(r"^[\-–•*]|滿\s*(HK\$|NT\$|\$)?\s*[\d,]+.{0,12}(送|贈|折)|即送|即贈|購買.{0,20}滿", re.I)
 NOT_LIQUOR = re.compile(r"開瓶器|酒杯|杯組|醒酒器|冰桶|酒架|禮袋|提袋|購物袋|紅櫻桃|糖漿|小菜|零食|雪茄剪|"
                         r"opener|decanter|corkscrew|wine glass|tumbler|ice bucket", re.I)
+# 酒櫃、醒酒器：品名上常寫容量（1840ml、28入），所以有容量也剔除，除非標了酒精濃度（例如路易十三 Decanter 40%）
+EQUIPMENT = re.compile(r"酒櫃|醒酒器|醒酒瓶")  # 不用英文 wine cellar：很多酒莊叫 Wine Cellars
 # 飲料（不管有沒有容量都剔除）
 DRINK_NOT_ALCOHOL = re.compile(r"礦泉水|氣泡水|蘇打水|汽水|通寧水|碳酸水|可爾必思|無酒精|non-?alcoholic|0% alcohol|"
                                r"mineral water|soda water|tonic water|sparkling water|ginger ale|\bwater$", re.I)
@@ -76,6 +78,8 @@ def clean_product(p: dict) -> dict | None:
     if not name or GENERIC_NAME.match(name) or PROMO_NAME.search(name):
         return None
     if NOT_LIQUOR.search(name) and not p.get("volume_ml"):
+        return None
+    if EQUIPMENT.search(name) and not p.get("abv"):
         return None
     if DRINK_NOT_ALCOHOL.search(name) or (p.get("extra") or {}).get("type") == "無酒精":
         return None

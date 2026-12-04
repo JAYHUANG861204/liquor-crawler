@@ -164,3 +164,21 @@ if __name__ == "__main__":  # noqa
     for k, f in list(globals().items()):
         if k.startswith("test_"):
             f(); print("ok", k)
+
+
+def test_clean_drops_wine_fridges_and_decanters():
+    from crawler.clean import clean_product
+    base = dict(site="9city", brand="", volume_ml=None, abv=None, list_price=1500.0, promo_price=None,
+                currency="TWD", stock=None, image=None, url="https://x/1", extra={})
+    assert clean_product(dict(base, name="CASO 德國 雙溫控紅酒櫃 SW-38 38入")) is None
+    assert clean_product(dict(base, name="路卡瑞司 LUCARIS 泰國 極致手工水晶醒酒器-S 1840ml", volume_ml=1840.0)) is None
+    keep = clean_product(dict(base, site="changi", name="LOUIS XIII THE CLASSIC DECANTER 700ML 40%", volume_ml=700.0, abv=40.0))
+    assert keep is not None
+
+
+def test_clean_keeps_wine_cellars_winery():
+    from crawler.clean import clean_product
+    p = dict(site="my9", brand="", name="鹿躍酒莊 23號卡本內蘇維翁紅酒 2021 / Stag’s Leap Wine Cellars Cask 23 2021",
+             volume_ml=750.0, abv=None, list_price=9000.0, promo_price=None, currency="TWD",
+             stock=None, image=None, url="https://x/2", extra={})
+    assert clean_product(p) is not None
