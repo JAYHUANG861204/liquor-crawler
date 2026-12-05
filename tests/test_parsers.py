@@ -200,3 +200,11 @@ def test_chateaux_no_image_folder():
              list_price=1000.0, promo_price=None, currency="TWD", stock=None,
              image="https://www.chateaux.com.tw/chateaux/", url="https://x/3", extra={})
     assert clean_product(p)["image"] is None
+
+
+def test_clean_drops_site_logo_image():
+    from crawler.clean import clean_product
+    p = dict(site="icheers", brand="Dewar's", name="Dewar s Aged 12 Years", volume_ml=700.0, abv=40.0,
+             list_price=1000.0, promo_price=None, currency="TWD", stock=None,
+             image="https://www.icheers.tw/iCheers/Content/images/Logo_OG.png", url="https://x/4", extra={})
+    assert clean_product(p)["image"] is None

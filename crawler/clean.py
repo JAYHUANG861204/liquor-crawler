@@ -67,6 +67,9 @@ def clean_product(p: dict) -> dict | None:
     # 圖片網址只到資料夾（例如 …/chateaux/）其實沒有圖，當作沒有圖片
     if p.get("image") and re.search(r"/$", p["image"].split("?")[0]):
         p["image"] = None
+    # 商品沒圖時網站拿自己的 logo 當 og:image（iCheers 的 Logo_OG.png）
+    if p.get("image") and re.search(r"logo[^/]*$", p["image"].split("?")[0], re.I):
+        p["image"] = None
     name = re.sub(r"\s+", " ", (p.get("name") or "")).strip()
     # 去掉開頭的標點和「(箱購優惠)」這類促銷前綴
     name = re.sub(r"^[.．·•\-–\s]+", "", name)
