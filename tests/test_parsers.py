@@ -189,3 +189,14 @@ def test_wine0222_thumb():
     assert thumb("https://www.wine0222.com/upload/八八坑道_經典迷你酒組.png") == "https://www.wine0222.com/upload/t_八八坑道_經典迷你酒組.png"
     assert thumb("https://www.wine0222.com//upload/t_a.png") == "https://www.wine0222.com//upload/t_a.png"
     assert thumb(None) is None
+
+
+def test_chateaux_no_image_folder():
+    from crawler.sites.chateaux import parse_detail
+    from crawler.clean import clean_product
+    html = '<html><body><img src="chateaux/"> 廠牌 / Ata Rangi 容量 / 750ml 含稅特惠價 / $3,800</body></html>'
+    assert parse_detail(html, "https://www.chateaux.com.tw/products.php?type=detail&pro_id=1")["image"] is None
+    p = dict(site="chateaux", brand="X", name="Lalande Borie 拉隆柏利酒堡", volume_ml=750.0, abv=None,
+             list_price=1000.0, promo_price=None, currency="TWD", stock=None,
+             image="https://www.chateaux.com.tw/chateaux/", url="https://x/3", extra={})
+    assert clean_product(p)["image"] is None

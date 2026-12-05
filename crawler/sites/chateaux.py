@@ -210,7 +210,9 @@ def parse_detail(html: str, url: str) -> dict:
         stock = None
     img = None
     for im in soup.find_all("img", src=True):
-        src = im["src"]
+        src = im["src"].strip()
+        if not re.search(r"\.(jpe?g|png|gif|webp)(\?|$)", src, re.I):   # 沒有圖檔的商品 src 只寫 "chateaux/"
+            continue
         if re.search(r"logo|icon|banner|btn|line|fb|qr", src, re.I):
             continue
         if re.search(r"(^|/)chateaux/|/upload|/product", src, re.I):

@@ -64,6 +64,9 @@ def name_from_image(url: str | None) -> str:
 def clean_product(p: dict) -> dict | None:
     """回傳清理後的商品；不該出現在比價表的回傳 None。"""
     p = dict(p)
+    # 圖片網址只到資料夾（例如 …/chateaux/）其實沒有圖，當作沒有圖片
+    if p.get("image") and re.search(r"/$", p["image"].split("?")[0]):
+        p["image"] = None
     name = re.sub(r"\s+", " ", (p.get("name") or "")).strip()
     # 去掉開頭的標點和「(箱購優惠)」這類促銷前綴
     name = re.sub(r"^[.．·•\-–\s]+", "", name)
