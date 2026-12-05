@@ -182,3 +182,10 @@ def test_clean_keeps_wine_cellars_winery():
              volume_ml=750.0, abv=None, list_price=9000.0, promo_price=None, currency="TWD",
              stock=None, image=None, url="https://x/2", extra={})
     assert clean_product(p) is not None
+
+
+def test_wine0222_thumb():
+    from crawler.sites.wine0222 import thumb
+    assert thumb("https://www.wine0222.com/upload/八八坑道_經典迷你酒組.png") == "https://www.wine0222.com/upload/t_八八坑道_經典迷你酒組.png"
+    assert thumb("https://www.wine0222.com//upload/t_a.png") == "https://www.wine0222.com//upload/t_a.png"
+    assert thumb(None) is None

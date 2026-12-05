@@ -28,6 +28,13 @@ BAD_NAME = re.compile(r"^(產品介紹|商品介紹|產品資訊|首頁|special 
 MAX_DETAILS = 800          # 每天輪流打開的商品頁數（補容量、濃度）
 
 
+def thumb(url: str | None) -> str | None:
+    """商品頁 og:image 指向原圖 /upload/名稱.png；網站頁面上實際顯示的是 /upload/t_名稱.png，改用網站自己在用的這張（網頁上若載入失敗會再試另一種）。"""
+    if url and re.search(r"wine0222\.com/+upload/(?!t_)", url):
+        return re.sub(r"(/upload/)(?!t_)", r"\1t_", url, count=1)
+    return url
+
+
 def _soup(s, url):
     return BeautifulSoup(get(s, url, retries=2).text, "html.parser")
 
@@ -140,7 +147,7 @@ def crawl(limit: int | None = None) -> list[Product]:
                 detail = clean(soup.get_text(" "))
                 og = soup.find("meta", attrs={"property": "og:image"})
                 if og and og.get("content"):
-                    c["img"] = abs_url(c["url"], og["content"])
+                    c["img"] = thumb(abs_url(c["url"], og["content"]))
                 og_t = soup.find("meta", attrs={"property": "og:title"})
                 t = clean(og_t.get("content")) if og_t and og_t.get("content") else (clean(soup.title.get_text()) if soup.title else "")
                 t = re.split(r"\s*[|｜\-–]\s*(?:wine0222|酒|.*有限公司)", t)[0].strip()

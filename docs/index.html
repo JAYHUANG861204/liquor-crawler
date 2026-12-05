@@ -145,7 +145,11 @@ const bottle=c=>`<svg width="22" height="44" viewBox="0 0 22 44" aria-hidden="tr
 const col=r=>/紅酒|Cabernet|Shiraz|Pinot|Tempranillo|橘酒/i.test(r.name)?'#7a1d31':/香檳|Champagne|氣泡|Brut/i.test(r.name)?'#b8963a':/Gin|琴酒|Vodka|伏特加|Tequila|龍舌蘭/i.test(r.name+r.brand)?'#5b8fa8':/吟釀|清酒|sake/i.test(r.name)?'#8aa37b':'#9a5a1e';
 const money=(v,c)=>v==null?'<span class="na">—</span>':esc(CUR[c]||c||'')+' '+Number(v).toLocaleString('en',{minimumFractionDigits:(c==='TWD'||Number.isInteger(v))?0:2,maximumFractionDigits:2});
 const fmtTime=t=>{if(!t)return'尚未成功';const d=new Date(t);return isNaN(d)?t:`${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`};
-window.__imgFail=img=>{const c=img.dataset.c;img.replaceWith(Object.assign(document.createElement('span'),{innerHTML:bottle(c)}))};
+window.__imgFail=img=>{
+  // wine0222 同一張圖有縮圖 t_xxx 和原圖 xxx 兩種，有的只有其中一種：先換另一種試一次
+  const u=img.getAttribute('src')||'';
+  if(!img.dataset.alt&&/wine0222\.com\/+upload\//.test(u)){img.dataset.alt='1';img.src=/\/upload\/t_/.test(u)?u.replace(/\/upload\/t_/,'/upload/'):u.replace(/\/upload\//,'/upload/t_');return}
+  const c=img.dataset.c;img.replaceWith(Object.assign(document.createElement('span'),{innerHTML:bottle(c)}))};
 
 const fillSites=()=>{
   $('fSite').innerHTML='<option value="">全部網站</option>'+Object.values(SITES).map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('');
@@ -209,7 +213,7 @@ const lbShow=i=>{
   if(!withImg.length)return;
   if(!withImg.includes(i))i=withImg[0];
   const r=VIEW[i],url=safeUrl(r.url);
-  $('lbImg').innerHTML=`<img src="${esc(safeUrl(r.image))}" alt="${esc(r.name)}" referrerpolicy="no-referrer">`;
+  $('lbImg').innerHTML=`<img src="${esc(safeUrl(r.image))}" alt="${esc(r.name)}" referrerpolicy="no-referrer" onerror="if(!this.dataset.alt&&/wine0222\.com\/+upload\//.test(this.src)){this.dataset.alt=1;this.src=/\/upload\/t_/.test(this.src)?this.src.replace(/\/upload\/t_/,'/upload/'):this.src.replace(/\/upload\//,'/upload/t_')}">`;
   const hasP=r.promo_price!=null&&r.list_price!=null&&r.promo_price<r.list_price;
   $('lbInfo').innerHTML=`<b>${esc(r.brand)}・${esc(SITES[r.site]?.name||r.site)}</b><h3>${esc(r.name)}</h3>
     <div class="row">${r.volume_ml?`<span>${esc(r.volume_ml)} ml</span>`:''}${r.abv!=null?`<span>${esc(r.abv)}%</span>`:''}
