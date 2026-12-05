@@ -8,6 +8,7 @@
 """
 from __future__ import annotations
 
+import os
 import re
 import time
 from datetime import date
@@ -25,7 +26,7 @@ DETAIL_RE = re.compile(r"products\.php\?type=detail&(?:amp;)?pro_id=(\d+)")
 LIST_RE = re.compile(r"products\.php\?(?!type=detail)[^\"'#\s]*(type_id|page|p)=[^\"'#\s]*")
 SKIP_LIST = re.compile(r"雪茄|cigar", re.I)
 MAX_LIST_PAGES = 400
-MAX_DETAILS = 2000          # 每天打開的商品頁數（輪流；約 45 分鐘）
+MAX_DETAILS = int(os.environ.get("CHATEAUX_DETAILS") or 2000)   # 每天打開的商品頁數（輪流；約 45 分鐘）；一次補齊時可用環境變數加大
 BAD_NAME = re.compile(r"夏朵菸酒|股份有限公司|產品報價|產品介紹|首頁|more|詳細|^\$?[\d,]+$", re.I)
 
 
