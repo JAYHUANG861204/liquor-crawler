@@ -208,3 +208,14 @@ def test_clean_drops_site_logo_image():
              list_price=1000.0, promo_price=None, currency="TWD", stock=None,
              image="https://www.icheers.tw/iCheers/Content/images/Logo_OG.png", url="https://x/4", extra={})
     assert clean_product(p)["image"] is None
+
+
+def test_chateaux_row_vintage_and_price():
+    from crawler.sites.chateaux import row_fields, with_vintage, build, _base
+    r = "種類 產區 Pessac-Léognan 年份 1995 品名 Bahans Haut Brion 歐比隆堡二軍 容量 750ml 庫存 OK 現金價 8,550 評分 WA:89 詢問單"
+    assert row_fields(r) == {"vintage": "1995", "price": 8550.0, "stock": "有貨"}
+    assert row_fields("年份 2018 品名 X 庫存 0 現金價 15,700")["stock"] == "缺貨"
+    assert with_vintage("Lien 銀蜥蜴旗艦紅酒 2019", "2019") == "Lien 銀蜥蜴旗艦紅酒 2019"
+    p = build({"name": "Bahans Haut Brion 歐比隆堡二軍", "row": r, "url": "u"}, None, None)
+    assert (p.name, p.list_price, p.stock) == ("Bahans Haut Brion 歐比隆堡二軍 1995", 8550.0, "有貨")
+    assert _base("Bahans Haut Brion 歐比隆堡二軍 1995") == _base("Bahans Haut Brion 歐比隆堡二軍 2004")

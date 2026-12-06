@@ -80,6 +80,28 @@ def split_link_text(raw: str):
     return name, price, stock
 
 
+def row_fields(row: str) -> dict:
+    """列表每一列：「種類 產區 Pauillac 年份 2003 品名 … 容量 750ml 庫存 6 現金價 14,400 評分 WA: 91」。"""
+    out = {}
+    m = re.search(r"年份\s*[:：]?\s*((?:19|20)\d{2}|N\.?V\.?)(?![\d])", row, re.I)
+    if m:
+        out["vintage"] = m.group(1).upper().replace(".", "") if not m.group(1)[0].isdigit() else m.group(1)
+    m = re.search(r"現金價\s*[:：]?\s*\$?\s*([\d,]{2,9})", row)
+    if m:
+        out["price"] = to_num(m.group(1))
+    m = re.search(r"庫存\s*[:：]?\s*(OK|\d+)", row, re.I)
+    if m:
+        out["stock"] = "有貨" if m.group(1).upper() == "OK" or int(m.group(1)) > 0 else "缺貨"
+    return out
+
+
+def with_vintage(name: str, vintage: str | None) -> str:
+    """同一款酒不同年份價格差很多，品名要帶年份才分得出來。"""
+    if not vintage or re.search(r"(?<!\d)" + re.escape(vintage) + r"(?!\d)", name, re.I):
+        return name
+    return f"{name} {vintage}"
+
+
 def _row_price_stock(row: str, name: str):
     rest = row.replace(name, " ") if name else row
     prices = [to_num(x) for x in re.findall(r"\$\s*([\d,]{2,9})", rest)]
@@ -116,9 +138,6 @@ def crawl(limit: int | None = None) -> list[Product]:
                 cur["row"] = it["row"]
         queue += sorted(x for x in lists if x not in seen and x not in queue)
     log.info("夏朵 開了 %d 個列表頁，找到 %d 個商品", len(seen), len(items))
-    for pid in ["71", "72", "33621", "463", "472"] + list(items)[:6]:
-        if pid in items:
-            log.info("夏朵 列表範例 %s｜名=%s｜列=%s", pid, items[pid]["name"], items[pid]["row"][:300])
     if not items:
         raise RuntimeError("找不到任何商品連結")
 
@@ -152,14 +171,33 @@ def crawl(limit: int | None = None) -> list[Product]:
         if p:
             out.append(p)
     save_state(SITE, state)
+    # 有些年份網站沒放圖：借同一款酒（品名相同、只差年份）其他年份的酒標圖
+    by_base = {}
+    for p in out:
+        if p.image:
+            by_base.setdefault(_base(p.name), p.image)
+    borrowed = 0
+    for p in out:
+        if not p.image and _base(p.name) in by_base:
+            p.image = by_base[_base(p.name)]
+            borrowed += 1
+    if borrowed:
+        log.info("夏朵 %d 筆沒有圖，借用同款酒其他年份的圖", borrowed)
     return out
+
+
+def _base(name: str) -> str:
+    return re.sub(r"\s*(?:(?:19|20)\d{2}|NV)\s*$", "", name, flags=re.I).strip().lower()
 
 
 def build(it: dict, detail: dict | None, prev: dict | None) -> Product | None:
     name = it.get("name") or (detail or {}).get("name") or (prev or {}).get("name")
     if not name or BAD_NAME.search(name):
         return None
-    price, stock = it.get("price"), it.get("stock")
+    rf = row_fields(it.get("row", ""))
+    vintage = rf.get("vintage") or (detail or {}).get("vintage")
+    name = with_vintage(name, vintage)
+    price, stock = it.get("price") or rf.get("price"), it.get("stock") or rf.get("stock")
     if price is None:
         # 分類頁是表格時，價格在同一列的其他格：取品名後面第一個 $ 金額
         row = it.get("row", "")
@@ -223,4 +261,4 @@ def parse_detail(html: str, url: str) -> dict:
             img = abs_url(url, src.replace(" ", "%20"))
             break
     return {"name": name, "brand": _field(flat, "廠牌"), "volume": parse_volume(_field(flat, "容量")),
-            "abv": parse_abv(_field(flat, "酒精")), "price": price, "stock": stock, "image": img}
+            "abv": parse_abv(_field(flat, "酒精")), "vintage": _field(flat, "年份") or None, "price": price, "stock": stock, "image": img}

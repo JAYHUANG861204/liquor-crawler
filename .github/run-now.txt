@@ -1,3 +1,3 @@
 sites=chateaux
 chateaux_details=0
-2026-12-06T09:00:54Z
+2026-12-06T09:08:33Z
