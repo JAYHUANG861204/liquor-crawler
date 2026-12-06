@@ -78,6 +78,9 @@ def problems(p: dict) -> list[tuple[str, str]]:
     price = (pp or lp or 0) * TWD.get(cur, 1)
     if price and price < 30:
         out.append(("warn", "價格過低（< NT$30）"))
+    vol = p.get("volume_ml") or 0
+    if price and vol >= 250 and price < vol * 0.15:     # 750ml 不到 NT$113：多半是把「12瓶」「43%」讀成價格
+        out.append(("error", "以容量來看價格太低"))
     # 圖片 / 網址
     img = p.get("image") or ""
     if not img:

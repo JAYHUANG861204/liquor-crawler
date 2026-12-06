@@ -170,18 +170,35 @@ def crawl(limit: int | None = None) -> list[Product]:
     return out
 
 
+_NUM = r"(\d[\d,]*(?:\s\d{2,3}(?![\d%]))?)"   # 「$43 80」：網頁把數字拆成兩段時接回來
+
+
+def offer_price(text: str):
+    """回傳 (價格, 幾瓶的價格)。「優惠價：$4380」→ (4380, None)；「優惠價12瓶：$3000元」→ (3000, 12)。"""
+    m = re.search(r"優惠價\s*(?:(\d{1,3})\s*(?:瓶|入|支))?\s*[:：]?\s*\$?\s*" + _NUM, text)
+    if not m:
+        return None, None
+    price = to_num(m.group(2).replace(" ", ""))
+    if not price or price < 10:
+        return None, None
+    return price, (int(m.group(1)) if m.group(1) else None)
+
+
 def parse(c: dict, detail: str) -> Product | None:
     text = c["text"]
     name = c.get("name") or re.split(r"優惠價|\$", text)[0].strip()
     name = re.sub(r"\s*(詢問商品|加入詢價|歡迎詢價).*$", "", name).strip()
     if not name or BAD_NAME.search(name):
         return None
-    price = None
+    price, qty = None, None
     for src in (detail, text):
-        m = re.search(r"優惠價\s*[:：]?\s*\$?\s*([\d,]{2,9})", src or "")
-        if m:
-            price = to_num(m.group(1))
+        price, qty = offer_price(src or "")
+        if price:
             break
+    if qty and qty > 1:
+        # 「優惠價12瓶：$3000元」是整箱價：換算成每瓶，品名註明
+        name = f"{name}（{qty}瓶優惠 ${int(price):,}）"
+        price = round(price / qty)
     list_price = None
     m = re.search(r"(?:建議售價|市價|原價|定價)\s*[:：]?\s*\$?\s*([\d,]{2,9})", detail or "")
     if m:
@@ -197,6 +214,10 @@ def parse(c: dict, detail: str) -> Product | None:
         abv = float(m.group(1))
     # 品牌：品牌頁的名字，例如「美國勝駿馬酒廠 Sagamore」→ Sagamore
     bname = c.get("brand") or ""
+    # 迷你酒分類下的「威士忌(小)」「高粱酒(組)」、連結文字「view」都不是品牌
+    if re.search(r"^(威士忌|白蘭地|高粱酒|利口酒|龍舌蘭|蘭姆酒|伏特加|琴酒|清酒|燒酎|梅酒|葡萄酒|紅酒|白酒|香檳|啤酒|其他)\s*[(（]", bname) \
+            or re.fullmatch(r"\W*(view|more|看更多|更多)\W*", bname, re.I):
+        bname = ""
     if BAD_NAME.search(bname) or re.search(r"special offer|特惠|優惠|推薦", bname, re.I):
         bname = ""
     return Product(

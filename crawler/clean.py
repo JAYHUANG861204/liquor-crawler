@@ -26,7 +26,8 @@ NOT_LIQUOR = re.compile(r"開瓶器|酒杯|杯組|醒酒器|冰桶|酒架|禮袋
 EQUIPMENT = re.compile(r"酒櫃|醒酒器|醒酒瓶")  # 不用英文 wine cellar：很多酒莊叫 Wine Cellars
 # 飲料（不管有沒有容量都剔除）
 DRINK_NOT_ALCOHOL = re.compile(r"礦泉水|氣泡水|蘇打水|汽水|通寧水|碳酸水|可爾必思|無酒精|non-?alcoholic|0% alcohol|"
-                               r"mineral water|soda water|tonic water|sparkling water|ginger ale|\bwater$", re.I)
+                               r"mineral water|soda water|tonic water|sparkling water|ginger ale|\bwater$|"
+                               r"(?<!酒)(萊姆汁|檸檬汁|石榴汁|柳橙汁|果汁|糖漿|香蜜)(?!.*(酒|沙瓦|調飲|highball|sour|chu))|\b(lemon|lime|grenadine|orange)\s+juice\b|\bsyrup\b", re.I)
 COMMON_ML = (50, 100, 180, 187, 200, 300, 330, 350, 375, 500, 700, 720, 750, 1000, 1500, 1750, 1800, 3000)
 NAME_ONLY_BRAND = {"609", "9city", "cdf"}   # 這些網站沒有品牌欄位，品牌一律從品名判斷
 STOCK_MAP = [
@@ -70,7 +71,8 @@ def clean_product(p: dict) -> dict | None:
     # 商品沒圖時網站拿自己的 logo 當 og:image（iCheers 的 Logo_OG.png）
     if p.get("image") and re.search(r"logo[^/]*$", p["image"].split("?")[0], re.I):
         p["image"] = None
-    name = re.sub(r"\s+", " ", (p.get("name") or "")).strip()
+    name = re.sub(r"[\u200b-\u200f\u2060\ufeff]", "", p.get("name") or "")   # 看不見的零寬字元
+    name = re.sub(r"\s+", " ", name).strip()
     # 去掉開頭的標點和「(箱購優惠)」這類促銷前綴
     name = re.sub(r"^[.．·•\-–\s]+", "", name)
     name = re.sub(r"^[（(【\[](箱購|限時|限量|特價|優惠|預購|新品)[^)）】\]]{0,8}[)）】\]]\s*", "", name)

@@ -86,6 +86,9 @@ def row_fields(row: str) -> dict:
     m = re.search(r"年份\s*[:：]?\s*((?:19|20)\d{2}|N\.?V\.?)(?![\d])", row, re.I)
     if m:
         out["vintage"] = m.group(1).upper().replace(".", "") if not m.group(1)[0].isdigit() else m.group(1)
+    m = re.search(r"廠牌\s*[:：/]?\s*(.{1,60}?)\s+(?=產區|年份|品名)", row)
+    if m:
+        out["brand"] = m.group(1).strip()
     m = re.search(r"容量\s*[:：]?\s*([\d.,]+\s*(?:ml|cl|l|公升|毫升))", row, re.I)
     if m:
         out["volume"] = parse_volume(m.group(1))
@@ -153,8 +156,11 @@ def crawl(limit: int | None = None) -> list[Product]:
     state = load_state(SITE)
     fetched = state.setdefault("fetched", {})
     # 先開：從沒開過的 → 上次資料裡沒有圖的 → 最久沒更新的
-    order = sorted(items, key=lambda pid: (pid in fetched, bool((prev.get(pid) or {}).get("image")),
-                                           fetched.get(pid, ""), -int(pid)))
+    def need(pid):  # 上次資料不完整（沒有圖、圖是借的、沒記到廠牌欄）→ 先開
+        pv = prev.get(pid) or {}
+        ex = pv.get("extra") or {}
+        return bool(pv.get("image")) and not ex.get("image_borrowed") and "brand_field" in ex
+    order = sorted(items, key=lambda pid: (pid in fetched, need(pid), fetched.get(pid, ""), -int(pid)))
     todo = set(order[: (limit or MAX_DETAILS)])
     log.info("夏朵 這次打開 %d 個商品頁（其餘沿用上次）", len(todo))
     today = date.today().isoformat()
@@ -185,6 +191,7 @@ def crawl(limit: int | None = None) -> list[Product]:
     for p in out:
         if not p.image and _base(p.name) in by_base:
             p.image = by_base[_base(p.name)]
+            p.extra["image_borrowed"] = 1
             borrowed += 1
     if borrowed:
         log.info("夏朵 %d 筆沒有圖，借用同款酒其他年份的圖", borrowed)
@@ -213,14 +220,29 @@ def build(it: dict, detail: dict | None, prev: dict | None) -> Product | None:
     pv = prev or {}
     price = price or d.get("price") or pv.get("list_price")
     stock = stock or d.get("stock") or pv.get("stock")
-    brand_field = d.get("brand") or None
-    brand = brands.normalize(brand_field, name) if brand_field else (pv.get("brand") or brands.normalize(None, name))
+    pv_extra = pv.get("extra") or {}
+    # 廠牌：商品頁 → 列表的廠牌欄 → 上次商品頁記下的 → 從品名猜
+    # 有網站給的廠牌時只拿廠牌欄去對照（不再拿品名對中文表：「高登查理曼」是 Corton，不是 Gordon's）
+    if detail is not None:
+        brand_field = d.get("brand") or rf.get("brand") or ""
+    else:
+        brand_field = rf.get("brand") or pv_extra.get("brand_field")
+    if brand_field:
+        brand = brands.normalize(brand_field, "")
+    elif brand_field is None and pv.get("brand"):
+        brand = pv["brand"]
+    else:
+        brand = brands.normalize(None, name)
+    extra = {"brand_field": brand_field} if brand_field is not None else {}
+    if vintage:
+        extra["vintage"] = vintage
+    image = d.get("image") or (None if pv_extra.get("image_borrowed") else pv.get("image"))
     return Product(
         site=SITE, brand=brand, name=name,
         volume_ml=d.get("volume") or rf.get("volume") or pv.get("volume_ml") or parse_volume(name),
         abv=d.get("abv") or pv.get("abv"),
         list_price=price, promo_price=None, currency="TWD", stock=stock,
-        image=d.get("image") or pv.get("image"), url=it["url"],
+        image=image, url=it["url"], extra=extra,
     )
 
 

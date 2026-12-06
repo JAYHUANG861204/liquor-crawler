@@ -219,3 +219,32 @@ def test_chateaux_row_vintage_and_price():
     p = build({"name": "Bahans Haut Brion 歐比隆堡二軍", "row": r, "url": "u"}, None, None)
     assert (p.name, p.list_price, p.stock) == ("Bahans Haut Brion 歐比隆堡二軍 1995", 8550.0, "有貨")
     assert _base("Bahans Haut Brion 歐比隆堡二軍 1995") == _base("Bahans Haut Brion 歐比隆堡二軍 2004")
+
+
+def test_wine0222_offer_price():
+    from crawler.sites.wine0222 import offer_price
+    assert offer_price("優惠價：$4380 容量：700ML 酒精：61%") == (4380.0, None)
+    assert offer_price("優惠價12瓶：$3000元") == (3000.0, 12)
+    assert offer_price("優惠價 : $43 80 容量：700ML") == (4380.0, None)
+    assert offer_price("沒有價格") == (None, None)
+
+
+def test_clean_juice_and_zero_width():
+    from crawler.clean import clean_product
+    base = dict(site="my9", brand="", volume_ml=750.0, abv=None, list_price=120.0, promo_price=None,
+                currency="TWD", stock=None, image=None, url="https://x/5", extra={})
+    assert clean_product(dict(base, name="檸檬汁 / Lemon Juice")) is None
+    assert clean_product(dict(base, name="KAJU-HI 100%綜合果汁沙瓦340ML(24入)")) is not None
+    assert clean_product(dict(base, name="​​高登麥克菲爾 林克伍德25年"))["name"] == "高登麥克菲爾 林克伍德25年"
+
+
+def test_icheers_ignores_addon_prices_and_slogan():
+    from crawler.sites.icheers import parse_product
+    html = '''<html><head><title>Wilson Morgan Ben Nevis 1996 威爾森 班尼富 iCheers愛酒窩 讓你窩在家就能享受威士忌</title></head><body>
+    <div>選單 推薦商品 威士忌</div><h1>威爾森 班尼富 1996 18年</h1><div>700ml 酒精濃度 55%</div><div>總價$</div>
+    <div>加價優惠商品</div><div>Clos Manou 750ml 定價 $1,240 加購價 $ 960</div></body></html>'''
+    p = parse_product(html, "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/22716")
+    assert "iCheers" not in p.name and p.list_price is None and p.promo_price is None
+    html2 = html.replace("<div>總價$</div>", "<div>定價 $2,900 酒窩價 $ 2,298</div>")
+    p2 = parse_product(html2, "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/22716")
+    assert (p2.list_price, p2.promo_price) == (2900.0, 2298.0)

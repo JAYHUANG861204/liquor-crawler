@@ -116,6 +116,10 @@ def crawl(limit: int | None = None) -> list[Product]:
     return out
 
 
+SLOGAN = re.compile(r"\s*iCheers\s*愛酒窩.*$|\s*讓你窩在家就能享受.*$", re.I)
+MAIN_END = re.compile(r"加價優惠商品|加購優惠|加購價|推薦商品|你可能也喜歡|相關商品|瀏覽紀錄")
+
+
 def _meta(soup, prop):
     t = soup.find("meta", attrs={"property": prop}) or soup.find("meta", attrs={"name": prop})
     return (t.get("content") or "").strip() if t else ""
@@ -130,9 +134,10 @@ def parse_product(html: str, url: str) -> Product | None:
     sample(SITE, url, flat)
     title = _meta(soup, "og:title") or (soup.title.get_text() if soup.title else "")
     title = clean(re.split(r"\s[|｜\-–]\s|｜", title)[0])
+    title = SLOGAN.sub("", title).strip()
     h1 = soup.find(["h1", "h2"])
     zh = clean(h1.get_text()) if h1 else ""
-    name = zh or title
+    name = SLOGAN.sub("", zh or title).strip()
     if not name:
         return None
     # 英文名：「Johnnie Walker, "XR" Aged 21 Years …」逗號前是品牌
@@ -144,6 +149,12 @@ def parse_product(html: str, url: str) -> Product | None:
         full_name = f"{name} / {en}" if len(name) < 60 else name
     else:
         full_name = name
+    # 頁面下方的「加價優惠商品」「推薦商品」是別的酒：價格、容量、濃度只看前面主商品那段
+    #（主商品沒標價時，以前會誤抓到加購酒的「定價 $1,240」）
+    start = max(flat.find(name[:12]), 0)          # 從商品名稱之後找（避免選單上的「推薦商品」）
+    end = MAIN_END.search(flat, start)
+    if end:
+        flat = flat[:end.start()]
     # 價格：定價 $2,900 / 酒窩價 $ 2,298（只取主商品那一段，加購價不算）
     list_price = _price_after(flat, r"定價")
     own = _price_after(flat, r"酒窩價")
