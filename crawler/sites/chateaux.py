@@ -116,6 +116,9 @@ def crawl(limit: int | None = None) -> list[Product]:
                 cur["row"] = it["row"]
         queue += sorted(x for x in lists if x not in seen and x not in queue)
     log.info("夏朵 開了 %d 個列表頁，找到 %d 個商品", len(seen), len(items))
+    for pid in ["71", "72", "33621", "463", "472"] + list(items)[:6]:
+        if pid in items:
+            log.info("夏朵 列表範例 %s｜名=%s｜列=%s", pid, items[pid]["name"], items[pid]["row"][:300])
     if not items:
         raise RuntimeError("找不到任何商品連結")
 
