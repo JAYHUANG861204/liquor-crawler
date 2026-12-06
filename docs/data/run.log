@@ -1,31 +1,21 @@
-2026-12-06 09:01:27,844 INFO ==== 夏朵 Chateaux 開始 ====
-2026-12-06 09:02:35,442 INFO 夏朵 開了 36 個列表頁，找到 11807 個商品
-2026-12-06 09:02:35,443 INFO 夏朵 列表範例 71｜名=Bahans Haut Brion 歐比隆堡二軍｜列=種類 產區 Pessac-Léognan 年份 1995 品名 Bahans Haut Brion 歐比隆堡二軍 容量 750ml 庫存 OK 現金價 8,550 評分 WA:89 詢問單
-2026-12-06 09:02:35,443 INFO 夏朵 列表範例 72｜名=Bahans Haut Brion 歐比隆堡二軍｜列=種類 產區 Pessac-Léognan 年份 2004 品名 Bahans Haut Brion 歐比隆堡二軍 容量 750ml 庫存 6 現金價 8,700 評分 WA: 88 詢問單
-2026-12-06 09:02:35,443 INFO 夏朵 列表範例 33621｜名=Bahans Haut Brion 歐比隆堡二軍｜列=種類 產區 Pessac-Léognan 年份 1982 品名 Bahans Haut Brion 歐比隆堡二軍 容量 750ml 庫存 OK 現金價 13,000 評分 WA:85 詢問單
-2026-12-06 09:02:35,443 INFO 夏朵 列表範例 463｜名=Carruades de Lafite 拉菲二軍｜列=種類 產區 Pauillac 年份 2003 品名 Carruades de Lafite 拉菲二軍 容量 750ml 庫存 6 現金價 14,400 評分 WA: 91 詢問單
-2026-12-06 09:02:35,443 INFO 夏朵 列表範例 472｜名=Carruades de Lafite 拉菲二軍｜列=種類 產區 Pauillac 年份 2005 品名 Carruades de Lafite 拉菲二軍 容量 750ml 庫存 6 現金價 21,200 評分 WA:89 詢問單
-2026-12-06 09:02:35,443 INFO 夏朵 列表範例 30665｜名=Lien 銀蜥蜴旗艦紅酒 2019｜列=種類 廠牌 Maquis 產區 Valley de Aconcagua 年份 2019 品名 Lien 銀蜥蜴旗艦紅酒 容量 750ml 庫存 OK 現金價 2,200 評分 JS:94 詢問單
-2026-12-06 09:02:35,443 INFO 夏朵 列表範例 30663｜名=Gran Reserva Cabernet Sauvignon 銀面具特選卡本內蘇維翁 2019｜列=種類 廠牌 Maquis 產區 Valley de Aconcagua 年份 2019 品名 Gran Reserva Cabernet Sauvignon 銀面具特選卡本內蘇維翁 容量 750ml 庫存 OK 現金價 1,300 評分 WA:90 詢問單
-2026-12-06 09:02:35,443 INFO 夏朵 列表範例 30666｜名=Gran Reserva Cabernet Franc 銀菸斗特選卡本內弗朗 2019｜列=種類 廠牌 Maquis 產區 Valley de Aconcagua 年份 2019 品名 Gran Reserva Cabernet Franc 銀菸斗特選卡本內弗朗 容量 750ml 庫存 OK 現金價 1,300 評分 JS:92 詢問單
-2026-12-06 09:02:35,443 INFO 夏朵 列表範例 30664｜名=Gran Reserva Carmenere 銀翼鳥特選卡美內爾 2019｜列=種類 廠牌 Maquis 產區 Valley de Aconcagua 年份 2019 品名 Gran Reserva Carmenere 銀翼鳥特選卡美內爾 容量 750ml 庫存 OK 現金價 1,300 評分 JS:90 詢問單
-2026-12-06 09:02:35,443 INFO 夏朵 列表範例 13293｜名=Léoville Las-Cases 拉斯卡斯堡(JS年度百大) 2018｜列=種類 產區 St-Julien 年份 2018 品名 Léoville Las-Cases 拉斯卡斯堡(JS年度百大) 容量 750ml 庫存 OK 現金價 8,900 評分 WA:99 詢問單
-2026-12-06 09:02:35,443 INFO 夏朵 列表範例 13288｜名=La Mission Haut Brion 教堂堡 2018｜列=種類 廠牌 La Mission HB 年份 2018 品名 La Mission Haut Brion 教堂堡 容量 750ml 庫存 2 現金價 15,700 評分 WA:99 詢問單
-2026-12-06 09:02:35,535 INFO 夏朵 這次打開 0 個商品頁（其餘沿用上次）
-2026-12-06 09:02:35,748 INFO ==== 夏朵 Chateaux 結束：ok 11685 筆，68 秒 ====
-2026-12-06 09:02:36,427 INFO 清理完成：保留 19069 筆，剔除 1656 筆（無效品名、促銷公告、非酒類、重複）
-2026-12-06 09:02:36,610 INFO 共 19069 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
-2026-12-06 09:02:36,828 INFO 品質檢查 609：697 筆，嚴重問題 無
-2026-12-06 09:02:36,829 INFO 品質檢查 changi：1121 筆，嚴重問題 無
-2026-12-06 09:02:36,829 INFO 品質檢查 hk：306 筆，嚴重問題 無
-2026-12-06 09:02:36,829 INFO 品質檢查 9city：585 筆，嚴重問題 無
-2026-12-06 09:02:36,829 INFO 品質檢查 my9：2468 筆，嚴重問題 無
-2026-12-06 09:02:36,829 INFO 品質檢查 icheers：948 筆，嚴重問題 無
-2026-12-06 09:02:36,829 INFO 品質檢查 chateaux：10029 筆，嚴重問題 無
-2026-12-06 09:02:36,829 INFO 品質檢查 wine0222：2915 筆，嚴重問題 無
-2026-12-06 09:02:37,002 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
-2026-12-06 09:04:59,388 INFO Excel 縮圖 1485 / 1500
-2026-12-06 09:05:11,492 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
+2026-12-06 09:09:09,695 INFO ==== 夏朵 Chateaux 開始 ====
+2026-12-06 09:10:13,487 INFO 夏朵 開了 36 個列表頁，找到 11807 個商品
+2026-12-06 09:10:13,580 INFO 夏朵 這次打開 0 個商品頁（其餘沿用上次）
+2026-12-06 09:10:13,794 INFO 夏朵 255 筆沒有圖，借用同款酒其他年份的圖
+2026-12-06 09:10:13,850 INFO ==== 夏朵 Chateaux 結束：ok 11685 筆，64 秒 ====
+2026-12-06 09:10:14,639 INFO 清理完成：保留 20725 筆，剔除 0 筆（無效品名、促銷公告、非酒類、重複）
+2026-12-06 09:10:14,826 INFO 共 20725 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
+2026-12-06 09:10:15,063 INFO 品質檢查 609：697 筆，嚴重問題 無
+2026-12-06 09:10:15,063 INFO 品質檢查 changi：1121 筆，嚴重問題 無
+2026-12-06 09:10:15,063 INFO 品質檢查 hk：306 筆，嚴重問題 無
+2026-12-06 09:10:15,063 INFO 品質檢查 9city：585 筆，嚴重問題 無
+2026-12-06 09:10:15,063 INFO 品質檢查 my9：2468 筆，嚴重問題 無
+2026-12-06 09:10:15,063 INFO 品質檢查 icheers：948 筆，嚴重問題 無
+2026-12-06 09:10:15,063 INFO 品質檢查 chateaux：11685 筆，嚴重問題 無
+2026-12-06 09:10:15,063 INFO 品質檢查 wine0222：2915 筆，嚴重問題 無
+2026-12-06 09:10:15,251 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
+2026-12-06 09:11:52,512 INFO Excel 縮圖 1485 / 1500
+2026-12-06 09:12:05,847 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
 
 === 609（697 筆）===
   [可疑] 品牌未轉成英文: 124 筆（18%）
@@ -95,19 +85,22 @@
   [可疑] 品牌未轉成英文: 1 筆（0%）
          内宮前酒造場 | 内宮前酒造場 伊勢神 琴酒 內宮前酒造 伊勢神 工藝琴酒 iCheers愛酒窩 讓你窩在家就能享受威士忌 | 700.0 | 47.0 | None/None
 
-=== chateaux（10029 筆）===
-  [可疑] 沒有圖片: 354 筆（4%）
-         Haut Brion Second | Bahans Haut Brion 歐比隆堡二軍 | 750.0 | None | 13000.0/None
-         Haut Brion Second | Bahans Haut Brion 歐比隆堡二軍 | 750.0 | None | 8550.0/None
-  [可疑] 品牌未轉成英文: 104 筆（1%）
-         三和酒造 | 臥龍梅(がりゅうばい) 純米吟醸 無濾過生貯原酒 | 1800.0 | None | 2550.0/None
-         三諸杉 | 酒未來純米大吟釀 | 720.0 | None | 2700.0/None
-  [可疑] 沒有價格: 80 筆（1%）
-         Kaesler | The Bogan Shiraz 凱斯樂薄根園希哈紅酒 (100年老藤) | 750.0 | None | None/None
-         The Balvenie | 30 Year Single Malt 百富單一麥 (舊版) | 700.0 | None | None/None
-  [可疑] 品牌全大寫: 58 筆（1%）
-         D.R.C. | DRC Assortment (1/3/2/3/1/2) | 750.0 | None | 4444500.0/None
-         D.R.C. | DRC Assortment (1RC,3T,2R,3RSV,1GE,2E) | 750.0 | None | 4222300.0/None
+=== chateaux（11685 筆）===
+  [可疑] 沒有圖片: 1755 筆（15%）
+         Haut Brion | Haut Brion 歐比隆堡 1926 | None | None | 103400.0/None
+         Haut Brion | Haut Brion 歐比隆堡 1937 | None | None | 66700.0/None
+  [可疑] 沒有容量: 1656 筆（14%）
+         Haut Brion | Haut Brion 歐比隆堡 1926 | None | None | 103400.0/None
+         Haut Brion | Haut Brion 歐比隆堡 1937 | None | None | 66700.0/None
+  [可疑] 品牌未轉成英文: 135 筆（1%）
+         布根地 | Bourgogne Rouge 布根地紅酒 2022 | None | None | 1800.0/None
+         布根地 | Bourgogne Rouge 布根地紅酒 2023 | None | None | 2500.0/None
+  [可疑] 沒有價格: 81 筆（1%）
+         Chambolle Musigny | Chambolle Musigny 香波慕斯尼 2023 | None | None | None/None
+         Kaesler | The Bogan Shiraz 凱斯樂薄根園希哈紅酒 (100年老藤) 2017 | 750.0 | None | None/None
+  [可疑] 品牌全大寫: 58 筆（0%）
+         D.R.C. | DRC Assortment (1/3/2/3/1/2) 1989 | 750.0 | None | 4444500.0/None
+         D.R.C. | DRC Assortment (1RC,3T,2R,3RSV,1GE,2E) 1996 | 750.0 | None | 4222300.0/None
 
 === wine0222（2915 筆）===
   [可疑] 品牌未轉成英文: 145 筆（5%）
