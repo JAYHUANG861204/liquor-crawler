@@ -86,6 +86,9 @@ def row_fields(row: str) -> dict:
     m = re.search(r"年份\s*[:：]?\s*((?:19|20)\d{2}|N\.?V\.?)(?![\d])", row, re.I)
     if m:
         out["vintage"] = m.group(1).upper().replace(".", "") if not m.group(1)[0].isdigit() else m.group(1)
+    m = re.search(r"容量\s*[:：]?\s*([\d.,]+\s*(?:ml|cl|l|公升|毫升))", row, re.I)
+    if m:
+        out["volume"] = parse_volume(m.group(1))
     m = re.search(r"現金價\s*[:：]?\s*\$?\s*([\d,]{2,9})", row)
     if m:
         out["price"] = to_num(m.group(1))
@@ -149,7 +152,9 @@ def crawl(limit: int | None = None) -> list[Product]:
             prev[m.group(1)] = p
     state = load_state(SITE)
     fetched = state.setdefault("fetched", {})
-    order = sorted(items, key=lambda pid: (pid in fetched, fetched.get(pid, ""), -int(pid)))
+    # 先開：從沒開過的 → 上次資料裡沒有圖的 → 最久沒更新的
+    order = sorted(items, key=lambda pid: (pid in fetched, bool((prev.get(pid) or {}).get("image")),
+                                           fetched.get(pid, ""), -int(pid)))
     todo = set(order[: (limit or MAX_DETAILS)])
     log.info("夏朵 這次打開 %d 個商品頁（其餘沿用上次）", len(todo))
     today = date.today().isoformat()
@@ -212,7 +217,7 @@ def build(it: dict, detail: dict | None, prev: dict | None) -> Product | None:
     brand = brands.normalize(brand_field, name) if brand_field else (pv.get("brand") or brands.normalize(None, name))
     return Product(
         site=SITE, brand=brand, name=name,
-        volume_ml=d.get("volume") or pv.get("volume_ml") or parse_volume(name),
+        volume_ml=d.get("volume") or rf.get("volume") or pv.get("volume_ml") or parse_volume(name),
         abv=d.get("abv") or pv.get("abv"),
         list_price=price, promo_price=None, currency="TWD", stock=stock,
         image=d.get("image") or pv.get("image"), url=it["url"],
