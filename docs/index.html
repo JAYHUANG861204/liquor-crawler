@@ -30,11 +30,25 @@ select option,select optgroup{background:var(--sheet);color:var(--ink)}
 select:focus-visible,input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #ffd56b;outline-offset:2px}
 input::placeholder{color:#ffffffaa}
 main{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px) 48px}
-.sites{display:flex;flex-wrap:wrap;gap:10px;margin:-18px 0 22px;position:relative}
-.chip{background:var(--sheet);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:13px;box-shadow:0 2px 8px #0000000f;cursor:pointer;min-height:44px;text-align:left;color:var(--ink);font-family:inherit}
-.chip b{display:block;font-size:14px}
-.chip .st{font-size:12px}.ok{color:var(--ok)}.warn{color:var(--warn)}
-.chip[aria-pressed=true]{border-color:var(--band2);box-shadow:0 0 0 2px var(--band2)}
+/* 網站頁籤：一整條白色托盤，裡面等寬的頁籤；選到的填滿酒紅色 */
+.sites{display:flex;gap:4px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;margin:-22px 0 24px;position:relative;
+  background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:5px;box-shadow:0 6px 20px #0000001a}
+.chip{flex:1 0 auto;min-width:96px;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;gap:1px;background:transparent;border:0;border-radius:10px;padding:8px 11px;
+  min-height:56px;text-align:left;color:var(--ink);font-family:inherit;cursor:pointer;transition:background .15s}
+.chip:hover{background:light-dark(#f5eef0,#2a2124)}
+.chip b{font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+.chip .st{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.chip .st i{width:7px;height:7px;border-radius:50%;background:var(--ok);flex:none}
+.chip .st i.warn{background:var(--warn)}
+.chip[aria-pressed=true]{background:var(--band);color:#fff}
+.chip[aria-pressed=true] .st{color:#ffffffcc}
+.chip[aria-pressed=true] .st i{box-shadow:0 0 0 2px #ffffff55}
+.ok{color:var(--ok)}.warn{color:var(--warn)}
+@media(max-width:640px){
+  .sites{scrollbar-width:none;margin:-18px calc(-1*max(4vw,16px)) 20px;border-radius:0;border-left:0;border-right:0}
+  .sites::-webkit-scrollbar{display:none}
+  .chip{flex:none;min-width:124px}
+}
 .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:10px}
 .meta h2{font-size:20px;margin:0}
 .note{font-size:13px;color:var(--mute)}
@@ -71,7 +85,6 @@ details li{margin:6px 0;font-size:15px}
 .btn{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:8px;background:var(--band);color:#fff;text-decoration:none;font-size:14px;font-weight:500;border:0;cursor:pointer;font-family:inherit}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .more{display:flex;justify-content:center;padding:16px}
-.chip .t{display:block;font-size:11px;color:var(--mute)}
 .lb{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;background:#000a;backdrop-filter:blur(2px)}
 .lb[hidden]{display:none}
 .lb-box{position:relative;background:var(--sheet);color:var(--ink);border-radius:14px;max-width:min(560px,100%);width:100%;max-height:calc(100vh - 32px);overflow:auto;box-shadow:0 20px 60px #0008;padding:20px}
@@ -96,7 +109,7 @@ details li{margin:6px 0;font-size:15px}
 <body>
 <header class="band">
   <h1>酒類比價表</h1>
-  <p class="sub" id="sub">6 個酒類電商的商品、容量、濃度、價格與庫存，每天自動更新。</p>
+  <p class="sub" id="sub">各酒類網站的商品、容量、濃度、價格與庫存，每天自動更新。</p>
   <div class="ctl">
     <label>網站<select id="fSite"></select></label>
     <label>品牌（英文為主）<select id="fBrand"></select></label>
@@ -153,12 +166,15 @@ window.__imgFail=img=>{
 
 const fillSites=()=>{
   $('fSite').innerHTML='<option value="">全部網站</option>'+Object.values(SITES).map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('');
-  $('sites').innerHTML=Object.values(SITES).map(s=>{
-    const ok=(s.status==='ok'||s.status==='demo'||s.status==='local')&&s.count>0;
+  const total=Object.values(SITES).reduce((a,x)=>a+(x.count||0),0);
+  const tab=(k,name,count,stale,tip)=>`<button class="chip" data-k="${esc(k)}" aria-pressed="false" title="${esc(tip)}"><b>${esc(name)}</b><span class="st">${k?`<i class="${stale?'warn':''}"></i>`:''}${Number(count).toLocaleString('en')} 筆</span></button>`;
+  $('sites').innerHTML=tab('','全部網站',total,false,'顯示所有網站')+Object.values(SITES).map(s=>{
     const lbl=s.status==='demo'?'示範資料':s.status==='ok'?'正常':s.status==='local'?'自己電腦更新':s.status==='local-none'?'待自己電腦執行':s.status==='empty'?'這次沒抓到':s.status==='error'?'抓取失敗':'未執行';
-    return `<button class="chip" data-k="${esc(s.id)}" aria-pressed="false"><b>${esc(s.name)}</b><span class="st ${ok?'ok':'warn'}">● ${esc(lbl)}・${s.count} 筆</span><span class="t">更新：${esc(fmtTime(s.last_success))}</span></button>`}).join('');
-  $('notes').innerHTML=Object.values(SITES).map(s=>`<li><b>${esc(s.name)}</b>（${esc(s.how)}）：${esc(s.message||'—')}</li>`).join('');
-  document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{st.site=st.site===c.dataset.k?'':c.dataset.k;show=PAGE;fillBrands();render()}));
+    const age=s.last_success?(Date.now()-new Date(s.last_success))/864e5:99;
+    const stale=!s.count||age>3||s.status==='error'||s.status==='empty';   // 超過 3 天沒更新、失敗或沒資料：橘點
+    return tab(s.id,s.name,s.count||0,stale,`${lbl}・更新：${fmtTime(s.last_success)}`)}).join('');
+  $('notes').innerHTML=Object.values(SITES).map(s=>`<li><b>${esc(s.name)}</b>（${esc(s.how)}）：${esc(s.message||'—')}・最後更新 ${esc(fmtTime(s.last_success))}</li>`).join('');
+  document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{st.site=c.dataset.k;show=PAGE;fillBrands();render()}));
 };
 const fillBrands=()=>{
   const bs=[...new Set(D.filter(r=>!st.site||r.site===st.site).map(r=>r.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'en'));
@@ -236,7 +252,7 @@ document.addEventListener('keydown',e=>{if($('lb').hidden)return;
 // 本機報表（report.html）把資料直接放在網頁裡；網站版則從 data/ 讀取
 (window.__PRODUCTS__&&window.__SITES__?Promise.resolve([window.__PRODUCTS__,window.__SITES__]):
  Promise.all([fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()),fetch('data/sites.json',{cache:'no-store'}).then(r=>r.json())]))
-.then(([p,s])=>{D=p;SITES=Object.fromEntries(s.sites.map(x=>[x.id,x]));$('sub').textContent=`6 個酒類電商，共 ${p.length} 件商品。最後更新：${fmtTime(s.updated)}`;
+.then(([p,s])=>{D=p;SITES=Object.fromEntries(s.sites.map(x=>[x.id,x]));$('sub').textContent=`${s.sites.length} 個酒類網站，共 ${p.length.toLocaleString('en')} 件商品。最後更新：${fmtTime(s.updated)}`;
   if(st.site&&!SITES[st.site])st.site='';fillSites();fillBrands();render()})
 .catch(e=>{$('cnt').textContent='資料載入失敗';$('rows').innerHTML=`<tr><td colspan="8" class="empty">讀不到 data/products.json：${esc(e.message)}</td></tr>`});
 }
