@@ -248,3 +248,11 @@ def test_icheers_ignores_addon_prices_and_slogan():
     html2 = html.replace("<div>總價$</div>", "<div>定價 $2,900 酒窩價 $ 2,298</div>")
     p2 = parse_product(html2, "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/22716")
     assert (p2.list_price, p2.promo_price) == (2900.0, 2298.0)
+
+
+def test_clean_uses_site_brand_field():
+    from crawler.clean import clean_product
+    p = dict(site="chateaux", brand="Gordon's", name="Corton Grand Cru 高登特級園 2013", volume_ml=750.0, abv=None,
+             list_price=10000.0, promo_price=None, currency="TWD", stock=None, image=None, url="u",
+             extra={"brand_field": "Albert Bichot"})
+    assert clean_product(p)["brand"] == "Albert Bichot"

@@ -150,7 +150,7 @@ def _english_part(text: str) -> str:
     """取出中英混寫裡的英文部分，例如 'Kongsgaard 康士嘉酒莊' → 'Kongsgaard'。"""
     parts = re.findall(r"(?:\d+(?:st|nd|rd|th)\s|[A-Za-zÀ-ÖØ-öø-ÿ])[A-Za-zÀ-ÖØ-öø-ÿ0-9'’&.\- ]*[A-Za-zÀ-ÖØ-öø-ÿ0-9.'’]", text or "", re.I)
     unit = re.compile(r"^(\d+\s*)?(ml|cl|l|lt|ltr|abv|vol|yo|yrs?|years?|x)$", re.I)
-    parts = [re.sub(r"^(ml|cl|ltr|lt|l)\b\s*", "", p.strip(), flags=re.I) for p in parts]
+    parts = [re.sub(r"^(ml|cl|ltr|lt|l)(?=\s|$)\s*", "", p.strip(), flags=re.I) for p in parts]
     parts = [p for p in parts if len(p) >= 2 and not unit.match(p)]
     return parts[0] if parts else ""
 
@@ -172,7 +172,7 @@ for _b in list(ZH_EN.values()) + EN_MULTI + EXTRA_CANON:
     CANON.setdefault(_ckey(_b), _b)
 
 
-ALIAS = {"ocho8": "Ocho"}
+ALIAS = {"ocho8": "Ocho", "moetetchandon": "Moët & Chandon", "veuveclicquotponsardin": "Veuve Clicquot"}
 
 
 def _canon(b: str) -> str:

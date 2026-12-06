@@ -94,7 +94,11 @@ def clean_product(p: dict) -> dict | None:
     p["name"] = name
 
     # 品牌
-    if p["site"] in NAME_ONLY_BRAND or bad_brand(p.get("brand")):
+    field = ((p.get("extra") or {}).get("brand_field") or "").strip()
+    if field and not bad_brand(field):
+        # 網站有給廠牌欄（夏朵）：只用廠牌欄，不拿品名對中文表（「高登特級園」是 Corton，不是 Gordon's）
+        p["brand"] = brands.normalize(field, "")
+    elif p["site"] in NAME_ONLY_BRAND or bad_brand(p.get("brand")):
         p["brand"] = brands.normalize(None, name)
     else:
         p["brand"] = brands.normalize(p.get("brand"), name)
