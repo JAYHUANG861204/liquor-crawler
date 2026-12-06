@@ -252,7 +252,8 @@ document.addEventListener('keydown',e=>{if($('lb').hidden)return;
 // 本機報表（report.html）把資料直接放在網頁裡；網站版則從 data/ 讀取
 (window.__PRODUCTS__&&window.__SITES__?Promise.resolve([window.__PRODUCTS__,window.__SITES__]):
  Promise.all([fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()),fetch('data/sites.json',{cache:'no-store'}).then(r=>r.json())]))
-.then(([p,s])=>{D=p;SITES=Object.fromEntries(s.sites.map(x=>[x.id,x]));$('sub').textContent=`${s.sites.length} 個酒類網站，共 ${p.length.toLocaleString('en')} 件商品。最後更新：${fmtTime(s.updated)}`;
+.then(([p,s])=>{D=p;s.sites=s.sites.filter(x=>x.name);   // 舊版程式上傳時可能夾帶已移除的網站（沒有名稱）：不顯示
+  SITES=Object.fromEntries(s.sites.map(x=>[x.id,x]));$('sub').textContent=`${s.sites.length} 個酒類網站，共 ${p.length.toLocaleString('en')} 件商品。最後更新：${fmtTime(s.updated)}`;
   if(st.site&&!SITES[st.site])st.site='';fillSites();fillBrands();render()})
 .catch(e=>{$('cnt').textContent='資料載入失敗';$('rows').innerHTML=`<tr><td colspan="8" class="empty">讀不到 data/products.json：${esc(e.message)}</td></tr>`});
 }
