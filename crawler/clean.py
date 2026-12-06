@@ -29,7 +29,7 @@ DRINK_NOT_ALCOHOL = re.compile(r"礦泉水|氣泡水|蘇打水|汽水|通寧水|
                                r"mineral water|soda water|tonic water|sparkling water|ginger ale|\bwater$|"
                                r"(?<!酒)(萊姆汁|檸檬汁|石榴汁|柳橙汁|果汁|糖漿|香蜜)(?!.*(酒|沙瓦|調飲|highball|sour|chu))|\b(lemon|lime|grenadine|orange)\s+juice\b|\bsyrup\b", re.I)
 COMMON_ML = (50, 100, 180, 187, 200, 300, 330, 350, 375, 500, 700, 720, 750, 1000, 1500, 1750, 1800, 3000)
-NAME_ONLY_BRAND = {"609", "9city", "cdf"}   # 這些網站沒有品牌欄位，品牌一律從品名判斷
+NAME_ONLY_BRAND = {"609", "9city"}   # 這些網站沒有品牌欄位，品牌一律從品名判斷
 STOCK_MAP = [
     (re.compile(r"缺貨|售完|售罄|sold out|out of stock", re.I), "缺貨"),
     (re.compile(r"少量|few left|僅剩", re.I), "少量"),

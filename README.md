@@ -20,7 +20,6 @@
 | `changi` | [iShopChangi](https://www.ishopchangi.com/en/category/wine-and-spirits) | 瀏覽器開分類頁、按 LOAD MORE | 需要觀察 |
 | `609` | [酒條通 609](https://www.609.com.tw/) | 瀏覽器開分類頁 | 需要觀察 |
 | `hk` | [DUTY ZERO 香港](https://www.dutyzero.com.hk/) | 瀏覽器抓分類頁 | 試跑中（被擋就改自己電腦跑） |
-| `cdf` | [中免日上](https://www.cdfsunrise.com/) | 瀏覽器（App 型網站） | **自己電腦跑**（實驗中） |
 
 某個網站失敗時，會保留它上一次成功的資料，網頁上的網站卡片會顯示「抓取失敗」和最後更新時間。
 
