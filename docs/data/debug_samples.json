@@ -31,6 +31,30 @@
    "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
   },
   {
+   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_gray_mode",
+   "method": "GET",
+   "post": "",
+   "body": "{\"configs\":{\"sq_gray_mode\":\"{\\n  \\\"list\\\": [600877578],\\n  \\\"startTime\\\":1703470119000,\\n  \\\"endTime\\\": 1703473200000\\n}\"}}"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
+   "method": "GET",
+   "post": "",
+   "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/prod/shophomeproducts?MerchantId=612141431&PartId=1193641",
+   "method": "GET",
+   "post": "",
+   "body": "{\"list\":[{\"shipperId\":0,\"productId\":\"p16167813\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":null,\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"priceDiscount\":null,\"priceType\":0,\"price\":960,\"brandId\":27951,\"masterCategoryId\":3003,\"categoryId\":3036,\"thirdCategoryId\":2820,\"stock\":20,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":null,\"exchangeInfo\":null,\"futurePrice\":null,\"futurePriceQty\":null,\"catalogId\":\"c86042533\",\"catalogInfo\":{\"catalogId\":\"c86042533\",\"sku\":\"A012561\",\"price\":960,\"catalogStock\":20,\"propertyList\":[{\"name\":null,\"value\":null,\"picUrl\":null,\"sort\":0}],\"weight\":0,\"picUrl\":null,\"limitNum\":1,\"limitType\":0,\"effectivePeriod\":null,\"attr\":null,\"volume\":0},\"hiddenPrice\":null,\"timesta"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
+   "method": "GET",
+   "post": "",
+   "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
+  },
+  {
    "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
    "method": "GET",
    "post": "",
@@ -49,12 +73,6 @@
    "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
   },
   {
-   "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
-   "method": "GET",
-   "post": "",
-   "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
-  },
-  {
    "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
    "method": "POST",
    "post": "{\"pageIndex\":1,\"refreshProduct\":true,\"partId\":384316,\"pageSize\":20}",
@@ -67,82 +85,52 @@
    "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
   },
   {
-   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
-   "method": "GET",
-   "post": "",
-   "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":2,\"refreshProduct\":true,\"partId\":384316,\"pageSize\":20}",
+   "body": "{\"count\":7,\"recordCount\":123,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p16087263\",\"subMerchantId\":612141431,\"activityId\":500023981,\"activityProductId\":504336397,\"activityStock\":9,\"activityType\":3,\"activityStatus\":1,\"activityInfo\":{\"activityId\":500023981,\"activityName\":\"26 - 12月中國白酒\",\"activityStock\":0,\"activityType\":3,\"activityStatus\":1,\"discountInfo\":null,\"discount\":null,\"reducePrice\":null,\"discountType\":1,\"timestamp\":0,\"stockType\":null},\"promotionActivityInfo\":null,\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"HK$1332 活動價\",\"discount\":9,\"priceDiscount\":null,\"activityDiscount\":9,\"flashDiscountType\":1,\"priceType\":3,\"price\":1332,\"vipPrice\":0,\"originalPrice\":1480,\"reducePrice\":148,\"brandId\":27174,\"masterCategoryId\":3003,\"categoryId\":3041,\"thirdCategoryId\":1250,\"stock\":9,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
    "method": "POST",
-   "post": "{\"pageIndex\":1,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
-   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":{\"brandList\":[{\"id\":14303,\"name\":\"Penfolds\",\"cnName\":\"奔富\",\"enName\":\"Penfolds\",\"firstLetter\":null,\"pic\":null},{\"id\":28023,\"name\":\"Albert Bichot\",\"cnName\":\"亞柏彼修酒莊\",\"enName\":\"Albert Bichot\",\"firstLetter\":null,\"pic\":null},{\"id\":100057,\"name\":\"M.Chapoutier\",\"cnName\":\"莎普蒂爾酒莊\",\"enName\":\"M.Chapoutier\",\"firstLetter\":null,\"pic\":null},{\"id\":27926,\"name\":\"路易拉圖\",\"cnName\":\"路易拉圖\",\"enName\":\"Louis Latour\",\"firstLetter\":null,\"pic\":null},{\"id\":28034,\"name\":\"Rene Bouvier\",\"cnName\":\"瑞納布威\",\"enName\":\"Rene Bouvier\",\"firstLetter\":null,\"pic\":null},{\"id\":30942,\"name\":\"Masi\",\"cnName\":\"瑪希\",\"enName\":\"Masi\",\"firstLetter\":null,\"pic\":null},{\"id\":31240,\"name\":\"波特嘉\",\"cnName\":\"波特嘉\",\"enName\":\"Bottega\",\"firstLetter\":null,\"pic\":null},{\"id\":30884,\"name\":\"Amuse Bouche\",\"cnName\":\"悦唇\",\"enName\":\"Amuse Bouche\",\"firstLetter\":null,\"pic\":null},{\"id\":31292,\"name\":\"吉哈伯通\",\"cnName\":\"吉哈伯通\",\"enName"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
-   "method": "GET",
-   "post": "",
-   "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
-   "method": "GET",
-   "post": "",
-   "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
+   "post": "{\"pageIndex\":3,\"refreshProduct\":true,\"partId\":384316,\"pageSize\":20}",
+   "body": "{\"count\":7,\"recordCount\":123,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15830948\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":null,\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"priceDiscount\":null,\"priceType\":0,\"price\":748,\"brandId\":31186,\"masterCategoryId\":3003,\"categoryId\":3041,\"thirdCategoryId\":1250,\"stock\":2,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":null,\"exchangeInfo\":null,\"futurePrice\":null,\"futurePriceQty\":null,\"catalogId\":\"c85656416\",\"catalogInfo\":{\"catalogId\":\"c85656416\",\"sku\":\"D000360\",\"price\":748,\"catalogStock\":2,\"propertyList\":[{\"name\":null,\"value\":null,\"picUrl\":null,\"sort\":0}],\"weight\":0,\"picUrl\":null,\"limitNum\":0,\"limitType\":0,\"effective"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
    "method": "POST",
-   "post": "{\"pageIndex\":1,\"refreshProduct\":true,\"partId\":384350,\"pageSize\":20}",
-   "body": "{\"count\":6,\"recordCount\":115,\"filterList\":{\"brandList\":[{\"id\":26390,\"name\":\"Hennessy\",\"cnName\":\"轩尼诗\",\"enName\":\"Hennessy\",\"firstLetter\":null,\"pic\":null},{\"id\":27973,\"name\":\"Camus\",\"cnName\":\"卡慕\",\"enName\":\"Camus\",\"firstLetter\":null,\"pic\":null},{\"id\":27140,\"name\":\"Remy Martin\",\"cnName\":\"人頭馬\",\"enName\":\"Remy Martin\",\"firstLetter\":null,\"pic\":null},{\"id\":26391,\"name\":\"Martell\",\"cnName\":\"馬爹利\",\"enName\":\"Martell\",\"firstLetter\":null,\"pic\":null},{\"id\":30989,\"name\":\"Duc de Fugue\",\"cnName\":\"帝佛卡\",\"enName\":\"Duc de Fugue\",\"firstLetter\":null,\"pic\":null},{\"id\":27942,\"name\":\"Courvoisier\",\"cnName\":\"拿破崙\",\"enName\":\"Courvoisier\",\"firstLetter\":null,\"pic\":null},{\"id\":31647,\"name\":\"豪達\",\"cnName\":\"豪達\",\"enName\":\"Baron Otard\",\"firstLetter\":null,\"pic\":null},{\"id\":28012,\"name\":\"Chabot\",\"cnName\":\"金堡\",\"enName\":\"Chabot\",\"firstLetter\":null,\"pic\":null},{\"id\":27165,\"name\":\"聖雷米\",\"cnName\":\"圣雷米\",\"enName\":\"St-Rémy\",\"firstLetter\":n"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
-   "method": "GET",
-   "post": "",
-   "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
-   "method": "GET",
-   "post": "",
-   "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
+   "post": "{\"pageIndex\":4,\"refreshProduct\":true,\"partId\":384316,\"pageSize\":20}",
+   "body": "{\"count\":7,\"recordCount\":123,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15826182\",\"subMerchantId\":612141431,\"activityId\":500023981,\"activityProductId\":504336388,\"activityStock\":6,\"activityType\":3,\"activityStatus\":1,\"activityInfo\":{\"activityId\":500023981,\"activityName\":\"26 - 12月中國白酒\",\"activityStock\":0,\"activityType\":3,\"activityStatus\":1,\"discountInfo\":null,\"discount\":null,\"reducePrice\":null,\"discountType\":1,\"timestamp\":0,\"stockType\":null},\"promotionActivityInfo\":null,\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"HK$275 活動價\",\"discount\":6.6,\"priceDiscount\":null,\"activityDiscount\":6.6,\"flashDiscountType\":1,\"priceType\":3,\"price\":275,\"vipPrice\":0,\"originalPrice\":415,\"reducePrice\":140,\"brandId\":28042,\"masterCategoryId\":3003,\"categoryId\":3041,\"thirdCategoryId\":1250,\"stock\":6,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCoun"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
    "method": "POST",
-   "post": "{\"pageIndex\":1,\"refreshProduct\":true,\"partId\":384541,\"pageSize\":20}",
-   "body": "{\"count\":7,\"recordCount\":140,\"filterList\":{\"brandList\":[{\"id\":27948,\"name\":\"絕對\",\"cnName\":\"绝对\",\"enName\":\"Absolut\",\"firstLetter\":null,\"pic\":null},{\"id\":27977,\"name\":\"百加得\",\"cnName\":\"百加得\",\"enName\":\"Bacardi\",\"firstLetter\":null,\"pic\":null},{\"id\":28009,\"name\":\"灰雁\",\"cnName\":\"灰雁\",\"enName\":\"Grey Goose\",\"firstLetter\":null,\"pic\":null},{\"id\":26910,\"name\":\"Jagermeister\",\"cnName\":\"野格\",\"enName\":\"Jagermeister\",\"firstLetter\":null,\"pic\":null},{\"id\":28003,\"name\":\"百利\",\"cnName\":\"百利\",\"enName\":\"Bailey's\",\"firstLetter\":null,\"pic\":null},{\"id\":27953,\"name\":\"培恩\",\"cnName\":\"培恩\",\"enName\":\"Patron\",\"firstLetter\":null,\"pic\":null},{\"id\":28018,\"name\":\"亨利爵士\",\"cnName\":\"亨利爵士\",\"enName\":\"Hendrick's\",\"firstLetter\":null,\"pic\":null},{\"id\":31143,\"name\":\"Roku\",\"cnName\":\"六\",\"enName\":\"Roku\",\"firstLetter\":null,\"pic\":null},{\"id\":31179,\"name\":\"Tanqueray\",\"cnName\":\"添加利\",\"enName\":\"Tanqueray\",\"firstLetter\":null,\"pic\":null},{\"id\":31511,\"name"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
-   "method": "GET",
-   "post": "",
-   "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
-   "method": "GET",
-   "post": "",
-   "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
+   "post": "{\"pageIndex\":5,\"refreshProduct\":true,\"partId\":384316,\"pageSize\":20}",
+   "body": "{\"count\":7,\"recordCount\":123,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15817873\",\"subMerchantId\":612141431,\"activityId\":500023981,\"activityProductId\":504336436,\"activityStock\":1,\"activityType\":3,\"activityStatus\":1,\"activityInfo\":{\"activityId\":500023981,\"activityName\":\"26 - 12月中國白酒\",\"activityStock\":0,\"activityType\":3,\"activityStatus\":1,\"discountInfo\":null,\"discount\":null,\"reducePrice\":null,\"discountType\":1,\"timestamp\":0,\"stockType\":null},\"promotionActivityInfo\":null,\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"HK$17751 活動價\",\"discount\":3.5,\"priceDiscount\":null,\"activityDiscount\":3.5,\"flashDiscountType\":1,\"priceType\":3,\"price\":17751,\"vipPrice\":0,\"originalPrice\":50715,\"reducePrice\":32964,\"brandId\":28043,\"masterCategoryId\":3003,\"categoryId\":3041,\"thirdCategoryId\":1250,\"stock\":1,\"showSaleOut\":false,\"symbol\":\"HK$\",\"cat"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
    "method": "POST",
-   "post": "{\"pageIndex\":1,\"refreshProduct\":true,\"partId\":384430,\"pageSize\":20}",
-   "body": "{\"count\":4,\"recordCount\":66,\"filterList\":{\"brandList\":[{\"id\":27957,\"name\":\"Moet & Chandon\",\"cnName\":\"酩悦\",\"enName\":\"Moet & Chandon\",\"firstLetter\":null,\"pic\":null},{\"id\":30885,\"name\":\"Delamotte\",\"cnName\":\"德拉夢\",\"enName\":\"Delamotte\",\"firstLetter\":null,\"pic\":null},{\"id\":30941,\"name\":\"Bollinger\",\"cnName\":\"堡林爵\",\"enName\":\"Bollinger\",\"firstLetter\":null,\"pic\":null},{\"id\":27958,\"name\":\"凱歌香檳\",\"cnName\":\"凱歌香檳\",\"enName\":\"Veuve Clicquot\",\"firstLetter\":null,\"pic\":null},{\"id\":31178,\"name\":\"Ruinart\",\"cnName\":\"瑞纳特\",\"enName\":\"Ruinart\",\"firstLetter\":null,\"pic\":null},{\"id\":31525,\"name\":\"Henri Giraud\",\"cnName\":\"亨利·吉羅\",\"enName\":\"Henri Giraud\",\"firstLetter\":null,\"pic\":null},{\"id\":28004,\"name\":\"Dom Perignon\",\"cnName\":\"唐培裡儂\",\"enName\":\"Dom Perignon\",\"firstLetter\":null,\"pic\":null},{\"id\":30883,\"name\":\"路易王妃\",\"cnName\":\"路易王妃\",\"enName\":\"Louis Roederer\",\"firstLetter\":null,\"pic\":null},{\"id\":30958,\"name\":\"黑桃A\",\"cnName\":\"黑桃A\""
+   "post": "{\"pageIndex\":6,\"refreshProduct\":true,\"partId\":384316,\"pageSize\":20}",
+   "body": "{\"count\":7,\"recordCount\":123,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15922024\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":null,\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"priceDiscount\":null,\"priceType\":0,\"price\":3725,\"brandId\":27173,\"masterCategoryId\":3003,\"categoryId\":3041,\"thirdCategoryId\":1250,\"stock\":0,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":null,\"exchangeInfo\":null,\"futurePrice\":null,\"futurePriceQty\":null,\"catalogId\":\"c85766202\",\"catalogInfo\":{\"catalogId\":\"c85766202\",\"sku\":\"D000624\",\"price\":3725,\"catalogStock\":0,\"propertyList\":[{\"name\":null,\"value\":null,\"picUrl\":null,\"sort\":0}],\"weight\":0,\"picUrl\":null,\"limitNum\":0,\"limitType\":0,\"effecti"
   },
   {
-   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
-   "method": "GET",
-   "post": "",
-   "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":7,\"refreshProduct\":true,\"partId\":384316,\"pageSize\":20}",
+   "body": "{\"count\":7,\"recordCount\":123,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15817812\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":null,\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"priceDiscount\":null,\"priceType\":0,\"price\":318,\"brandId\":27174,\"masterCategoryId\":3003,\"categoryId\":3041,\"thirdCategoryId\":1250,\"stock\":0,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":null,\"exchangeInfo\":null,\"futurePrice\":null,\"futurePriceQty\":null,\"catalogId\":\"c85639827\",\"catalogInfo\":{\"catalogId\":\"c85639827\",\"sku\":\"D000269\",\"price\":318,\"catalogStock\":0,\"propertyList\":[{\"name\":null,\"value\":null,\"picUrl\":null,\"sort\":0}],\"weight\":0,\"picUrl\":null,\"limitNum\":0,\"limitType\":0,\"effective"
   },
   {
-   "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
-   "method": "GET",
-   "post": "",
-   "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":8,\"refreshProduct\":true,\"partId\":384316,\"pageSize\":20}",
+   "body": "{\"count\":0,\"recordCount\":0,\"filterList\":null,\"selectedList\":null,\"list\":null,\"searchResult\":null,\"brandInfoList\":null,\"firstCategoryList\":null,\"searchBrandList\":null,\"nonSupportSearch\":false,\"resultRecList\":null,\"productGroupName\":null,\"nextPageIndex\":0,\"recRequestId\":null,\"recSource\":null,\"activityInfo\":null,\"searchAttachment\":null,\"wordInfo\":null,\"resultProducts\":null}"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":9,\"refreshProduct\":true,\"partId\":384316,\"pageSize\":20}",
+   "body": "{\"count\":0,\"recordCount\":0,\"filterList\":null,\"selectedList\":null,\"list\":null,\"searchResult\":null,\"brandInfoList\":null,\"firstCategoryList\":null,\"searchBrandList\":null,\"nonSupportSearch\":false,\"resultRecList\":null,\"productGroupName\":null,\"nextPageIndex\":0,\"recRequestId\":null,\"recSource\":null,\"activityInfo\":null,\"searchAttachment\":null,\"wordInfo\":null,\"resultProducts\":null}"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
@@ -159,96 +147,157 @@
   {
    "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
    "method": "POST",
-   "post": "{\"MerchantId\":612141431,\"PageIndex\":1,\"QueryActivityFlag\":true,\"partId\":1193403,\"pageSize\":25}",
-   "body": "{\"count\":7,\"recordCount\":122,\"filterList\":{\"brandList\":[{\"id\":27954,\"name\":\"Kavalan\",\"cnName\":\"噶瑪蘭\",\"enName\":\"Kavalan\",\"firstLetter\":null,\"pic\":null},{\"id\":27931,\"name\":\"Royal Salute\",\"cnName\":\"皇家礼炮\",\"enName\":\"Royal Salute\",\"firstLetter\":null,\"pic\":null},{\"id\":27998,\"name\":\"The Balvenie\",\"cnName\":\"百富\",\"enName\":\"The Balvenie\",\"firstLetter\":null,\"pic\":null},{\"id\":28028,\"name\":\"The Glen Grant\",\"cnName\":\"格兰冠\",\"enName\":\"The Glen Grant\",\"firstLetter\":null,\"pic\":null},{\"id\":30875,\"name\":\"布萊迪\",\"cnName\":\"布萊迪\",\"enName\":\"Bruichladdich\",\"firstLetter\":null,\"pic\":null},{\"id\":26389,\"name\":\"Chivas Regal\",\"cnName\":\"芝華士\",\"enName\":\"Chivas Regal\",\"firstLetter\":null,\"pic\":null},{\"id\":27933,\"name\":\"Dewar's\",\"cnName\":\"帝王\",\"enName\":\"Dewar's\",\"firstLetter\":null,\"pic\":null},{\"id\":100087,\"name\":\"Nagahama\",\"cnName\":\"長濱\",\"enName\":\"Nagahama\",\"firstLetter\":null,\"pic\":null},{\"id\":26388,\"name\":\"Johnnie Walker\",\"cnName\":"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
-   "method": "GET",
-   "post": "",
-   "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
-   "method": "GET",
-   "post": "",
-   "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
+   "post": "{\"pageIndex\":1,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":{\"brandList\":[{\"id\":14303,\"name\":\"Penfolds\",\"cnName\":\"奔富\",\"enName\":\"Penfolds\",\"firstLetter\":null,\"pic\":null},{\"id\":28023,\"name\":\"Albert Bichot\",\"cnName\":\"亞柏彼修酒莊\",\"enName\":\"Albert Bichot\",\"firstLetter\":null,\"pic\":null},{\"id\":100057,\"name\":\"M.Chapoutier\",\"cnName\":\"莎普蒂爾酒莊\",\"enName\":\"M.Chapoutier\",\"firstLetter\":null,\"pic\":null},{\"id\":27926,\"name\":\"路易拉圖\",\"cnName\":\"路易拉圖\",\"enName\":\"Louis Latour\",\"firstLetter\":null,\"pic\":null},{\"id\":28034,\"name\":\"Rene Bouvier\",\"cnName\":\"瑞納布威\",\"enName\":\"Rene Bouvier\",\"firstLetter\":null,\"pic\":null},{\"id\":30942,\"name\":\"Masi\",\"cnName\":\"瑪希\",\"enName\":\"Masi\",\"firstLetter\":null,\"pic\":null},{\"id\":31240,\"name\":\"波特嘉\",\"cnName\":\"波特嘉\",\"enName\":\"Bottega\",\"firstLetter\":null,\"pic\":null},{\"id\":30884,\"name\":\"Amuse Bouche\",\"cnName\":\"悦唇\",\"enName\":\"Amuse Bouche\",\"firstLetter\":null,\"pic\":null},{\"id\":31292,\"name\":\"吉哈伯通\",\"cnName\":\"吉哈伯通\",\"enName"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
    "method": "POST",
-   "post": "{\"MerchantId\":612141431,\"PageIndex\":1,\"QueryActivityFlag\":true,\"partId\":1193421,\"pageSize\":25}",
-   "body": "{\"count\":12,\"recordCount\":240,\"filterList\":{\"brandList\":[{\"id\":14303,\"name\":\"Penfolds\",\"cnName\":\"奔富\",\"enName\":\"Penfolds\",\"firstLetter\":null,\"pic\":null},{\"id\":100057,\"name\":\"M.Chapoutier\",\"cnName\":\"莎普蒂爾酒莊\",\"enName\":\"M.Chapoutier\",\"firstLetter\":null,\"pic\":null},{\"id\":28023,\"name\":\"Albert Bichot\",\"cnName\":\"亞柏彼修酒莊\",\"enName\":\"Albert Bichot\",\"firstLetter\":null,\"pic\":null},{\"id\":30942,\"name\":\"Masi\",\"cnName\":\"瑪希\",\"enName\":\"Masi\",\"firstLetter\":null,\"pic\":null},{\"id\":30884,\"name\":\"Amuse Bouche\",\"cnName\":\"悦唇\",\"enName\":\"Amuse Bouche\",\"firstLetter\":null,\"pic\":null},{\"id\":11292,\"name\":\"Paul Mas\",\"cnName\":\"保羅瑪斯\",\"enName\":\"Paul Mas\",\"firstLetter\":null,\"pic\":null},{\"id\":31292,\"name\":\"吉哈伯通\",\"cnName\":\"吉哈伯通\",\"enName\":\"Gerard Bertrand\",\"firstLetter\":null,\"pic\":null},{\"id\":31577,\"name\":\"Chateau Angelus\",\"cnName\":\"金钟酒庄\",\"enName\":\"Chateau Angelus\",\"firstLetter\":null,\"pic\":null},{\"id\":100573,\"name\":\"Biondi-Santi"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
-   "method": "GET",
-   "post": "",
-   "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
-   "method": "GET",
-   "post": "",
-   "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
-   "method": "GET",
-   "post": "",
-   "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
-   "method": "GET",
-   "post": "",
-   "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
+   "post": "{\"pageIndex\":2,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p16147328\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"priceDiscount\":null,\"priceType\":0,\"price\":545,\"brandId\":14303,\"masterCategoryId\":3003,\"categoryId\":3024,\"thirdCategoryId\":2823,\"stock\":15,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":\"會員活動-5倍積分\",\"exchangeInfo\":n"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
    "method": "POST",
-   "post": "{\"MerchantId\":612141431,\"PageIndex\":1,\"QueryActivityFlag\":true,\"partId\":1146215,\"pageSize\":25}",
-   "body": "{\"count\":2,\"recordCount\":39,\"filterList\":{\"brandList\":[{\"id\":31489,\"name\":\"美人魚酒莊\",\"cnName\":\"美人魚酒莊\",\"enName\":\"Chateau Giscours\",\"firstLetter\":null,\"pic\":null},{\"id\":31319,\"name\":\"Château Duhart Milon\",\"cnName\":\"都夏美隆酒莊\",\"enName\":\"Château Duhart Milon\",\"firstLetter\":null,\"pic\":null},{\"id\":31346,\"name\":\"Chateau Latour\",\"cnName\":\"拉圖酒莊\",\"enName\":\"Chateau Latour\",\"firstLetter\":null,\"pic\":null},{\"id\":31381,\"name\":\"Chateau Margaux\",\"cnName\":\"瑪歌酒莊\",\"enName\":\"Chateau Margaux\",\"firstLetter\":null,\"pic\":null},{\"id\":31601,\"name\":\"Chateau Lascombes\",\"cnName\":\"力士金酒莊\",\"enName\":\"Chateau Lascombes\",\"firstLetter\":null,\"pic\":null},{\"id\":31606,\"name\":\"Calon Segur\",\"cnName\":\"凯隆世家\",\"enName\":\"Calon Segur\",\"firstLetter\":null,\"pic\":null},{\"id\":31258,\"name\":\"Chateau Branaire Ducru\",\"cnName\":\"班尼杜克酒莊\",\"enName\":\"Chateau Branaire Ducru\",\"firstLetter\":null,\"pic\":null},{\"id\":31313,\"name\":\"Chateau Lafite\",\"cnName\":\"拉菲羅斯柴爾德"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
-   "method": "GET",
-   "post": "",
-   "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
-  },
-  {
-   "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
-   "method": "GET",
-   "post": "",
-   "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
+   "post": "{\"pageIndex\":3,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p16146911\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"priceDiscount\":null,\"priceType\":0,\"price\":2280,\"brandId\":31760,\"masterCategoryId\":3003,\"categoryId\":3024,\"thirdCategoryId\":2824,\"stock\":0,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":\"會員活動-5倍積分\",\"exchangeInfo\":n"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
    "method": "POST",
-   "post": "{\"MerchantId\":612141431,\"PageIndex\":1,\"QueryActivityFlag\":true,\"partId\":1193403,\"pageSize\":25}",
-   "body": "{\"count\":7,\"recordCount\":122,\"filterList\":{\"brandList\":[{\"id\":27954,\"name\":\"Kavalan\",\"cnName\":\"噶瑪蘭\",\"enName\":\"Kavalan\",\"firstLetter\":null,\"pic\":null},{\"id\":27931,\"name\":\"Royal Salute\",\"cnName\":\"皇家礼炮\",\"enName\":\"Royal Salute\",\"firstLetter\":null,\"pic\":null},{\"id\":27998,\"name\":\"The Balvenie\",\"cnName\":\"百富\",\"enName\":\"The Balvenie\",\"firstLetter\":null,\"pic\":null},{\"id\":28028,\"name\":\"The Glen Grant\",\"cnName\":\"格兰冠\",\"enName\":\"The Glen Grant\",\"firstLetter\":null,\"pic\":null},{\"id\":30875,\"name\":\"布萊迪\",\"cnName\":\"布萊迪\",\"enName\":\"Bruichladdich\",\"firstLetter\":null,\"pic\":null},{\"id\":26389,\"name\":\"Chivas Regal\",\"cnName\":\"芝華士\",\"enName\":\"Chivas Regal\",\"firstLetter\":null,\"pic\":null},{\"id\":27933,\"name\":\"Dewar's\",\"cnName\":\"帝王\",\"enName\":\"Dewar's\",\"firstLetter\":null,\"pic\":null},{\"id\":100087,\"name\":\"Nagahama\",\"cnName\":\"長濱\",\"enName\":\"Nagahama\",\"firstLetter\":null,\"pic\":null},{\"id\":26388,\"name\":\"Johnnie Walker\",\"cnName\":"
+   "post": "{\"pageIndex\":4,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p16132173\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"priceDiscount\":null,\"priceType\":0,\"price\":890,\"brandId\":100590,\"masterCategoryId\":3003,\"categoryId\":3024,\"thirdCategoryId\":2823,\"stock\":1,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":\"會員活動-5倍積分\",\"exchangeInfo\":n"
   },
   {
-   "url": "https://preorder.dutyzero.com.hk/api/globalconf/businessconfiglist?keys[0]=sq_buy_notes&keys[1]=brand_mon_mch&keys[3]=sq_general_settings&keys[4]=sq_shopping_num&keys[5]=sq_show_discount_tag&keys[6]=sq_nav_special&keys[7]=sq_ctgo_mch",
-   "method": "GET",
-   "post": "",
-   "body": "{\"configs\":{\"sq_ctgo_mch\":\"{\\\"list\\\":[604163145,604163192,600877578]}\",\"sq_show_discount_tag\":\"{\\\"list\\\":[612141431,604163192,604163145,631170538,631170664]}\",\"sq_shopping_num\":\"{\\\"list\\\":[600877578,604163145,604163192,612141431]}\",\"sq_general_settings\":\"{\\\"list\\\":[500024716,503710454,600667208,600877578,604158472,604163207,604163192,604163145,605717329]}\",\"brand_mon_mch\":\"{ \\\"list\\\":[500024716,600877578]}\",\"sq_buy_notes\":\"{ \\\"list\\\":[500024716, 500021832, 500024187, 500023585, 500006656, 500009815,500002398, 600877578], \\\"delivery\\\":[999] }\",\"sq_nav_special\":\"{\\\"list\\\":[604163145,604163192,612141431]}\"}}"
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":5,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p16091661\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"priceDiscount\":null,\"priceType\":0,\"price\":598,\"brandId\":31489,\"masterCategoryId\":3003,\"categoryId\":3024,\"thirdCategoryId\":2823,\"stock\":11,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":\"會員活動-5倍積分\",\"exchangeInfo\":n"
   },
   {
-   "url": "https://preorder.dutyzero.com.hk/api/prod/getshoplistbymultiplestores",
-   "method": "GET",
-   "post": "",
-   "body": "{\"currentShop\":{\"shopId\":612141431,\"shopType\":3,\"mainShopId\":604158472,\"shopState\":1,\"shopTitle\":\"DUTY ZERO by cdf - 機場提貨\",\"baseAddress\":\"香港特别行政区,新界,离岛区\",\"detailAddress\":\"香港國際機場客運大樓\",\"longitude\":\"113.929001\",\"latitude\":\"22.309692\",\"distance\":999999999,\"distanceDesc\":\"\",\"bindSubShopId\":0,\"buyerTitle\":\"機場提貨\",\"appDisplay\":true,\"pcDisplay\":true,\"display\":true,\"bindSubStore\":null,\"airportPickup\":true,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_set_out_floor_new.png\",\"airportPickupDesc1\":null,\"airportPickupDesc2\":null},{\"airportPickupType\":2,\"airportPickupName\":\"到達層 - 提貨點\",\"airportPickupIcon\":\"https://staticontent.shop2cn.cn/shop2cn/mp/images/icon_reach_floor_new.png\",\"airportPickupDesc1\":\"如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\",\"airportPickupDesc2\":\"當前您選擇的商品超過購買限額，不支持切換提貨點，請修改至額度內再進行切換"
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":6,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p16106087\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"priceDiscount\":null,\"priceType\":0,\"price\":490,\"brandId\":100583,\"masterCategoryId\":3003,\"categoryId\":3024,\"thirdCategoryId\":2823,\"stock\":5,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":\"會員活動-5倍積分\",\"exchangeInfo\":n"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":7,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p16091259\",\"subMerchantId\":612141431,\"activityId\":500023979,\"activityProductId\":504336086,\"activityStock\":3,\"activityType\":3,\"activityStatus\":1,\"activityInfo\":{\"activityId\":500023979,\"activityName\":\"26 - 12月葡萄酒及香檳\",\"activityStock\":0,\"activityType\":3,\"activityStatus\":1,\"discountInfo\":null,\"discount\":null,\"reducePrice\":null,\"discountType\":1,\"timestamp\":0,\"stockType\":null},\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"discount\":9,\"priceDiscount\":null,\"activityDisco"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":8,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p16086896\",\"subMerchantId\":612141431,\"activityId\":500023979,\"activityProductId\":504336140,\"activityStock\":6,\"activityType\":3,\"activityStatus\":1,\"activityInfo\":{\"activityId\":500023979,\"activityName\":\"26 - 12月葡萄酒及香檳\",\"activityStock\":0,\"activityType\":3,\"activityStatus\":1,\"discountInfo\":null,\"discount\":null,\"reducePrice\":null,\"discountType\":1,\"timestamp\":0,\"stockType\":null},\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"discount\":9,\"priceDiscount\":null,\"activityDisco"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":9,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15996900\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"priceDiscount\":null,\"priceType\":0,\"price\":290,\"brandId\":14303,\"masterCategoryId\":3003,\"categoryId\":3024,\"thirdCategoryId\":2823,\"stock\":7,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":\"會員活動-5倍積分\",\"exchangeInfo\":nu"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":10,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15913389\",\"subMerchantId\":612141431,\"activityId\":500023979,\"activityProductId\":504336120,\"activityStock\":4,\"activityType\":3,\"activityStatus\":1,\"activityInfo\":{\"activityId\":500023979,\"activityName\":\"26 - 12月葡萄酒及香檳\",\"activityStock\":0,\"activityType\":3,\"activityStatus\":1,\"discountInfo\":null,\"discount\":null,\"reducePrice\":null,\"discountType\":1,\"timestamp\":0,\"stockType\":null},\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"discount\":9,\"priceDiscount\":null,\"activityDisco"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":11,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15895446\",\"subMerchantId\":612141431,\"activityId\":500023979,\"activityProductId\":504336203,\"activityStock\":1,\"activityType\":3,\"activityStatus\":1,\"activityInfo\":{\"activityId\":500023979,\"activityName\":\"26 - 12月葡萄酒及香檳\",\"activityStock\":0,\"activityType\":3,\"activityStatus\":1,\"discountInfo\":null,\"discount\":null,\"reducePrice\":null,\"discountType\":1,\"timestamp\":0,\"stockType\":null},\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"discount\":8,\"priceDiscount\":null,\"activityDisco"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":12,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15888272\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"priceDiscount\":null,\"priceType\":0,\"price\":695,\"brandId\":100100,\"masterCategoryId\":3003,\"categoryId\":3024,\"thirdCategoryId\":2824,\"stock\":8,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":\"會員活動-5倍積分\",\"exchangeInfo\":n"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":13,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15843847\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"priceDiscount\":null,\"priceType\":0,\"price\":1250,\"brandId\":31068,\"masterCategoryId\":3003,\"categoryId\":3024,\"thirdCategoryId\":2823,\"stock\":6,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":\"會員活動-5倍積分\",\"exchangeInfo\":n"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":14,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15825509\",\"subMerchantId\":612141431,\"activityId\":500023979,\"activityProductId\":504336161,\"activityStock\":6,\"activityType\":3,\"activityStatus\":1,\"activityInfo\":{\"activityId\":500023979,\"activityName\":\"26 - 12月葡萄酒及香檳\",\"activityStock\":0,\"activityType\":3,\"activityStatus\":1,\"discountInfo\":null,\"discount\":null,\"reducePrice\":null,\"discountType\":1,\"timestamp\":0,\"stockType\":null},\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"discount\":7.5,\"priceDiscount\":null,\"activityDis"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":15,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p15811654\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"priceDiscount\":null,\"priceType\":0,\"price\":508,\"brandId\":14303,\"masterCategoryId\":3003,\"categoryId\":3024,\"thirdCategoryId\":2823,\"stock\":10,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":\"會員活動-5倍積分\",\"exchangeInfo\":n"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/api/nodesearch/sqsearch",
+   "method": "POST",
+   "post": "{\"pageIndex\":16,\"refreshProduct\":true,\"partId\":384386,\"pageSize\":20}",
+   "body": "{\"count\":24,\"recordCount\":461,\"filterList\":null,\"selectedList\":null,\"list\":[{\"shipperId\":0,\"productId\":\"p16091685\",\"subMerchantId\":612141431,\"activityProductId\":null,\"activityStock\":0,\"activityType\":0,\"activityInfo\":null,\"promotionActivityInfo\":{\"promotionId\":104509,\"level\":0,\"promotionTitle\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"startTime\":null,\"endTime\":null,\"promotionType\":2,\"combinedPlatformPromotion\":false,\"priorityType\":0},\"activityStockIndicator\":null,\"totalActivityStock\":null,\"stockType\":null,\"discountInfo\":\"優惠價8.5折起\",\"promotionInfo\":\"滿3件享8.5折\",\"promotionActivityName\":\"葡萄酒及香檳2件額外9折, 3件額外85折!\",\"priceDiscount\":null,\"priceType\":0,\"price\":3480,\"brandId\":31321,\"masterCategoryId\":3003,\"categoryId\":3024,\"thirdCategoryId\":2823,\"stock\":0,\"showSaleOut\":false,\"symbol\":\"HK$\",\"catalogCount\":0,\"catalogSize\":1,\"foreign\":true,\"currency\":\"HKD\",\"deleted\":false,\"pointsActivityInfo\":\"會員活動-5倍積分\",\"exchangeInfo\":n"
   }
  ],
  "dutyzero pickup after": [
   {
    "airportPickup": true,
-   "hasChooseAirportPick": null,
-   "checkAirportType": null
+   "hasChooseAirportPick": true,
+   "checkAirportType": 2
   }
  ],
- "dutyzero mode after": [],
+ "dutyzero mode after": [
+  {
+   "tag": "DIV",
+   "cls": "",
+   "text": "中国香港 DUTY ZERO by cdf 機場提貨 繁體中文 登錄 註冊 收藏",
+   "html": "<div data-v-2814dd4e=\"\" data-v-5d2761b8=\"\" data-v-11bd2ea2=\"\"><div id=\"common-header\" class=\"header-background\" data-v-2814dd4e=\"\"><div data-v-2814dd4e=\"\" class=\"\"></div> <div class=\"header-content\" data-v-2814dd4e=\"\"><div class=\"header-content__left\" data-v-2814dd4e=\"\"><div class=\"el-dropdown\" data"
+  },
+  {
+   "tag": "DIV",
+   "cls": "header-background",
+   "text": "中国香港 DUTY ZERO by cdf 機場提貨 繁體中文 登錄 註冊 收藏",
+   "html": "<div id=\"common-header\" class=\"header-background\" data-v-2814dd4e=\"\"><div data-v-2814dd4e=\"\" class=\"\"></div> <div class=\"header-content\" data-v-2814dd4e=\"\"><div class=\"header-content__left\" data-v-2814dd4e=\"\"><div class=\"el-dropdown\" data-v-2814dd4e=\"\"><div class=\"header-content__site cpr\" data-v-28"
+  },
+  {
+   "tag": "DIV",
+   "cls": "header-content",
+   "text": "中国香港 DUTY ZERO by cdf 機場提貨 繁體中文 登錄 註冊 收藏",
+   "html": "<div class=\"header-content\" data-v-2814dd4e=\"\"><div class=\"header-content__left\" data-v-2814dd4e=\"\"><div class=\"el-dropdown\" data-v-2814dd4e=\"\"><div class=\"header-content__site cpr\" data-v-2814dd4e=\"\" aria-haspopup=\"list\" aria-controls=\"dropdown-menu-4740\" role=\"button\" tabindex=\"0\"><img width=\"15px"
+  },
+  {
+   "tag": "DIV",
+   "cls": "header-content__left",
+   "text": "中国香港 DUTY ZERO by cdf 機場提貨 繁體中文",
+   "html": "<div class=\"header-content__left\" data-v-2814dd4e=\"\"><div class=\"el-dropdown\" data-v-2814dd4e=\"\"><div class=\"header-content__site cpr\" data-v-2814dd4e=\"\" aria-haspopup=\"list\" aria-controls=\"dropdown-menu-4740\" role=\"button\" tabindex=\"0\"><img width=\"15px\" height=\"15px\" src=\"http://img.shop2cn.cn/app/"
+  },
+  {
+   "tag": "LI",
+   "cls": "el-dropdown-menu__item clearfix",
+   "text": "DUTY ZERO by cdf 香港國際機場客運大樓",
+   "html": "<li data-v-2814dd4e=\"\" tabindex=\"-1\" class=\"el-dropdown-menu__item clearfix\" fragment=\"15cb278df64\"><!----><div data-v-2814dd4e=\"\" class=\"fl region-dropdown__img\"><img data-v-2814dd4e=\"\" width=\"18px\" height=\"18px\" src=\"https://s1.cdfmembers.com/mallweb/img/region.9a2467f.png\" alt=\"\"></div> <div data"
+  },
+  {
+   "tag": "DIV",
+   "cls": "fl shop-info",
+   "text": "DUTY ZERO by cdf 香港國際機場客運大樓",
+   "html": "<div data-v-2814dd4e=\"\" class=\"fl shop-info\"><p data-v-2814dd4e=\"\">DUTY ZERO by cdf</p> <p data-v-2814dd4e=\"\" class=\"text-1-hide\">香港國際機場客運大樓</p></div>"
+  },
+  {
+   "tag": "P",
+   "cls": "text-1-hide",
+   "text": "香港國際機場客運大樓",
+   "html": "<p data-v-2814dd4e=\"\" class=\"text-1-hide\">香港國際機場客運大樓</p>"
+  },
+  {
+   "tag": "DIV",
+   "cls": "el-dropdown",
+   "text": "機場提貨",
+   "html": "<div data-v-2814dd4e=\"\" class=\"el-dropdown\"><div data-v-2814dd4e=\"\" class=\"sub-shop cpr sub-shop__line el-dropdown-selfdefine\" aria-haspopup=\"list\" aria-controls=\"dropdown-menu-5188\" role=\"button\" tabindex=\"0\"><div data-v-2814dd4e=\"\" class=\"iconfont icon-dianpu2\"></div> <div data-v-2814dd4e=\"\" class"
+  }
+ ],
  "dutyzero menu": [
   {
    "text": "威士忌",
@@ -296,12 +345,7 @@
    "url": "https://preorder.dutyzero.com.hk/item/p15810458",
    "text": "Moutai\n貴州茅台 53度醬香型白酒 500毫升丨Flying Fairy Kwei Chow Moutai Chiew 500ml\nHK$\n2050",
    "img": "",
-   "title": "",
-   "detail": {
-    "abv": 53.0,
-    "volume": 500.0,
-    "checked": true
-   }
+   "title": ""
   },
   {
    "url": "https://preorder.dutyzero.com.hk/item/p15811399",
@@ -313,12 +357,7 @@
    "url": "https://preorder.dutyzero.com.hk/item/p15815422",
    "text": "Hendrick's\nHendrick's 亨利爵士氈酒 1公升 | Hendrick's Gin 1L\nHK$\n425",
    "img": "",
-   "title": "",
-   "detail": {
-    "abv": 44.0,
-    "volume": 1000.0,
-    "checked": true
-   }
+   "title": ""
   },
   {
    "url": "https://preorder.dutyzero.com.hk/item/p15815910",
@@ -335,19 +374,14 @@
    "url": "https://preorder.dutyzero.com.hk/item/p15826252",
    "text": "滿2件享7折\nCourvoisier\nCourvoisier 馥華詩 VSOP 干邑白蘭地 1公升 l Courvoisier VSOP 1L\nHK$\n550",
    "img": "",
-   "title": "",
-   "detail": {
-    "abv": 40.0,
-    "volume": 1000.0,
-    "checked": true
-   }
+   "title": ""
   }
  ],
  "preorder.dutyzero.com.hk (no cards)": [
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-21029",
    "title": "威士忌-DUTY ZERO by cdf - 機場提貨",
-   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n威士忌\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\nThe Dalmore\n格蘭菲迪\nJack Daniel's\nChivas Regal\nKavalan\nThe Glenlivet\nThe Balvenie\nJohnnie Walker\n雅柏\n波摩\n格蘭傑\nDewar's\n百齡壇\nThe Singleton\nRoyal Salute\nHighland Park\nThe Glen Grant\n布萊迪\nThe Macallan\n泰斯卡\n山崎\n慕赫\n富特尼\n渥福\n厚岸\nPenderyn\n響\n托明多\nMars Whisky\n白州\n拉弗格\nAultmore\n樂加維林\n格蘭格拉索\nNagahama\nJura\n尊美醇\nABERFELDY\nABERLOUR\nRoyal Brackla\n金賓\n班瑞克\n戶河內\nMars\n傲瑪\nMaker's Mark\nFettercairn\n坦度\nBushmills\n聖貝本\n坦納弗林\nGlencadam\n倉吉\nAuchentoshan\nWildmoor\nToki\nBalblair\nNikka\nThe Famous Grouse\nCanadian Club\nLambay\n威鳳凰\n三隻猴子\nCraigellachie\n格蘭多納\nGLEN DEVERON\n櫻尾\nTeeling\nTHE SIX ISLES\nKanosuke\nRedbreast\n三得利\nThe Lost Distillery\nGlengoyne\nGrant's\n羅曼德湖\n安努克\n卡爾裏拉\nTomatin\n克達赫\n貝佳世\nKnob Creek\n巴修海頓\n艾摩利克\nCragganmore\nTHE CHITA\nChieftain's\n艾雷島金牌\n杜麗巴汀\n教師\nCaperdonich\n古狼\nHELLYERS ROAD\nCLYNELISH\nLone Whisker\nCameron Brig\nOld Forester\nGentleman's Cut\nAinneamh\nThe Chuan\nMacleod's\nOld Parr\nOctomore\n更多 \n分類\n威士忌\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nHibiki\nHibiki 響大師精選調和威士忌新年限量版 700毫升| Hibiki Harmony Master's Select CNY Edition 700ml\nHK$\n960\nOctomore\nOctomore 16.1 單一麥芽蘇格蘭威士忌 700毫升丨Octomore 16.1 Single Malt Scotch Whisky 700ml\nHK$\n1350\n滿2件享9.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 13年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 13 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n625\n滿2件享7.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 19年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 19 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n2900\n滿2件享8.5折\nThe Dalmo"
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n威士忌\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\nThe Dalmore\n格蘭菲迪\nJack Daniel's\nChivas Regal\nKavalan\nThe Glenlivet\nThe Balvenie\nJohnnie Walker\n雅柏\n波摩\n格蘭傑\nDewar's\n百齡壇\nThe Singleton\nRoyal Salute\nHighland Park\nThe Glen Grant\n布萊迪\nThe Macallan\n泰斯卡\n山崎\n慕赫\n富特尼\n渥福\n厚岸\nPenderyn\n響\n托明多\nMars Whisky\n白州\n拉弗格\nAultmore\n樂加維林\n格蘭格拉索\nNagahama\nJura\n尊美醇\nABERFELDY\nABERLOUR\nRoyal Brackla\n金賓\n班瑞克\n戶河內\nMars\n傲瑪\nMaker's Mark\nFettercairn\n坦度\nBushmills\n聖貝本\n坦納弗林\nGlencadam\n倉吉\nAuchentoshan\nWildmoor\nToki\nBalblair\nNikka\nThe Famous Grouse\nCanadian Club\nLambay\n威鳳凰\n三隻猴子\nCraigellachie\n格蘭多納\nGLEN DEVERON\n櫻尾\nTeeling\nTHE SIX ISLES\nKanosuke\nRedbreast\n三得利\nThe Lost Distillery\nGlengoyne\nGrant's\n羅曼德湖\n安努克\n卡爾裏拉\nTomatin\n克達赫\n貝佳世\nKnob Creek\n巴修海頓\n艾摩利克\nCragganmore\nTHE CHITA\nChieftain's\n艾雷島金牌\n杜麗巴汀\n教師\nCaperdonich\n古狼\nHELLYERS ROAD\nCLYNELISH\nLone Whisker\nCameron Brig\nOld Forester\nGentleman's Cut\nAinneamh\nThe Chuan\nMacleod's\nOld Parr\nOctomore\n更多 \n分類\n威士忌\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nHibiki\nHibiki 響大師精選調和威士忌新年限量版 700毫升| Hibiki Harmony Master's Select CNY Edition 700ml\nHK$\n960\nOctomore\nOctomore 16.1 單一麥芽蘇格蘭威士忌 700毫升丨Octomore 16.1 Single Malt Scotch Whisky 700ml\nHK$\n1350\n滿2件享9.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 13年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 13 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n625\n滿2件享8.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 16年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 16 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n1290\n滿2件享7.5折\nThe Dalmo"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/%E4%B8%AD%E5%9C%8B%E9%85%92-21032",
@@ -361,33 +395,33 @@
   },
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/%E5%B9%B2%E9%82%91-21034",
-   "title": "經典干邑-DUTY ZERO by cdf - 機場提貨",
-   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n經典干邑\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\nHennessy\nCamus\nRemy Martin\nMartell\nDuc de Fugue\nCourvoisier\n豪達\nChabot\n聖雷米\n豪達\nJanneau\n古殿\n路易十三\nRASTIGNAC\n路易老爺\n奇峰蘭\nGrand Marnier\nVALLEIN TERCINIER\n更多 \n分類\n白蘭地\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nRemy Martin\nRémy Martin 人頭馬 特級干邑 “邑想海風” 限量版 700毫升丨Rémy Martin CLUB HN Limited Edition 700ml\nHK$\n760\n滿2件享8.5折\nHennessy\nHennessy 軒尼詩 XO 1L 特別套裝【旅遊零售限定】丨Hennessy XO 1L Giftset 【Travel Exclusive】\nHK$\n2600\nRemy Martin\nRémy Martin 人頭馬 VSOP 1.5公升丨Rémy Martin VSOP 1.5L\n活動價\nHK$\n1008\nHK$1120\n9折\n滿2件享8.5折\nHennessy\nHennessy 軒尼詩 X.O 2026 中秋限量版 700毫升丨Hennessy X.O 2026 Mid-Autumn Festival Limited Edition 700ml\nHK$\n1820\nMartell\nMartell 馬爹利 尚選XXO 1公升 | Martell Chanteloup XXO 1L\n活動價\nHK$\n3902\nHK$4590\n8.5折\nGautier\nGautier 古殿 EXTRA 1755干邑 700毫升丨Gautier EXTRA 1755 Cognac 700ml\n活動價\nHK$\n915\nHK$1525\n6折\n售罄\nsold out\n滿2件享8折\nDuc de Fugue\nDuc de Fugue 帝佛卡 DIAMOND晶鑽干邑白蘭地禮盒 700毫升丨Duc de Fugue Cognac Diamond 80YO 700ml\nHK$\n19800\nHennessy\nHennessy 軒尼詩 百樂廷 50毫升丨Hennessy Paradis 50ml\nHK$\n860\nCamus\nCamus 卡慕 甄选4.186 Electrum 干邑白兰地 700毫升丨Camus Cuvee 4.186 Electrum 700ml\nHK$\n83424\nHennessy\nHennessy 軒尼詩 李察干邑 700毫升丨Hennessy Richard 700ml\nHK$\n55770\n滿2件享6.5折\nDuc de Fugue\nDuc de Fugue 帝佛卡 XO晶韻干邑白蘭地標準裝 700毫升丨Duc de Fugue XO Black Cognac 700ml\nHK$\n1435\n滿2件享9.5折\nHennessy\n軒尼詩 VSOP干邑白蘭地 1.5公升丨Hennessy VSOP Cognac 1.5L\nHK$\n1160\nDuc de Fugue\nDuc de Fugue 帝佛卡 X.O干邑白蘭地 700毫升丨Duc de Fugue XO Cognac 700ml\n活動價\nHK$\n767\nHK$1180\n6.5折\n售罄\nsold out\nDuc de Fugue\nDuc de Fugue"
+   "title": "經典干邑-DUTY ZERO by cdf - Airport Pickup",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n經典干邑\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\nHennessy\nCamus\nRemy Martin\nMartell\nDuc de Fugue\nCourvoisier\n豪達\nChabot\n聖雷米\n豪達\nJanneau\n古殿\n路易十三\nRASTIGNAC\n路易老爺\n奇峰蘭\nGrand Marnier\nVALLEIN TERCINIER\n更多 \n分類\n白蘭地\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nRemy Martin\nRémy Martin 人頭馬 特級干邑 “邑想海風” 限量版 700毫升丨Rémy Martin CLUB HN Limited Edition 700ml\nHK$\n760\n滿2件享8.5折\nHennessy\nHennessy 軒尼詩 XO 1L 特別套裝【旅遊零售限定】丨Hennessy XO 1L Giftset 【Travel Exclusive】\nHK$\n2600\n滿2件享8.5折\nHennessy\nHennessy 軒尼詩 X.O 2026 中秋限量版 700毫升丨Hennessy X.O 2026 Mid-Autumn Festival Limited Edition 700ml\nHK$\n1820\nRemy Martin\nRémy Martin 人頭馬 VSOP 1.5公升丨Rémy Martin VSOP 1.5L\n活動價\nHK$\n1008\nHK$1120\n9折\nMartell\nMartell 馬爹利 尚選XXO 1公升 | Martell Chanteloup XXO 1L\n活動價\nHK$\n3902\nHK$4590\n8.5折\nGautier\nGautier 古殿 EXTRA 1755干邑 700毫升丨Gautier EXTRA 1755 Cognac 700ml\n活動價\nHK$\n915\nHK$1525\n6折\n售罄\nsold out\n滿2件享8折\nDuc de Fugue\nDuc de Fugue 帝佛卡 DIAMOND晶鑽干邑白蘭地禮盒 700毫升丨Duc de Fugue Cognac Diamond 80YO 700ml\nHK$\n19800\nHennessy\nHennessy 軒尼詩 百樂廷 50毫升丨Hennessy Paradis 50ml\nHK$\n860\nCamus\nCamus 卡慕 甄选4.186 Electrum 干邑白兰地 700毫升丨Camus Cuvee 4.186 Electrum 700ml\nHK$\n83424\nHennessy\nHennessy 軒尼詩 李察干邑 700毫升丨Hennessy Richard 700ml\nHK$\n55770\n滿2件享6.5折\nDuc de Fugue\nDuc de Fugue 帝佛卡 XO晶韻干邑白蘭地標準裝 700毫升丨Duc de Fugue XO Black Cognac 700ml\nHK$\n1435\n滿2件享9.5折\nHennessy\n軒尼詩 VSOP干邑白蘭地 1.5公升丨Hennessy VSOP Cognac 1.5L\nHK$\n1160\nDuc de Fugue\nDuc de Fugue 帝佛卡 X.O干邑白蘭地 700毫升丨Duc de Fugue XO Cognac 700ml\n活動價\nHK$\n767\nHK$1180\n6.5折\n售罄\nsold out\nDuc de Fugue\nDuc de Fugue"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/%E6%B0%88%E9%85%92-%E5%85%B6%E4%BB%96%E9%85%92%E9%A1%9E-21045",
    "title": "其他酒類-DUTY ZERO by cdf - 機場提貨",
-   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n其他酒類\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\n絕對\n百加得\n灰雁\nJagermeister\n百利\n培恩\n亨利爵士\nRoku\nTanqueray\nBombay Sapphire\nN.I.P\nBenedictine\n深藍\nKinmen\n道斯酒莊\nCiroc\nParadise Ranch\n季之美\nCasamigos\nDon Julio\nTequila Herradura\nTeremana\n馬利寶\nThe Botanist\n必富達\n雷博士\nChoya\n哥頓\n櫻尾\n小正\nAPEROL\nTRANSCONTINENTAL\n波特嘉\nRon Zacapa\nMalfy\nSilent Pool\nGin Mare\nJack Daniel's\n斯米諾\n雪樹\n金巴厘\n希普史密斯\nBulldog\nLecompte\n白\nMonkey 47\n真露\nPerfume Trees\n更多 \n分類\n其他酒水\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nRoku\nRoku 六 氈酒清茶風味限定版 1公升丨Roku Gin Noryo Tea Edition 1L\nHK$\n360\nMalibu\nMalibu 馬利寶椰子朗姆酒 1公升丨Malibu Liqueur 1L\nHK$\n200\nRon Zacapa\nRon Zacapa 薩凱帕23索萊拉珍藏蘭姆酒 1公升丨Zacapa Solera Gran Reserva Premium Rum 1L\nHK$\n629\nGrey Goose\nGrey Goose 灰雁草莓檸檬草味伏特加 1公升丨Grey Goose Essence Strawberry and Lemongrass Vodka 1L\nHK$\n400\nHendrick's\nHendrick's 亨利爵士魔幻落日氈酒 1公升丨Hendrick's Sunspell Gin 1L\n活動價\nHK$\n340\nHK$425\n8折\nAbsolut\nAbsolut 絕對伏特加野生漿果 1公升丨Absolut Wild Berri 1L\nHK$\n200\nRoku\nRoku 六 氈酒植韻六重奏版 1公升丨Roku Gin Botanical Kasane Edition 1L\nHK$\n430\nTeremana\nTeremana 特倫瑪納 Reposado 龍舌蘭酒 1公升丨Teremana Reposado Tequila 1L\nHK$\n418\n滿2件享8.5折\nJagermeister\nJägermeister 野格 利口酒中免独家款 1公升丨Jagermeister Herb Liqueur CDFG Exclusive Label 1L\nHK$\n210\nTeremana\nTeremana 特倫瑪納 Blanco 龍舌蘭酒 1公升丨Teremana Blanco Tequila 1L\nHK$\n380\nTeremana\nTeremana 特倫瑪納 Anejo 龍舌蘭酒 1公升丨Teremana Anejo Tequila 1L\nHK$\n495\n滿2件享8.5折\nJagermeister\nJägermeister 野格 西西里橙利口酒 1公升丨Jagermeister Orange 1L\nHK$\n210\nRoku\nRoku 六 氈酒櫻花綻放版 1公升丨Roku Gin Sakura Bloom 2025 1L\nHK$\n365\nN.I.P\nN.I.P 無名氏 貓茶氈酒第"
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n其他酒類\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\n絕對\n百加得\n灰雁\nJagermeister\n百利\n培恩\n亨利爵士\nRoku\nTanqueray\nBombay Sapphire\nN.I.P\nBenedictine\n深藍\nKinmen\n道斯酒莊\nCiroc\nParadise Ranch\n季之美\nCasamigos\nDon Julio\nTequila Herradura\nTeremana\n馬利寶\nThe Botanist\n必富達\n雷博士\nChoya\n哥頓\n櫻尾\n小正\nAPEROL\nTRANSCONTINENTAL\n波特嘉\nRon Zacapa\nMalfy\nSilent Pool\nGin Mare\nJack Daniel's\n斯米諾\n雪樹\n金巴厘\n希普史密斯\nBulldog\nLecompte\n白\nMonkey 47\n真露\nPerfume Trees\n更多 \n分類\n其他酒水\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nRoku\nRoku 六 氈酒清茶風味限定版 1公升丨Roku Gin Noryo Tea Edition 1L\nHK$\n360\nMalibu\nMalibu 馬利寶椰子朗姆酒 1公升丨Malibu Liqueur 1L\nHK$\n200\nRon Zacapa\nRon Zacapa 薩凱帕23索萊拉珍藏蘭姆酒 1公升丨Zacapa Solera Gran Reserva Premium Rum 1L\nHK$\n629\nGrey Goose\nGrey Goose 灰雁草莓檸檬草味伏特加 1公升丨Grey Goose Essence Strawberry and Lemongrass Vodka 1L\nHK$\n400\nHendrick's\nHendrick's 亨利爵士魔幻落日氈酒 1公升丨Hendrick's Sunspell Gin 1L\n活動價\nHK$\n340\nHK$425\n8折\nAbsolut\nAbsolut 絕對伏特加野生漿果 1公升丨Absolut Wild Berri 1L\nHK$\n200\nRoku\nRoku 六 氈酒植韻六重奏版 1公升丨Roku Gin Botanical Kasane Edition 1L\nHK$\n430\nTeremana\nTeremana 特倫瑪納 Reposado 龍舌蘭酒 1公升丨Teremana Reposado Tequila 1L\nHK$\n418\nTeremana\nTeremana 特倫瑪納 Blanco 龍舌蘭酒 1公升丨Teremana Blanco Tequila 1L\nHK$\n380\n滿2件享8.5折\nJagermeister\nJägermeister 野格 利口酒中免独家款 1公升丨Jagermeister Herb Liqueur CDFG Exclusive Label 1L\nHK$\n210\nTeremana\nTeremana 特倫瑪納 Anejo 龍舌蘭酒 1公升丨Teremana Anejo Tequila 1L\nHK$\n495\n滿2件享8.5折\nJagermeister\nJägermeister 野格 西西里橙利口酒 1公升丨Jagermeister Orange 1L\nHK$\n210\nRoku\nRoku 六 氈酒櫻花綻放版 1公升丨Roku Gin Sakura Bloom 2025 1L\nHK$\n365\nN.I.P\nN.I.P 無名氏 貓茶氈酒第"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/%E9%A6%99%E6%AA%B3-%E6%B0%A3%E6%B3%A1%E9%85%92-21039",
-   "title": "香檳/氣泡酒-DUTY ZERO by cdf - Airport Pickup",
+   "title": "香檳/氣泡酒-DUTY ZERO by cdf - 機場提貨",
    "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n香檳/氣泡酒\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\nMoet & Chandon\nDelamotte\nBollinger\n凱歌香檳\nRuinart\nHenri Giraud\nDom Perignon\n路易王妃\n黑桃A\nTaittinger\n巴黎之花\nKRUG\n沙龍\nChampagne AR Lenoble\nPenfolds\nPommery\nBarons de Rothschild\n更多 \n分類\n其他酒水\n綜合\n銷量\n新品\n價格\n價格區間：\n-\n滿3件享8.5折\nHenri Giraud\nHenri Giraud 亨利 吉羅 白堊石香檳 750毫升 | Henri Giraud Blanc de Craie 750ml\nHK$\n750\n滿3件享8.5折\nHenri Giraud\nHenri Giraud 亨利-吉羅 MV20香檳 750毫升 | Henri Giraud MV20 Champagne 750ml\n活動價\nHK$\n1530\nHK$1800\n8.5折\n售罄\nsold out\n滿3件享8.5折\nBollinger\nBollinger 堡林爵 單一園黑中白香檳 750毫升丨Bollinger La Côte aux Enfants 750ml\nHK$\n10980\n售罄\nsold out\n滿3件享8.5折\nChampagne AR Lenoble\nChampagne AR Lenoble 樂尚白中白特級年份香檳 750毫升丨Champagne AR Lenoble Grand Cru Blanc De Blancs Champagne 750ml\nHK$\n1820\n售罄\nsold out\n滿3件享8.5折\nBollinger\nBollinger 堡林爵 年份桃紅香檳 750毫升丨Bollinger La Grande Année Rosé 750ml\nHK$\n1780\n滿3件享8.5折\nBollinger\nBollinger 堡林爵 年份香檳 750毫升丨Bollinger Vintage Champagne 750ml\n活動價\nHK$\n1260\nHK$1400\n9折\n滿3件享8.5折\nMoet & Chandon\nMoet & Chandon 酩悅特級年份香檳 750毫升 | Moët & Chandon Grand Vintage Champagne 750ml\nHK$\n660\n滿3件享8.5折\nDom Perignon\nDom Pérignon 唐培里儂 年份香檳 750毫升 | Dom Pérignon Vintage 750ml\n活動價\nHK$\n1530\nHK$1700\n9折\n滿3件享8.5折\nLouis Roederer\nLouis Roederer 路易王妃 禮盒裝珍藏香檳 750毫升 | Louis Roederer Collection Champagne Gift Box 750ml\n活動價\nHK$\n557\nHK$618\n9折\n售罄\nsold out\n滿3件享8.5折\nKRUG\nKrug 庫克 粉紅香檳 ÈME Edition 版 750毫升丨Krug Rosé ÈME Edition 750ml\nHK$\n2830\n滿3件享8.5折\nRuinart\nDom Ruinart 瑞納特白中白香檳 750毫升 | Dom Ruinart Blanc de Blancs 750ml\n活動價\nH"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/32533",
-   "title": "預購須知-DUTY ZERO by cdf - 機場提貨",
-   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n預購須知\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n關於DUTY ZERO by cdf 線上機場預購\n條款及細則\n常見問題\n提貨須知\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n門店資料\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部\n歡迎進入\nDUTY ZERO by cdf 網店\n請先選擇購買方式\n本地購買\n機場提貨\n出發層 - 提貨點\n到達層 - 提貨點\n若您購買酒類產品，請注意：\n如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\n確定"
+   "title": "預購須知-DUTY ZERO by cdf - Airport Pickup",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n預購須知\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n關於DUTY ZERO by cdf 線上機場預購\n條款及細則\n常見問題\n提貨須知\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n門店資料\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/59586",
    "title": "202612 9週年慶-DUTY ZERO by cdf - 機場提貨",
-   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 9週年慶\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n活動條款及細則：\n-精選干邑、威士忌、中國白酒、其他酒類低至45折！\n-領券購買滿指定金額可享高達HK$4,500優惠！\n$2,500-$120 | $4,000-$260 | $9,000-$900 | $50,000-$4,500\n(部分指定產品不適用優惠券)\n-活動優惠期：即日起至2027年1月3日。\n威士忌\n中國白酒\n干邑\n其他酒類\nBowmore\nBowmore 波摩 Frank Quitely 系列 34 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 34YO Single Malt Whisky 700ml\n活動價\nHK$\n24320\nHK$30400\n8折\nBushmills\nBushmills 布希米爾 25年單一麥芽威士忌 700毫升丨Bushmills 25YO Single Malt Whiskey 700ml\n活動價\nHK$\n4753\nHK$6790\n7折\nOld Pulteney\n富特尼 25年蘇格蘭單一麥芽威士忌\n活動價\nHK$\n4640\nHK$5800\n8折\nRoyal Brackla\nRoyal Brackla 皇家布萊克拉25年PX雪莉桶單一麥芽蘇格蘭威士忌 700毫升丨Royal Brackla 25 Year Old Single Malt Whisky PX Sherry Cask 700ml\n活動價\nHK$\n4310\nHK$5070\n8.5折\nBruichladdich\nBruichladdich 布赫拉迪 星圖11.1 單一麥芽蘇格蘭威士忌700毫升丨Bruichladdich Black Art Edition 11 Single Malt Scotch Whisky 700ml\n活動價\nHK$\n4050\nHK$4500\n9折\nThe Singleton\nSingleton 蘇格登 達夫鎮25年單一麥芽威士忌 700毫升丨The Singleton Of Dufftown 25YO Single Malt Whisky 700ml\n活動價\nHK$\n3705\nHK$4940\n7.5折\nJohnnie Walker\nJohnnie Walker 尊尼獲加喬治五世紀念版 700毫升丨John Walker & Sons King George V 700ml\n活動價\nHK$\n3267\nHK$3630\n9折\n蘇酋長 1996年單桶單一麥芽威士忌 700毫升丨Chieftain's Single Cask 1996 Single Malt Whiskey 700ml\n活動價\nHK$\n3089\nHK$5615\n5.5折\nBowmore\nBowmore 波摩 Frank Quitely 系列 24 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 24YO Single Malt Whisky 700ml\n活動價\nHK$\n2856\nHK$4080\n7折\nBallantine's\nBallantine's 百齡罈 30年威士忌 700毫升 | Ballantine's 30Yo 700ml\n活動價\nHK$\n2840\nHK$3550\n8折\nAinneamh\nAinneamh 20年單一麥芽威士忌 700毫升丨Ainneamh 20YO Si"
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 9週年慶\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n活動條款及細則：\n-精選干邑、威士忌、中國白酒、其他酒類低至45折！\n-領券購買滿指定金額可享高達HK$4,500優惠！\n$2,500-$120 | $4,000-$260 | $9,000-$900 | $50,000-$4,500\n(部分指定產品不適用優惠券)\n-活動優惠期：即日起至2027年1月3日。\n威士忌\n中國白酒\n干邑\n其他酒類\n威士忌\n中國白酒\n干邑\n其他酒類\nBowmore\nBowmore 波摩 Frank Quitely 系列 34 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 34YO Single Malt Whisky 700ml\n活動價\nHK$\n24320\nHK$30400\n8折\nBushmills\nBushmills 布希米爾 25年單一麥芽威士忌 700毫升丨Bushmills 25YO Single Malt Whiskey 700ml\n活動價\nHK$\n4753\nHK$6790\n7折\nOld Pulteney\n富特尼 25年蘇格蘭單一麥芽威士忌\n活動價\nHK$\n4640\nHK$5800\n8折\nRoyal Brackla\nRoyal Brackla 皇家布萊克拉25年PX雪莉桶單一麥芽蘇格蘭威士忌 700毫升丨Royal Brackla 25 Year Old Single Malt Whisky PX Sherry Cask 700ml\n活動價\nHK$\n4310\nHK$5070\n8.5折\nBruichladdich\nBruichladdich 布赫拉迪 星圖11.1 單一麥芽蘇格蘭威士忌700毫升丨Bruichladdich Black Art Edition 11 Single Malt Scotch Whisky 700ml\n活動價\nHK$\n4050\nHK$4500\n9折\nThe Singleton\nSingleton 蘇格登 達夫鎮25年單一麥芽威士忌 700毫升丨The Singleton Of Dufftown 25YO Single Malt Whisky 700ml\n活動價\nHK$\n3705\nHK$4940\n7.5折\nJohnnie Walker\nJohnnie Walker 尊尼獲加喬治五世紀念版 700毫升丨John Walker & Sons King George V 700ml\n活動價\nHK$\n3267\nHK$3630\n9折\n蘇酋長 1996年單桶單一麥芽威士忌 700毫升丨Chieftain's Single Cask 1996 Single Malt Whiskey 700ml\n活動價\nHK$\n3089\nHK$5615\n5.5折\nBowmore\nBowmore 波摩 Frank Quitely 系列 24 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 24YO Single Malt Whisky 700ml\n活動價\nHK$\n2856\nHK$4080\n7折\nBallantine's\nBallantine's 百齡罈 30年威士忌 700毫升 | Ballantine's 30Yo 700ml\n活動價\nHK$\n2840\nHK$3550\n8折\nAinneamh\nAinneamh 20年單一麥芽威士忌 700毫升"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/59588",
    "title": "202612 葡萄酒及香檳-DUTY ZERO by cdf - 機場提貨",
-   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 葡萄酒及香檳\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n-精選葡萄酒、香檳及氣泡酒: 單件低至5折。\n- 指定產品: 2件額外9折，3件額外85折。\n(部分指定產品不適用此優惠)\n-活動優惠期：即日起至2027年1月3日。\n紅葡萄酒\n白葡萄酒\n其他葡萄酒\n香檳及氣泡酒\n滿3件享8.5折\nDal Forno Romano logo\nDal Forno Romano 達爾福諾阿瑪羅內瓦坡利切拉紅葡萄酒 2016 750毫升丨Dal Forno Romano Amarone della Valpolicella Red Wine 2016 750ml\nHK$\n2880\n滿3件享8.5折\nOrnellaia\nOrnellaia 奧納亞紅葡萄酒 2022 750毫升丨Ornellaia Red Wine 2022 750ml\nHK$\n1980\n滿3件享8.5折\nVINEDO CHADWICK\nVinedo Chadwick 查德威克紅葡萄酒 2019 750毫升丨Vinedo Chadwick Red Wine 2019 750ml\nHK$\n2650\n滿3件享8.5折\nBruno Giacosa\nBruno Giacosa 嘉科薩酒莊巴羅洛紅葡萄酒 2018 750毫升丨Bruno Giacosa Barolo Red Wine 2018 750ml\nHK$\n1480\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼紅葡萄酒 2023 750毫升丨Domaine Anne et Herve Sigaut Chambolle-Musigny Red Wine 2023 750ml\nHK$\n830\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼一級園聖迪爾紅葡萄酒 2021 750毫升丨Domaine Anne et Hervé Sigaut Chambolle-Musigny 1er Cru Les Sentiers Red Wine 2021 750ml\nHK$\n1380\n滿3件享8.5折\nPoggio Antico\nPoggio Antico 波吉奧安蒂科布魯內羅蒙塔奇諾紅葡萄酒 2018 750毫升丨Poggio Antico Brunello di Montalcino Red Wine 2018 750ml\nHK$\n498\n滿3件享8.5折\nChâteau Cos d'Estournel\nChâteau Cos d'Estournel 愛詩途酒莊紅葡萄酒 2020 750毫升丨Château Cos d'Estournel Red Wine 2020 750ml\nHK$\n1880\n滿3件享8.5折\nLe Clarence de Haut-Brion\nLe Clarence de Haut-Brion 克拉斯奧比昂紅葡萄酒 2017 750毫升丨Le Clarence de Haut Brion Red Wine 2017 750ml\nHK$\n1250\n滿3件享8.5折\nChâteau Pichon-Longueville Lalande\nChâteau Pichon-Longueville La"
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 葡萄酒及香檳\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n-精選葡萄酒、香檳及氣泡酒: 單件低至5折。\n- 指定產品: 2件額外9折，3件額外85折。\n(部分指定產品不適用此優惠)\n-活動優惠期：即日起至2027年1月3日。\n紅葡萄酒\n白葡萄酒\n其他葡萄酒\n香檳及氣泡酒\n紅葡萄酒\n白葡萄酒\n其他葡萄酒\n香檳及氣泡酒\n滿3件享8.5折\nDal Forno Romano logo\nDal Forno Romano 達爾福諾阿瑪羅內瓦坡利切拉紅葡萄酒 2016 750毫升丨Dal Forno Romano Amarone della Valpolicella Red Wine 2016 750ml\nHK$\n2880\n滿3件享8.5折\nOrnellaia\nOrnellaia 奧納亞紅葡萄酒 2022 750毫升丨Ornellaia Red Wine 2022 750ml\nHK$\n1980\n滿3件享8.5折\nVINEDO CHADWICK\nVinedo Chadwick 查德威克紅葡萄酒 2019 750毫升丨Vinedo Chadwick Red Wine 2019 750ml\nHK$\n2650\n滿3件享8.5折\nBruno Giacosa\nBruno Giacosa 嘉科薩酒莊巴羅洛紅葡萄酒 2018 750毫升丨Bruno Giacosa Barolo Red Wine 2018 750ml\nHK$\n1480\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼紅葡萄酒 2023 750毫升丨Domaine Anne et Herve Sigaut Chambolle-Musigny Red Wine 2023 750ml\nHK$\n830\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼一級園聖迪爾紅葡萄酒 2021 750毫升丨Domaine Anne et Hervé Sigaut Chambolle-Musigny 1er Cru Les Sentiers Red Wine 2021 750ml\nHK$\n1380\n滿3件享8.5折\nPoggio Antico\nPoggio Antico 波吉奧安蒂科布魯內羅蒙塔奇諾紅葡萄酒 2018 750毫升丨Poggio Antico Brunello di Montalcino Red Wine 2018 750ml\nHK$\n498\n滿3件享8.5折\nChâteau Cos d'Estournel\nChâteau Cos d'Estournel 愛詩途酒莊紅葡萄酒 2020 750毫升丨Château Cos d'Estournel Red Wine 2020 750ml\nHK$\n1880\n滿3件享8.5折\nLe Clarence de Haut-Brion\nLe Clarence de Haut-Brion 克拉斯奧比昂紅葡萄酒 2017 750毫升丨Le Clarence de Haut Brion Red Wine 2017 750ml\nHK$\n1250\n滿3件享8.5折\nChâteau Pichon-Longueville Lalande\nChâtea"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/59669",
@@ -397,17 +431,17 @@
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/57653",
    "title": "葡萄酒熱門產區-DUTY ZERO by cdf - 機場提貨",
-   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n葡萄酒熱門產區\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n波爾多產區\n勃艮地產區\n朗格多克\n滿3件享8.5折\nChâteau Lascombes 力士金酒莊紅葡萄酒 750毫升 | Château Lascombes Red Wine 750ml\n活動價\nHK$\n539\nHK$598\n9折\n滿3件享8.5折\nChevalier de Lascombes 力士金騎士副牌 紅葡萄酒 750毫升 | Chevalier de Lascombes Red Wine 750ml\n活動價\nHK$\n284\nHK$298\n9.5折\n滿3件享8.5折\nEcho De Lynch Bages\nEcho de Lynch Bages 靚茨伯酒莊副牌紅葡萄酒 750毫升丨Echo de Lynch Bages Red Wine 750ml\nHK$\n388\n滿3件享8.5折\nChateau Talbot 太保莊園 紅葡萄酒 2014年 750毫升 | Chateau Talbot Red Wine 2014年 750ml\nHK$\n620\n滿3件享8.5折\nLa Sirène de Giscours\nLa Sirène de Giscours 美人魚酒莊副牌 紅葡萄酒 2018 750毫升丨La Sirene de Giscours Red Wine 2018 750ml\nHK$\n278\n滿3件享8.5折\nLe Clarence de Haut-Brion\nLe Clarence de Haut-Brion 侯伯王酒莊副牌 紅葡萄酒 2021 750毫升丨Le Clarence de Haut Brion Red Wine 2021 750ml\nHK$\n1250\n滿3件享8.5折\nChateau Giscours\nChâteau Giscours 美人魚酒莊紅葡萄酒2019 750毫升丨Chateau Giscours Red Wine 2019 750ml\nHK$\n550\n滿3件享8.5折\nChâteau Bourgneuf\nChâteau Bourgneuf 伯尼府酒莊紅葡萄酒 750毫升丨Chateau Bourgneuf Red Wine 750ml\n活動價\nHK$\n434\nHK$620\n7折\n滿3件享8.5折\nChateau Margaux\nChâteau Margaux 瑪歌酒莊 紅葡萄酒 2021 750毫升丨Château Margaux Red Wine 2021 750ml\nHK$\n4680\n滿3件享8.5折\nChâteau Leoville Poyferre\nChâteau Leoville Poyferre 龍博菲酒莊紅葡萄酒 2021 750毫升丨Chateau Leoville Poyferre Red Wine 2021 750ml\nHK$\n920\n滿3件享8.5折\nChateau Mouton Rothschild\nChâteau Mouton Rothschild 木桐酒莊紅葡萄酒 2015 750毫升丨Chateau Mouton Rothschild Red Wine 2015 750ml\nHK$\n6980\n滿3件享8.5折\nChâteau Duhart Milon\nChateau Duhart Milon 杜赫美倫酒莊紅葡萄酒 2021 750毫升丨Chateau Duhart Milon Red Win"
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n葡萄酒熱門產區\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n波爾多產區\n勃艮地產區\n朗格多克\n波爾多產區\n勃艮地產區\n朗格多克\n滿3件享8.5折\nChâteau Lascombes 力士金酒莊紅葡萄酒 750毫升 | Château Lascombes Red Wine 750ml\n活動價\nHK$\n539\nHK$598\n9折\n滿3件享8.5折\nChevalier de Lascombes 力士金騎士副牌 紅葡萄酒 750毫升 | Chevalier de Lascombes Red Wine 750ml\n活動價\nHK$\n284\nHK$298\n9.5折\n滿3件享8.5折\nEcho De Lynch Bages\nEcho de Lynch Bages 靚茨伯酒莊副牌紅葡萄酒 750毫升丨Echo de Lynch Bages Red Wine 750ml\nHK$\n388\n滿3件享8.5折\nChateau Talbot 太保莊園 紅葡萄酒 2014年 750毫升 | Chateau Talbot Red Wine 2014年 750ml\nHK$\n620\n滿3件享8.5折\nLa Sirène de Giscours\nLa Sirène de Giscours 美人魚酒莊副牌 紅葡萄酒 2018 750毫升丨La Sirene de Giscours Red Wine 2018 750ml\nHK$\n278\n滿3件享8.5折\nLe Clarence de Haut-Brion\nLe Clarence de Haut-Brion 侯伯王酒莊副牌 紅葡萄酒 2021 750毫升丨Le Clarence de Haut Brion Red Wine 2021 750ml\nHK$\n1250\n滿3件享8.5折\nChateau Giscours\nChâteau Giscours 美人魚酒莊紅葡萄酒2019 750毫升丨Chateau Giscours Red Wine 2019 750ml\nHK$\n550\n滿3件享8.5折\nChâteau Bourgneuf\nChâteau Bourgneuf 伯尼府酒莊紅葡萄酒 750毫升丨Chateau Bourgneuf Red Wine 750ml\n活動價\nHK$\n434\nHK$620\n7折\n滿3件享8.5折\nChateau Margaux\nChâteau Margaux 瑪歌酒莊 紅葡萄酒 2021 750毫升丨Château Margaux Red Wine 2021 750ml\nHK$\n4680\n滿3件享8.5折\nChâteau Leoville Poyferre\nChâteau Leoville Poyferre 龍博菲酒莊紅葡萄酒 2021 750毫升丨Chateau Leoville Poyferre Red Wine 2021 750ml\nHK$\n920\n滿3件享8.5折\nChateau Mouton Rothschild\nChâteau Mouton Rothschild 木桐酒莊紅葡萄酒 2015 750毫升丨Chateau Mouton Rothschild Red Wine 2015 750ml\nHK$\n6980\n滿3件享8.5折\nChâteau Duhart Milon\nChateau Duhart Milon 杜赫美倫酒莊紅葡萄酒 2021 750毫升丨Chateau Duh"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/%E7%BE%8E%E9%85%92%E5%84%AA%E6%83%A0-59586",
-   "title": "202612 9週年慶-DUTY ZERO by cdf - Airport Pickup",
-   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 9週年慶\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n活動條款及細則：\n-精選干邑、威士忌、中國白酒、其他酒類低至45折！\n-領券購買滿指定金額可享高達HK$4,500優惠！\n$2,500-$120 | $4,000-$260 | $9,000-$900 | $50,000-$4,500\n(部分指定產品不適用優惠券)\n-活動優惠期：即日起至2027年1月3日。\n威士忌\n中國白酒\n干邑\n其他酒類\nBowmore\nBowmore 波摩 Frank Quitely 系列 34 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 34YO Single Malt Whisky 700ml\n活動價\nHK$\n24320\nHK$30400\n8折\nBushmills\nBushmills 布希米爾 25年單一麥芽威士忌 700毫升丨Bushmills 25YO Single Malt Whiskey 700ml\n活動價\nHK$\n4753\nHK$6790\n7折\nOld Pulteney\n富特尼 25年蘇格蘭單一麥芽威士忌\n活動價\nHK$\n4640\nHK$5800\n8折\nRoyal Brackla\nRoyal Brackla 皇家布萊克拉25年PX雪莉桶單一麥芽蘇格蘭威士忌 700毫升丨Royal Brackla 25 Year Old Single Malt Whisky PX Sherry Cask 700ml\n活動價\nHK$\n4310\nHK$5070\n8.5折\nBruichladdich\nBruichladdich 布赫拉迪 星圖11.1 單一麥芽蘇格蘭威士忌700毫升丨Bruichladdich Black Art Edition 11 Single Malt Scotch Whisky 700ml\n活動價\nHK$\n4050\nHK$4500\n9折\nThe Singleton\nSingleton 蘇格登 達夫鎮25年單一麥芽威士忌 700毫升丨The Singleton Of Dufftown 25YO Single Malt Whisky 700ml\n活動價\nHK$\n3705\nHK$4940\n7.5折\nJohnnie Walker\nJohnnie Walker 尊尼獲加喬治五世紀念版 700毫升丨John Walker & Sons King George V 700ml\n活動價\nHK$\n3267\nHK$3630\n9折\n蘇酋長 1996年單桶單一麥芽威士忌 700毫升丨Chieftain's Single Cask 1996 Single Malt Whiskey 700ml\n活動價\nHK$\n3089\nHK$5615\n5.5折\nBowmore\nBowmore 波摩 Frank Quitely 系列 24 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 24YO Single Malt Whisky 700ml\n活動價\nHK$\n2856\nHK$4080\n7折\nBallantine's\nBallantine's 百齡罈 30年威士忌 700毫升 | Ballantine's 30Yo 700ml\n活動價\nHK$\n2840\nHK$3550\n8折\nAinneamh\nAinneamh 20年單一麥芽威士忌 700毫升丨Ainneamh 20YO Si"
+   "title": "202612 9週年慶-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 9週年慶\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n活動條款及細則：\n-精選干邑、威士忌、中國白酒、其他酒類低至45折！\n-領券購買滿指定金額可享高達HK$4,500優惠！\n$2,500-$120 | $4,000-$260 | $9,000-$900 | $50,000-$4,500\n(部分指定產品不適用優惠券)\n-活動優惠期：即日起至2027年1月3日。\n威士忌\n中國白酒\n干邑\n其他酒類\n威士忌\n中國白酒\n干邑\n其他酒類\nBowmore\nBowmore 波摩 Frank Quitely 系列 34 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 34YO Single Malt Whisky 700ml\n活動價\nHK$\n24320\nHK$30400\n8折\nBushmills\nBushmills 布希米爾 25年單一麥芽威士忌 700毫升丨Bushmills 25YO Single Malt Whiskey 700ml\n活動價\nHK$\n4753\nHK$6790\n7折\nOld Pulteney\n富特尼 25年蘇格蘭單一麥芽威士忌\n活動價\nHK$\n4640\nHK$5800\n8折\nRoyal Brackla\nRoyal Brackla 皇家布萊克拉25年PX雪莉桶單一麥芽蘇格蘭威士忌 700毫升丨Royal Brackla 25 Year Old Single Malt Whisky PX Sherry Cask 700ml\n活動價\nHK$\n4310\nHK$5070\n8.5折\nBruichladdich\nBruichladdich 布赫拉迪 星圖11.1 單一麥芽蘇格蘭威士忌700毫升丨Bruichladdich Black Art Edition 11 Single Malt Scotch Whisky 700ml\n活動價\nHK$\n4050\nHK$4500\n9折\nThe Singleton\nSingleton 蘇格登 達夫鎮25年單一麥芽威士忌 700毫升丨The Singleton Of Dufftown 25YO Single Malt Whisky 700ml\n活動價\nHK$\n3705\nHK$4940\n7.5折\nJohnnie Walker\nJohnnie Walker 尊尼獲加喬治五世紀念版 700毫升丨John Walker & Sons King George V 700ml\n活動價\nHK$\n3267\nHK$3630\n9折\n蘇酋長 1996年單桶單一麥芽威士忌 700毫升丨Chieftain's Single Cask 1996 Single Malt Whiskey 700ml\n活動價\nHK$\n3089\nHK$5615\n5.5折\nBowmore\nBowmore 波摩 Frank Quitely 系列 24 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 24YO Single Malt Whisky 700ml\n活動價\nHK$\n2856\nHK$4080\n7折\nBallantine's\nBallantine's 百齡罈 30年威士忌 700毫升 | Ballantine's 30Yo 700ml\n活動價\nHK$\n2840\nHK$3550\n8折\nAinneamh\nAinneamh 20年單一麥芽威士忌 700毫升"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-%E9%A6%99%E6%AA%B3-59588",
    "title": "202612 葡萄酒及香檳-DUTY ZERO by cdf - 機場提貨",
-   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 葡萄酒及香檳\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n-精選葡萄酒、香檳及氣泡酒: 單件低至5折。\n- 指定產品: 2件額外9折，3件額外85折。\n(部分指定產品不適用此優惠)\n-活動優惠期：即日起至2027年1月3日。\n紅葡萄酒\n白葡萄酒\n其他葡萄酒\n香檳及氣泡酒\n滿3件享8.5折\nDal Forno Romano logo\nDal Forno Romano 達爾福諾阿瑪羅內瓦坡利切拉紅葡萄酒 2016 750毫升丨Dal Forno Romano Amarone della Valpolicella Red Wine 2016 750ml\nHK$\n2880\n滿3件享8.5折\nOrnellaia\nOrnellaia 奧納亞紅葡萄酒 2022 750毫升丨Ornellaia Red Wine 2022 750ml\nHK$\n1980\n滿3件享8.5折\nVINEDO CHADWICK\nVinedo Chadwick 查德威克紅葡萄酒 2019 750毫升丨Vinedo Chadwick Red Wine 2019 750ml\nHK$\n2650\n滿3件享8.5折\nBruno Giacosa\nBruno Giacosa 嘉科薩酒莊巴羅洛紅葡萄酒 2018 750毫升丨Bruno Giacosa Barolo Red Wine 2018 750ml\nHK$\n1480\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼紅葡萄酒 2023 750毫升丨Domaine Anne et Herve Sigaut Chambolle-Musigny Red Wine 2023 750ml\nHK$\n830\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼一級園聖迪爾紅葡萄酒 2021 750毫升丨Domaine Anne et Hervé Sigaut Chambolle-Musigny 1er Cru Les Sentiers Red Wine 2021 750ml\nHK$\n1380\n滿3件享8.5折\nPoggio Antico\nPoggio Antico 波吉奧安蒂科布魯內羅蒙塔奇諾紅葡萄酒 2018 750毫升丨Poggio Antico Brunello di Montalcino Red Wine 2018 750ml\nHK$\n498\n滿3件享8.5折\nChâteau Cos d'Estournel\nChâteau Cos d'Estournel 愛詩途酒莊紅葡萄酒 2020 750毫升丨Château Cos d'Estournel Red Wine 2020 750ml\nHK$\n1880\n滿3件享8.5折\nLe Clarence de Haut-Brion\nLe Clarence de Haut-Brion 克拉斯奧比昂紅葡萄酒 2017 750毫升丨Le Clarence de Haut Brion Red Wine 2017 750ml\nHK$\n1250\n滿3件享8.5折\nChâteau Pichon-Longueville Lalande\nChâteau Pichon-Longueville La"
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 葡萄酒及香檳\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n-精選葡萄酒、香檳及氣泡酒: 單件低至5折。\n- 指定產品: 2件額外9折，3件額外85折。\n(部分指定產品不適用此優惠)\n-活動優惠期：即日起至2027年1月3日。\n紅葡萄酒\n白葡萄酒\n其他葡萄酒\n香檳及氣泡酒\n紅葡萄酒\n白葡萄酒\n其他葡萄酒\n香檳及氣泡酒\n滿3件享8.5折\nDal Forno Romano logo\nDal Forno Romano 達爾福諾阿瑪羅內瓦坡利切拉紅葡萄酒 2016 750毫升丨Dal Forno Romano Amarone della Valpolicella Red Wine 2016 750ml\nHK$\n2880\n滿3件享8.5折\nOrnellaia\nOrnellaia 奧納亞紅葡萄酒 2022 750毫升丨Ornellaia Red Wine 2022 750ml\nHK$\n1980\n滿3件享8.5折\nVINEDO CHADWICK\nVinedo Chadwick 查德威克紅葡萄酒 2019 750毫升丨Vinedo Chadwick Red Wine 2019 750ml\nHK$\n2650\n滿3件享8.5折\nBruno Giacosa\nBruno Giacosa 嘉科薩酒莊巴羅洛紅葡萄酒 2018 750毫升丨Bruno Giacosa Barolo Red Wine 2018 750ml\nHK$\n1480\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼紅葡萄酒 2023 750毫升丨Domaine Anne et Herve Sigaut Chambolle-Musigny Red Wine 2023 750ml\nHK$\n830\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼一級園聖迪爾紅葡萄酒 2021 750毫升丨Domaine Anne et Hervé Sigaut Chambolle-Musigny 1er Cru Les Sentiers Red Wine 2021 750ml\nHK$\n1380\n滿3件享8.5折\nPoggio Antico\nPoggio Antico 波吉奧安蒂科布魯內羅蒙塔奇諾紅葡萄酒 2018 750毫升丨Poggio Antico Brunello di Montalcino Red Wine 2018 750ml\nHK$\n498\n滿3件享8.5折\nChâteau Cos d'Estournel\nChâteau Cos d'Estournel 愛詩途酒莊紅葡萄酒 2020 750毫升丨Château Cos d'Estournel Red Wine 2020 750ml\nHK$\n1880\n滿3件享8.5折\nLe Clarence de Haut-Brion\nLe Clarence de Haut-Brion 克拉斯奧比昂紅葡萄酒 2017 750毫升丨Le Clarence de Haut Brion Red Wine 2017 750ml\nHK$\n1250\n滿3件享8.5折\nChâteau Pichon-Longueville Lalande\nChâtea"
   },
   {
    "url": "https://preorder.dutyzero.com.hk/showactivity/3%E5%80%8D%E7%A9%8D%E5%88%86-59669",
@@ -450,23 +484,23 @@
    }
   },
   {
-   "url": "https://preorder.dutyzero.com.hk/item/p16156274",
-   "text": "滿2件享7.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 19年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 19 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n2900",
-   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/6adae4806d61d627a756ed80.jpg/webp400",
-   "title": "",
-   "detail": {
-    "abv": 47.0,
-    "volume": 700.0,
-    "checked": true
-   }
-  },
-  {
    "url": "https://preorder.dutyzero.com.hk/item/p16157288",
    "text": "滿2件享8.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 16年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 16 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n1290",
    "img": "https://pic.cdfmembers.com/cd/shenqiProduct/6adae467e559a506cf26e4ac.jpg/webp400",
    "title": "",
    "detail": {
     "abv": 46.0,
+    "volume": 700.0,
+    "checked": true
+   }
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/item/p16156274",
+   "text": "滿2件享7.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 19年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 19 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n2900",
+   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/6adae4806d61d627a756ed80.jpg/webp400",
+   "title": "",
+   "detail": {
+    "abv": 47.0,
     "volume": 700.0,
     "checked": true
    }
@@ -641,9 +675,31 @@
  ],
  "dutyzero item": [
   {
-   "url": "https://preorder.dutyzero.com.hk/item/p16146915",
-   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n搜索\n香水   |  威士忌   |  山崎   |  香槟   |  茅台   |  kavalan   |  Hibiki   |  香煙   |  小拉菲   |  Glenfiddich\n購物車0件\n您的位置：\n首頁\n金钟酒庄\nChâteau Angelus 金鐘酒莊紅葡萄酒 2014 750毫升丨Château Angelus Red Wine 2014 750ml\n分享\n 收藏\nChâteau Angelus 金鐘酒莊紅葡萄酒 2014 750毫升丨Château Angelus Red Wine 2014 750ml\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n價格\nHK$\n3280\n僅剩5件\ncdf會員\n開通會員，取得專屬權益\n立即開通\n促銷\n優惠價\n滿2件享9折\n滿3件享8.5折\n查看更多 >\n積分\n參與積分贈送和抵扣\n配送\n僅支持自提\n數量\n僅剩5件\n提貨點\n出發層 - 提貨點\n到達層 - 提貨點\n如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\n 加入購物車\n立即購買\nDUTY ZERO by cdf - 機場提貨\n商品數量971\n進店逛逛\n金钟酒庄\n在售商品 4 件\n查看更多\n商品詳情\n圖文詳情\n商品參數\n品牌\nChâteau Angelus\n酒精度\n13.5\n容量\n750毫升\n產地\n法國\n商品介紹\n金鐘酒莊（Château Angélus）之名源自釀酒師們曾在著名中世紀小鎮聖埃美隆（Saint-Émilion）中心同時敲響三座教堂鐘聲的傳統。這座傳奇酒莊成立於1782年，至今八代以來，德布阿爾·德拉福雷斯特家族（de Boüard de Laforest）一直悉心守護著這份非凡的遺產。\n\n金鐘酒莊 2021 年份聖埃美隆葡萄酒產自一座27公頃的葡萄園，葡萄藤平均樹齡為39年，坐落於聖埃美隆南向山坡的「山腳」（pied de côte）地帶。這片風土以黏土石灰岩土壤為主。酒莊致力於環境保護，目前正轉型為有機種植，並已獲得高環境價值三級（HVE 3）認證。\n\n溫和多雨的冬季之後，春季經歷了一段霜凍期，隨後迎來特別潮濕的時期，導致嚴重的霜霉病壓力影響了葡萄園。自8月中旬至採收結束的溫和天氣，加上團隊的勤勉，為葡萄成熟度的優化及健康狀態的維護提供了理想條件。儘管產量較低，但充分成熟的葡萄展現出平衡、果香與新鮮感，單寧柔順細膩。2021年份在酒莊歷史上留下了印記，因為這是金鐘酒莊首次以60%品麗珠進行調配。\n關於DUTY ZERO by cdf 線上機場預購\n條款及細則\n常見問題\n提貨須知\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n門店資料\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Righ"
+   "url": "https://preorder.dutyzero.com.hk/item/p16086877",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n搜索\n香水   |  威士忌   |  山崎   |  香槟   |  茅台   |  kavalan   |  Hibiki   |  香煙   |  小拉菲   |  Glenfiddich\n購物車0件\n您的位置：\n首頁\n瀘州老窖\n瀘州老窖 國窖1573紅袖添香 1公升\n分享\n 收藏\n瀘州老窖 國窖1573紅袖添香 1公升\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n促銷活動\n \n原價\nHK$\n5135\n8.5 折\n活動價 \nHK$\n4365\n僅剩1件\ncdf會員\n開通會員，取得專屬權益\n立即開通\n優惠券\n滿50000減4500\n滿9000減900\n滿4000減260\n領取優惠券\n積分\n參與積分贈送和抵扣\n配送\n僅支持自提\n數量\n僅剩1件\n提貨點\n出發層 - 提貨點\n到達層 - 提貨點\n如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\n 加入購物車\n立即購買\nDUTY ZERO by cdf - 機場提貨\n商品數量971\n進店逛逛\n瀘州老窖\n在售商品 9 件\n查看更多\n商品詳情\n圖文詳情\n商品參數\n品牌\n瀘州老窖\n酒精度\n60\n容量\n750毫升\n產地\n中國\n商品介紹\n國窖1573·紅袖添香，擇取陶瓷珍品盛裝，以金絲描瓶花邊，含苞欲放的郁金香形象卓然而立，優雅儀態，清麗脫俗。既有花開盛世的吉祥寓意，又有含苞待放的美好模樣。國窖1573·紅袖添香，由中國調酒專家、泸州老窖酒傳統釀制技藝第二十三代傳承人、國家級白酒評委曾娜女士領銜釀制。國窖1573·紅袖添香酒體渾然天成，豐滿協調。酒液調和至醇厚60度，口感綿甜幽雅，飽滿而層次豐厚，品味超凡，是贈送知己，祝福佳偶的絕妙選擇。\n關於DUTY ZERO by cdf 線上機場預購\n條款及細則\n常見問題\n提貨須知\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n門店資料\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/item/p16086879",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n搜索\n香水   |  威士忌   |  山崎   |  香槟   |  茅台   |  kavalan   |  Hibiki   |  香煙   |  小拉菲   |  Glenfiddich\n購物車0件\n您的位置：\n首頁\n瀘州老窖\n瀘州老窖 國窖1573孟春祈谷 600毫升\n分享\n 收藏\n瀘州老窖 國窖1573孟春祈谷 600毫升\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n促銷活動\n \n原價\nHK$\n4388\n8.5 折\n活動價 \nHK$\n3730\ncdf會員\n開通會員，取得專屬權益\n立即開通\n優惠券\n滿50000減4500\n滿9000減900\n滿4000減260\n領取優惠券\n積分\n參與積分贈送和抵扣\n配送\n僅支持自提\n28043\n28043\n數量\n提貨點\n出發層 - 提貨點\n到達層 - 提貨點\n如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\n 加入購物車\n立即購買\nDUTY ZERO by cdf - 機場提貨\n商品數量971\n進店逛逛\n瀘州老窖\n在售商品 9 件\n查看更多\n商品詳情\n圖文詳情\n商品參數\n品牌\n瀘州老窖\n酒精度\n52\n容量\n750毫升\n產地\n中國\n商品介紹\n國窖1573定制酒·孟春祈谷由國窖1573攜手天壇公園推出，紀念天壇600周年。整體設計以宮廷紅爲主色，寓意典雅與尊貴。外盒中心“國窖1573”圓形圖標象征生生不息，藍色圓環寓意青天祥和，365點、地支與生肖共同演繹時光與生命輪回。\n開啓設計別具巧思，呈現大紅門與九九八十壹顆門釘，寓意開門大吉。酒瓶由國瓷永豐源骨瓷燒制，瓶蓋以祈年殿爲原型，采用鋅合金鍍金工藝，典雅大氣，極具收藏與陳列價值。\n關於DUTY ZERO by cdf 線上機場預購\n條款及細則\n常見問題\n提貨須知\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n門店資料\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
   }
+ ],
+ "dutyzero headers": [
+  [
+   "accept",
+   "accept-language",
+   "accept-version",
+   "app-key",
+   "app-version",
+   "content-type",
+   "cookieid",
+   "deviceid",
+   "referer",
+   "sec-ch-ua",
+   "sec-ch-ua-mobile",
+   "sec-ch-ua-platform",
+   "user-agent",
+   "ymt-pars"
+  ]
  ],
  "dutyzero api item": [
   "{\"shipperId\": 0, \"productId\": \"p16167813\", \"subMerchantId\": 612141431, \"activityProductId\": null, \"activityStock\": 0, \"activityType\": 0, \"activityInfo\": null, \"promotionActivityInfo\": null, \"activityStockIndicator\": null, \"totalActivityStock\": null, \"stockType\": null, \"priceDiscount\": null, \"priceType\": 0, \"price\": 960, \"brandId\": 27951, \"masterCategoryId\": 3003, \"categoryId\": 3036, \"thirdCategoryId\": 2820, \"stock\": 20, \"showSaleOut\": false, \"symbol\": \"HK$\", \"catalogCount\": 0, \"catalogSize\": 1, \"foreign\": true, \"currency\": \"HKD\", \"deleted\": false, \"pointsActivityInfo\": null, \"exchangeInfo\": null, \"futurePrice\": null, \"futurePriceQty\": null, \"catalogId\": \"c86042533\", \"catalogInfo\": {\"catalogId\": \"c86042533\", \"sku\": \"A012561\", \"price\": 960, \"catalogStock\": 20, \"propertyList\": [{\"name\": null, \"value\": null, \"picUrl\": null, \"sort\": 0}], \"weight\": 0, \"picUrl\": null, \"limitNum\": 1, \"limitType\": 0, \"effectivePeriod\": null, \"attr\": null, \"volume\": 0}, \"hiddenPrice\": null, \"timestamp\": 0, \"minActivityPrice\": 0, \"minQuotePrice\": 0, \"id\": \"p16167813\", \"name\": \"Hibiki 響大師精選調和威士忌新年限量版 700毫升| Hibiki Harmony Master's Select CNY Edition 700ml\", \"groupCode\": null, \"tuanCreate\": null, \"text\": null, \"pic\": \"https://pic.cdfmembers.com/cd/shenqiProduct/6b0f8c730f70411b3b65e4e5.jpg/webp400\", \"exchangePrice\": 894.65, \"domestic\": false, \"hideBorder\": false, \"nationType\": 3, \"noReasonReturn\": false, \"tariffType\": 1, \"deliveryMethod\": 0, \"minOrderNum\": 0, \"validStart\": \"2026-12-02 12:08:37\", \"dataType\": 0, \"showCollect\": false, \"collect\": false, \"spendBackCoupons\": false, \"brandName\": \"響\", \"brandEnName\": \"Hibiki\", \"tradeIsolation\": false, \"recSource\": 0, \"packageProd\": false, \"specialSale\": false, \"sample\": false, \"newProductTagCustomIcon\": null, \"freeShippingTag\": false, \"freeShippingProductTagCustomIcon\": null, \"freeTariffTag\": false, \"freeTariffProductTagCustomIcon\": null, \"sellerId\": 612141431, \"shopType\": null, \"rankingInfo\": null, \"supportAR\": false, \"arEntryPic\": null, \"visitDate\": null, \"productStatus\": 0, \"subMerchant\": null, \"redProductList\": null, \"couponList\": null, \"salesVolume\": null, \"productShipperType\": 0, \"wareHouseId\": 0, \"shipperProductId\": null, \"tagList\": [], \"collectionGoods\": true, \"sellNum\": \"\", \"tagPic\": null, \"inspecReport\": null, \"recCallbackData\": null, \"prePurchase\": false, \"newProduct\": true}"
