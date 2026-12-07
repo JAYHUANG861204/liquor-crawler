@@ -164,7 +164,8 @@ def visit_store(ctx, SAMPLES) -> None:
 
 
 JS_FETCH = """async ([url, method, body, headers]) => {
-  const r = await fetch(url, {method, headers: Object.assign({'content-type': 'application/json'}, headers || {}),
+  const h = Object.assign(body ? {'content-type': 'application/json'} : {}, headers || {});
+  const r = await fetch(url, {method, headers: h,
                               body: body ? JSON.stringify(body) : undefined, credentials: 'include'});
   return await r.json();
 }"""
@@ -234,6 +235,10 @@ def api_crawl(ctx, searches: dict, limit=None) -> list[Product]:
     pg = open_page(ctx, PREORDER, wait_ms=2000)
     url = PREORDER + "api/nodesearch/sqsearch"
     items: dict[str, dict] = {}
+    first_headers = next(iter(searches.values()))[1]
+    # GET 用同一組自訂標頭（例如登入憑證），不帶 content-type
+    get_headers = {k: v for k, v in first_headers.items() if k.lower() not in ("content-type", "accept-encoding")}
+    SAMPLES["dutyzero headers"] = [sorted(first_headers)]
     for pid, (body, headers) in searches.items():
         page_no, total = 1, None
         while True:
@@ -265,7 +270,13 @@ def api_crawl(ctx, searches: dict, limit=None) -> list[Product]:
         if not (pv.get("abv") or (pv.get("extra") or {}).get(NO_ABV)) or not pv.get("volume_ml"):
             try:
                 desc = pg.evaluate(JS_FETCH, [PREORDER + "api/prod/sqproductdescextra?productid=" + it["productId"]
-                                              + "&getRichText=true", "GET", None, None])
+                                              + "&getRichText=true", "GET", None, get_headers])
+                if not isinstance(desc, dict) or "moduleList" not in desc:
+                    # 查詢失敗（不是「沒寫酒精度」）：記下回應，不要標成網站未標示
+                    fails = SAMPLES.setdefault("dutyzero desc fail", [])
+                    if len(fails) < 3:
+                        fails.append(json.dumps(desc, ensure_ascii=False)[:600])
+                    desc = None
                 pg.wait_for_timeout(300)
             except Exception as e:  # noqa: BLE001
                 log.warning("hk 商品參數失敗 %s: %s", it["productId"], e)
