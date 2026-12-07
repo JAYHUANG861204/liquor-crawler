@@ -190,7 +190,7 @@ def parse_product(html: str, url: str) -> Product | None:
     brand_hint = en or None
     p = Product(
         site=SITE, brand=brands.normalize(brand_hint, name), name=full_name,
-        volume_ml=vol or parse_volume(name), abv=abv or parse_abv(name),
+        volume_ml=vol or parse_volume(name), abv=abv or parse_abv(name) or parse_abv(flat, strict=True),
         list_price=lp, promo_price=pp, currency="TWD", stock=stock,
         image=abs_url(url, _meta(soup, "og:image")) or None, url=url,
     )

@@ -84,6 +84,10 @@ def detail_info(html: str) -> dict:
     m = re.search(r"酒精濃度[\s|｜]*(?:產地[\s|｜]*)?(?:容量[\s|｜]*)?(\d{1,2}(?:\.\d+)?)\s*%", text)
     if m:
         out["abv"] = float(m.group(1))
+    else:   # 規格表沒寫：看商品介紹文字裡的明確寫法
+        v = parse_abv(text, strict=True)
+        if v:
+            out["abv"] = v
     m = re.search(r"容量.{0,40}?(?<![\d.])(\d[\d,.]*\s*(?:ml|ML|mL|l|L|cl))\b", text)
     if m:
         out["volume"] = parse_volume(m.group(1))

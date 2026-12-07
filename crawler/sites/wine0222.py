@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 
 from datetime import date
 
-from ..common import (Product, session, get, parse_volume, to_num, clean, abs_url, log, sample,
+from ..common import (Product, session, get, parse_volume, parse_abv, to_num, clean, abs_url, log, sample,
                       previous_products, load_state, save_state, mark_abv_checked, carry_abv)
 from .. import brands
 
@@ -214,6 +214,8 @@ def parse(c: dict, detail: str) -> Product | None:
     m = re.search(r"酒精(?:濃度)?\s*[:：]\s*(\d{1,2}(?:\.\d+)?)\s*%", detail or "")
     if m:
         abv = float(m.group(1))
+    else:   # 沒有「酒精：」欄位時，看商品介紹文字裡有沒有「43% vol」「ABV 43%」「58度」這類明確寫法
+        abv = parse_abv(detail or "", strict=True) or parse_abv(c.get("name") or "")
     # 品牌：品牌頁的名字，例如「美國勝駿馬酒廠 Sagamore」→ Sagamore
     bname = c.get("brand") or ""
     # 迷你酒分類下的「威士忌(小)」「高粱酒(組)」、連結文字「view」都不是品牌

@@ -110,7 +110,7 @@ def parse_abv(text: str, strict: bool = False) -> Optional[float]:
     """從文字找酒精濃度 %。strict=True 時只認「酒精濃度 / ABV / %vol」這類明確寫法（給長篇商品描述用）。"""
     if not text:
         return None
-    m = re.search(r"(?:酒精濃度|酒精度|ABV|alc\.?)\s*[:：]?\s*(\d{1,2}(?:\.\d+)?)\s*%", text, re.I)
+    m = re.search(r"(?:酒精濃度|酒精度數?|酒精含量|ABV|alc\.?)\s*(?:[:：]|為|是|約)?\s*(\d{1,2}(?:\.\d+)?)\s*(?:%|度)", text, re.I)
     if m:
         return float(m.group(1))
     m = re.search(r"(\d{1,2}(?:\.\d+)?)\s*%\s*(?:vol|abv|alc)", text, re.I)

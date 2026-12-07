@@ -309,3 +309,10 @@ def test_changi_page_abv():
     from crawler.sites.changi import page_abv
     assert page_abv("Product details\nAlcohol percentage:40\nVolume: 1000ml") == 40.0
     assert page_abv("Wine & Spirits") is None
+
+
+def test_parse_abv_in_description():
+    from crawler.common import parse_abv
+    assert parse_abv("這款威士忌以 46% vol 裝瓶", strict=True) == 46.0
+    assert parse_abv("酒精度數為 43%", strict=True) == 43.0
+    assert parse_abv("100% 麥芽釀造，精選 12% 雪莉桶", strict=True) is None
