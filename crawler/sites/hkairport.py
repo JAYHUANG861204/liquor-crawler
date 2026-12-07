@@ -53,6 +53,25 @@ JS_STORAGE = r"""() => Object.fromEntries(Object.keys(localStorage).map(k => [k,
 JS_PICKUP = r"""() => { try { return JSON.parse(localStorage.getItem('airportPickupStorageInfo') || '{}') } catch (e) { return {} } }"""
 
 
+def dismiss_dialogs(page) -> None:
+    """機場預購網站會跳出「請注意，您正在瀏覽…線上預購系統」「選擇提貨點」：用 JavaScript 直接點按鈕關掉。"""
+    for _ in range(4):
+        try:
+            clicked = page.evaluate("""() => {
+              const want = /^(我知道了|知道了|確定|確認|同意|繼續|OK|出發層.*)$/;
+              const els = [...document.querySelectorAll('button, .el-button, [class*=btn], [class*=button], div, span')]
+                .filter(e => e.offsetParent !== null && want.test((e.innerText || '').trim()) && e.children.length <= 2);
+              if (!els.length) return '';
+              els[0].click(); return els[0].innerText.trim();
+            }""")
+        except Exception:  # noqa: BLE001
+            return
+        if not clicked:
+            return
+        log.info("hk 關掉提示視窗：%s", clicked)
+        page.wait_for_timeout(1500)
+
+
 def switch_to_airport(page) -> bool:
     """DUTY ZERO 預設「本地購買」，改成「機場提貨」。
     頁首有一個下拉選單（本地購買／機場提貨），滑鼠移上去才會展開；選好後網站記在
@@ -85,20 +104,10 @@ def switch_to_airport(page) -> bool:
             page.evaluate("""() => { const li = [...document.querySelectorAll('li.el-dropdown-menu__item')]
                 .find(x => (x.innerText || '').includes('機場提貨')); if (li) li.click(); }""")
         page.wait_for_timeout(2500)
-        # 可能跳出「選擇提貨點」的視窗：選出發層，再按確定
-        for txt in ("出發層", "離港"):
-            loc = page.get_by_text(re.compile(txt)).first
-            if loc.count() and loc.is_visible():
-                loc.click(timeout=3000)
-                page.wait_for_timeout(800)
-                break
-        for label in ("確定", "確認", "OK"):
-            btn = page.get_by_role("button", name=re.compile(label))
-            if btn.count() and btn.first.is_visible():
-                btn.first.click(timeout=3000)
-                page.wait_for_timeout(1500)
-                break
+        dismiss_dialogs(page)
         info = page.evaluate(JS_PICKUP)
+        if "preorder." in page.url:
+            info["airportPickup"] = True    # 已經在機場預購網站上
         SAMPLES["dutyzero pickup after"] = [{k: info.get(k) for k in ("airportPickup", "hasChooseAirportPick", "checkAirportType")}]
         SAMPLES["dutyzero mode after"] = page.evaluate(JS_MODE_ELEMS)[:8]
         if info.get("airportPickup"):
@@ -300,11 +309,13 @@ def crawl(limit: int | None = None) -> list[Product]:
                 pass
         ctx.on("response", on_resp)
         home = open_page(ctx, BASE, wait_ms=3000)
-        airport = switch_to_airport(home)
-        if airport:
-            home.goto(PREORDER, wait_until="domcontentloaded")
-            home.wait_for_timeout(3000)
-            visit_store(ctx, SAMPLES)
+        switch_to_airport(home)
+        # 機場預購網站本身就是「機場提貨」：不管上面切換成不成功，都直接到那邊抓
+        home.goto(PREORDER, wait_until="domcontentloaded")
+        home.wait_for_timeout(3000)
+        dismiss_dialogs(home)
+        airport = "preorder." in home.url
+        log.info("hk 目前在%s", "機場預購網站（機場提貨）" if airport else "一般網站（本地購買）：" + home.url)
         menu = home.evaluate(JS_MENU, MENU_TEXT.pattern)
         menu_urls = list(dict.fromkeys(u for _, u in menu if u.startswith("http")))
         log.info("hk 選單分類：%s", "、".join(f"{t}" for t, _ in menu[:12]) or "（沒找到）")
