@@ -172,7 +172,8 @@ def crawl(limit: int | None = None) -> list[Product]:
     return out
 
 
-_NUM = r"(\d[\d,]*(?:\s\d{2,3}(?![\d%]))?)"   # 「$43 80」：網頁把數字拆成兩段時接回來
+# 「優惠價：$43」「9」：網頁把價格拆成兩個連結（$439）時接回來；後面是「12瓶」「700ml」這類就不接
+_NUM = r"(\d[\d,]*(?:\s\d{1,3}(?![\d%.,]|\s*(?:瓶|入|支|罐|ml|ML|cl|l\b|L\b|年|度|公升|毫升)))?)"
 
 
 def offer_price(text: str):
@@ -192,14 +193,14 @@ def parse(c: dict, detail: str) -> Product | None:
     name = re.sub(r"\s*(詢問商品|加入詢價|歡迎詢價).*$", "", name).strip()
     if not name or BAD_NAME.search(name):
         return None
-    price, qty = None, None
+    price, qty, case_note = None, None, ""
     for src in (detail, text):
         price, qty = offer_price(src or "")
         if price:
             break
     if qty and qty > 1:
         # 「優惠價12瓶：$3000元」是整箱價：換算成每瓶，品名註明
-        name = f"{name}（{qty}瓶優惠 ${int(price):,}）"
+        case_note = f"（{qty}瓶優惠 ${int(price):,}）"
         price = round(price / qty)
     list_price = None
     m = re.search(r"(?:建議售價|市價|原價|定價)\s*[:：]?\s*\$?\s*([\d,]{2,9})", detail or "")
@@ -225,7 +226,7 @@ def parse(c: dict, detail: str) -> Product | None:
     if BAD_NAME.search(bname) or re.search(r"special offer|特惠|優惠|推薦", bname, re.I):
         bname = ""
     return Product(
-        site=SITE, brand=brands.normalize(bname or None, name), name=name,
+        site=SITE, brand=brands.normalize(bname or None, name), name=name + case_note,
         volume_ml=vol or parse_volume(name), abv=abv, list_price=lp, promo_price=pp,
         currency="TWD", stock=None, image=c.get("img"), url=c["url"],
     )

@@ -226,6 +226,8 @@ def test_wine0222_offer_price():
     assert offer_price("優惠價：$4380 容量：700ML 酒精：61%") == (4380.0, None)
     assert offer_price("優惠價12瓶：$3000元") == (3000.0, 12)
     assert offer_price("優惠價 : $43 80 容量：700ML") == (4380.0, None)
+    assert offer_price("優惠價：$43 9 加入購物車") == (439.0, None)
+    assert offer_price("優惠價：$1280 12瓶裝") == (1280.0, None)
     assert offer_price("沒有價格") == (None, None)
 
 
