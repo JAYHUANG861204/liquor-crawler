@@ -1,10 +1,434 @@
 {
- "dutyzero mode before": [
+ "609 xhr": [
+  {
+   "url": "https://ad.doubleclick.net/ccm/s/collect?auid=2121242744.1796616236&gtm=45be6c21v9210508635za208zd9210508635xecxf1&fmt=8",
+   "method": "POST",
+   "post": "",
+   "status": 204,
+   "body": ""
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=1&auid=2121242744.1796616236&dt=%E9%A6%96%E9%A0%81%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&tid=AW-970895162&en=page_view&dl=https%3A%2F%2Fwww.609.com.tw%2F&scrsrc=www.googletagmanager.com&rnd=1237997656.1796616236&navt=n&npa=0&gtm=45be6c21v9210508635za208zd9210508635xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776796~118131809~119863601~120213116~120385423~123322201~124324574~124324582&tft=1796616235936&tfd=1915&tids=AW-970895162&fmt=8",
+   "method": "POST",
+   "post": "",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/970895162/?random=1796616235916&cv=11&fst=1796616235916&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9210508635za208zd9210508635xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776796~118131809~119863601~120213116~120385423~123322201~124324574~124324582&u_w=1366&u_h=900&url=https%3A%2F%2Fwww.609.com.tw%2F&rcb=7&frm=0&tiba=%E9%A6%96%E9%A0%81%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2121242744.1796616236&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+   "method": "POST",
+   "post": "",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://analytics.google.com/g/collect?v=2&tid=G-6XXZLWS0C5&gtm=45je6c30h2v9196760184za208zb9210508635zd9210508635xf1&_p=1796616235609&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACAC&cid=664833527.1796616236&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=18&sr=1366x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-tw&_s=1&tag_exp=115616986~115938466~115938469~119863601~120213116~120385422~124324574~124324582~124664542&sid=1796616235&sct=1&seg=0&dl=https%3A%2F%2Fwww.609.com.tw%2F&dt=%E9%A6%96%E9%A0%81%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1977",
+   "method": "POST",
+   "post": "",
+   "status": 204,
+   "body": ""
+  },
+  {
+   "url": "https://capig.stape.nz/events/772c6c93ec0a1e9a6575bc37a48276ddfc7dbae532ee6ae65032bf67e37bda78",
+   "method": "POST",
+   "post": "{\"event_name\":\"PageView\",\"smart_setup\":{\"auto_web_details_data\":\"{\\\"price\\\":[{\\\"rid\\\":\\\"3879208505552109\\\",\\\"v\\\":[\\\"Best Choice\\\"]}],\\\"free_shipping\\\":[{\\\"rid\\\":\\\"965025006092281\\\",\\\"v\\\":[\\\"false\\\"]}]",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=1&auid=2121242744.1796616236&dt=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&tid=AW-970895162&en=page_view&dl=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%25E5%25A8%2581%25E5%25A3%25AB%25E5%25BF%258C&scrsrc=www.googletagmanager.com&rnd=1031607795.1796616262&navt=n&npa=0&gtm=45be6c21v9210508635za208zd9210508635xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~117776796~118131809~120213116~120385422~123322201~124324574~124324582&tft=1796616262246&tfd=1817&tids=AW-970895162&fmt=8",
+   "method": "POST",
+   "post": "",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/970895162/?random=1796616262224&cv=11&fst=1796616262224&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9210508635za208zd9210508635xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~117776796~118131809~120213116~120385422~123322201~124324574~124324582&u_w=1366&u_h=900&url=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%25E5%25A8%2581%25E5%25A3%25AB%25E5%25BF%258C&rcb=4&frm=0&tiba=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2121242744.1796616236&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+   "method": "POST",
+   "post": "",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://capig.stape.nz/events/772c6c93ec0a1e9a6575bc37a48276ddfc7dbae532ee6ae65032bf67e37bda78",
+   "method": "POST",
+   "post": "{\"event_name\":\"PageView\",\"smart_setup\":{\"auto_web_details_data\":\"{\\\"price\\\":[{\\\"rid\\\":\\\"3879208505552109\\\",\\\"v\\\":[\\\"Best Choice\\\"]}],\\\"image_url\\\":[{\\\"rid\\\":\\\"1345247867433039\\\",\\\"v\\\":[\\\"https://www.6",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetKindList?id=",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"11威士忌\",\"12白蘭地\",\"13紅白酒\",\"14高粱酒\",\"15啤酒\",\"16調酒\",\"17清酒\",\"18禮盒\",\"1A香檳氣泡酒\",\"1B果實酒\",\"1D廠商紅白酒\",\"23進口礦泉水\",\"27尾牙春酒GO\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetCountryList?id=11%E5%A8%81%E5%A3%AB%E5%BF%8C",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"1101蘇格蘭\",\"1102日本\",\"1103美國\",\"1104加拿大\",\"1105台灣\",\"1106愛爾蘭\",\"1107印度\",\"1108法國\",\"1109西班牙\",\"1112瑞典\",\"1113英國\",\"1114德國\",\"1115澳洲\",\"1119裝瓶廠\",\"1120威士忌促銷\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetBrandFirst?id=11%E5%A8%81%E5%A3%AB%E5%BF%8C",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"麥卡倫\",\"慕赫\",\"塔木嶺\",\"百富\",\"格蘭利威\",\"皇家禮炮\",\"泰斯卡\",\"阿貝\",\"格蘭艾樂奇\",\"汀士頓\",\"艾柏迪\",\"亞伯樂\",\"坦度\",\"布納哈本\",\"吉拉\",\"托本莫瑞\",\"仕高利達\",\"百齡譚\",\"老伯\",\"波摩\",\"布萊迪\",\"克里尼利基\",\"克拉格摩爾\",\"大摩\",\"卡爾里拉\",\"拉加維林\",\"拉佛格\",\"高原騎士\",\"安努克\",\"阿德莫爾\",\"裸鑽\",\"帝王\",\"失憶酒廠\",\"約翰走路\",\"卡杜\",\"格蘭多納\",\"格蘭昆奇\",\"格蘭花格\",\"格蘭洛斯\",\"格蘭哥尼\",\"格蘭冠\",\"格蘭傑\",\"格蘭斯貝\",\"格蘭菲迪\",\"格蘭路思\",\"格蘭帝\",\"格蘭德弗倫\",\""
+  },
+  {
+   "url": "https://analytics.google.com/g/collect?v=2&tid=G-6XXZLWS0C5&gtm=45je6c30h2v9196760184za208zb9210508635zd9210508635xf1&_p=1796616261975&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACQC&cid=664833527.1796616236&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=9&sr=1366x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-tw&_s=1&tag_exp=115938466~115938469~120213116~120385422~124324574~124324582&sid=1796616235&sct=1&seg=1&dl=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%E5%A8%81%E5%A3%AB%E5%BF%8C&dt=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&en=page_view&_ee=1&tfd=6885",
+   "method": "POST",
+   "post": "",
+   "status": 204,
+   "body": ""
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=1&auid=2121242744.1796616236&dt=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&tid=AW-970895162&en=page_view&dl=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%25E7%2599%25BD%25E8%2598%25AD%25E5%259C%25B0&scrsrc=www.googletagmanager.com&rnd=616690726.1796616281&navt=n&npa=0&gtm=45be6c21v9210508635za208zd9210508635xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938469~117776796~118131809~119404697~120213116~120385422~123322201~124324574~124324582&tft=1796616280763&tfd=397&tids=AW-970895162&fmt=8",
+   "method": "POST",
+   "post": "",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/970895162/?random=1796616280744&cv=11&fst=1796616280744&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9210508635za208zd9210508635xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616985~115938465~115938469~117776796~118131809~119404697~120213116~120385422~123322201~124324574~124324582&u_w=1366&u_h=900&url=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%25E7%2599%25BD%25E8%2598%25AD%25E5%259C%25B0&rcb=3&frm=0&tiba=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2121242744.1796616236&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+   "method": "POST",
+   "post": "",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://capig.stape.nz/events/772c6c93ec0a1e9a6575bc37a48276ddfc7dbae532ee6ae65032bf67e37bda78",
+   "method": "POST",
+   "post": "{\"event_name\":\"PageView\",\"smart_setup\":{\"auto_web_details_data\":\"{\\\"price\\\":[{\\\"rid\\\":\\\"3879208505552109\\\",\\\"v\\\":[\\\"Best Choice\\\"]}],\\\"image_url\\\":[{\\\"rid\\\":\\\"1345247867433039\\\",\\\"v\\\":[\\\"https://www.6",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetKindList?id=",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"11威士忌\",\"12白蘭地\",\"13紅白酒\",\"14高粱酒\",\"15啤酒\",\"16調酒\",\"17清酒\",\"18禮盒\",\"1A香檳氣泡酒\",\"1B果實酒\",\"1D廠商紅白酒\",\"23進口礦泉水\",\"27尾牙春酒GO\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetCountryList?id=11%E5%A8%81%E5%A3%AB%E5%BF%8C",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"1101蘇格蘭\",\"1102日本\",\"1103美國\",\"1104加拿大\",\"1105台灣\",\"1106愛爾蘭\",\"1107印度\",\"1108法國\",\"1109西班牙\",\"1112瑞典\",\"1113英國\",\"1114德國\",\"1115澳洲\",\"1119裝瓶廠\",\"1120威士忌促銷\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetBrandFirst?id=11%E5%A8%81%E5%A3%AB%E5%BF%8C",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"麥卡倫\",\"慕赫\",\"塔木嶺\",\"百富\",\"格蘭利威\",\"皇家禮炮\",\"泰斯卡\",\"阿貝\",\"格蘭艾樂奇\",\"汀士頓\",\"艾柏迪\",\"亞伯樂\",\"坦度\",\"布納哈本\",\"吉拉\",\"托本莫瑞\",\"仕高利達\",\"百齡譚\",\"老伯\",\"波摩\",\"布萊迪\",\"克里尼利基\",\"克拉格摩爾\",\"大摩\",\"卡爾里拉\",\"拉加維林\",\"拉佛格\",\"高原騎士\",\"安努克\",\"阿德莫爾\",\"裸鑽\",\"帝王\",\"失憶酒廠\",\"約翰走路\",\"卡杜\",\"格蘭多納\",\"格蘭昆奇\",\"格蘭花格\",\"格蘭洛斯\",\"格蘭哥尼\",\"格蘭冠\",\"格蘭傑\",\"格蘭斯貝\",\"格蘭菲迪\",\"格蘭路思\",\"格蘭帝\",\"格蘭德弗倫\",\""
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetKindOne?id=12",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"12白蘭地\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetKindList?id=",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"11威士忌\",\"12白蘭地\",\"13紅白酒\",\"14高粱酒\",\"15啤酒\",\"16調酒\",\"17清酒\",\"18禮盒\",\"1A香檳氣泡酒\",\"1B果實酒\",\"1D廠商紅白酒\",\"23進口礦泉水\",\"27尾牙春酒GO\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetCountryList?id=12%E7%99%BD%E8%98%AD%E5%9C%B0",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"1201法國\",\"1203台灣\",\"1204西班牙\",\"1205南非\",\"1206愛爾蘭\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetBrandFirst?id=12%E7%99%BD%E8%98%AD%E5%9C%B0",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"人頭馬\",\"軒尼詩\",\"馬爹利\",\"拿破崙\",\"布勒伊堡\",\"沃雅\",\"布拉德\",\"金豹\"]"
+  },
+  {
+   "url": "https://analytics.google.com/g/collect?v=2&tid=G-6XXZLWS0C5&gtm=45je6c30h2v9196760184za208zb9210508635zd9210508635xf1&_p=1796616280603&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACQC&cid=664833527.1796616236&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=19&sr=1366x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-tw&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385423~124324574~124324582&sid=1796616235&sct=1&seg=1&dl=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%E7%99%BD%E8%98%AD%E5%9C%B0&dt=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&en=page_view&_ee=1&tfd=3298",
+   "method": "POST",
+   "post": "",
+   "status": 204,
+   "body": ""
+  },
+  {
+   "url": "https://analytics.google.com/g/collect?v=2&tid=G-6XXZLWS0C5&gtm=45je6c30h2v9196760184za208zd9196760184xf1&_p=1796616286731&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAACQC&cid=664833527.1796616236&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=17&sr=1366x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-tw&_s=1&tag_exp=115938466~115938468~119404696~120213116~120385422~123785233~124324574~124324582~124689245&sid=1796616235&sct=1&seg=1&dl=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%E8%91%A1%E8%90%84%E9%85%92&dt=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&en=page_view&_ee=1&tfd=677",
+   "method": "POST",
+   "post": "",
+   "status": 204,
+   "body": ""
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=1&auid=2121242744.1796616236&dt=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&tid=AW-970895162&en=page_view&dl=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%25E8%2591%25A1%25E8%2590%2584%25E9%2585%2592&scrsrc=www.googletagmanager.com&rnd=2005335895.1796616287&navt=n&npa=0&gtm=45be6c21v9210508635za208zb9196760184zd9196760184xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~117776796~118131809~120213116~120385422~123322201~124324574~124324582&tft=1796616286885&tfd=734&tids=AW-970895162&fmt=8",
+   "method": "POST",
+   "post": "",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/970895162/?random=1796616286866&cv=11&fst=1796616286866&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9210508635za208zb9196760184zd9196760184xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938469~117776796~118131809~120213116~120385422~123322201~124324574~124324582&u_w=1366&u_h=900&url=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%25E8%2591%25A1%25E8%2590%2584%25E9%2585%2592&rcb=8&frm=0&tiba=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2121242744.1796616236&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+   "method": "POST",
+   "post": "",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://capig.stape.nz/events/772c6c93ec0a1e9a6575bc37a48276ddfc7dbae532ee6ae65032bf67e37bda78",
+   "method": "POST",
+   "post": "{\"event_name\":\"PageView\",\"smart_setup\":{\"auto_web_details_data\":\"{\\\"price\\\":[{\\\"rid\\\":\\\"3879208505552109\\\",\\\"v\\\":[\\\"Best Choice\\\"]}],\\\"image_url\\\":[{\\\"rid\\\":\\\"1345247867433039\\\",\\\"v\\\":[\\\"https://www.6",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetKindList?id=",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"11威士忌\",\"12白蘭地\",\"13紅白酒\",\"14高粱酒\",\"15啤酒\",\"16調酒\",\"17清酒\",\"18禮盒\",\"1A香檳氣泡酒\",\"1B果實酒\",\"1D廠商紅白酒\",\"23進口礦泉水\",\"27尾牙春酒GO\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetCountryList?id=11%E5%A8%81%E5%A3%AB%E5%BF%8C",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"1101蘇格蘭\",\"1102日本\",\"1103美國\",\"1104加拿大\",\"1105台灣\",\"1106愛爾蘭\",\"1107印度\",\"1108法國\",\"1109西班牙\",\"1112瑞典\",\"1113英國\",\"1114德國\",\"1115澳洲\",\"1119裝瓶廠\",\"1120威士忌促銷\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetBrandFirst?id=11%E5%A8%81%E5%A3%AB%E5%BF%8C",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"麥卡倫\",\"慕赫\",\"塔木嶺\",\"百富\",\"格蘭利威\",\"皇家禮炮\",\"泰斯卡\",\"阿貝\",\"格蘭艾樂奇\",\"汀士頓\",\"艾柏迪\",\"亞伯樂\",\"坦度\",\"布納哈本\",\"吉拉\",\"托本莫瑞\",\"仕高利達\",\"百齡譚\",\"老伯\",\"波摩\",\"布萊迪\",\"克里尼利基\",\"克拉格摩爾\",\"大摩\",\"卡爾里拉\",\"拉加維林\",\"拉佛格\",\"高原騎士\",\"安努克\",\"阿德莫爾\",\"裸鑽\",\"帝王\",\"失憶酒廠\",\"約翰走路\",\"卡杜\",\"格蘭多納\",\"格蘭昆奇\",\"格蘭花格\",\"格蘭洛斯\",\"格蘭哥尼\",\"格蘭冠\",\"格蘭傑\",\"格蘭斯貝\",\"格蘭菲迪\",\"格蘭路思\",\"格蘭帝\",\"格蘭德弗倫\",\""
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetKindOne?id=13",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"13紅白酒\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetKindList?id=",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"11威士忌\",\"12白蘭地\",\"13紅白酒\",\"14高粱酒\",\"15啤酒\",\"16調酒\",\"17清酒\",\"18禮盒\",\"1A香檳氣泡酒\",\"1B果實酒\",\"1D廠商紅白酒\",\"23進口礦泉水\",\"27尾牙春酒GO\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetCountryList?id=13%E7%B4%85%E7%99%BD%E9%85%92",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"1301法國\",\"1302美國\",\"1303智利\",\"1304阿根廷\",\"1305澳洲\",\"1308西班牙\",\"1309德國\",\"1310義大利\",\"1318紐西蘭\",\"1319南非\",\"1322葡萄牙\",\"1323餐酒\",\"1396雪莉酒\",\"1398波特酒\",\"1399活動\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetBrandFirst?id=13%E7%B4%85%E7%99%BD%E9%85%92",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"波爾多\",\"超級波爾多\",\"波爾多丘\",\"梅多克\",\"里斯塔克\",\"聖艾美濃\",\"格拉夫\",\"波麗雅克\",\"聖艾斯提夫\",\"瑪歌\",\"聖朱利安\",\"波美侯\",\"隆河\",\"勃根地\",\"阿爾薩斯\",\"南法\",\"薄酒萊\",\"香檳產區\"]"
+  },
+  {
+   "url": "https://analytics.google.com/g/collect?v=2&tid=G-6XXZLWS0C5&gtm=45je6c30h2v9196760184za200zd9196760184xf1&_p=1796616286731&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAACQC&ae=a&cid=664833527.1796616236&frm=0&ibt=1&ngs=1&pscdl=noapi&rcb=17&sr=1366x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-tw&_s=2&tag_exp=115938466~115938468~119404696~120213116~120385422~123785233~124324574~124324582~124689245&sid=1796616235&sct=1&seg=1&dl=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%E8%91%A1%E8%90%84%E9%85%92&dt=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&en=scroll&epn.percent_scrolled=90&_et=7&tfd=5678",
+   "method": "POST",
+   "post": "",
+   "status": 204,
+   "body": ""
+  },
+  {
+   "url": "https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=1&auid=2121242744.1796616236&dt=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&tid=AW-970895162&en=page_view&dl=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%25E9%25A6%2599%25E6%25AA%25B3%25E6%25B0%25A3%25E6%25B3%25A1%25E9%2585%2592&scrsrc=www.googletagmanager.com&rnd=607940325.1796616293&navt=n&npa=0&gtm=45be6c21v9210508635za208zb9196760184zd9196760184xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~117776796~118131809~119863601~120213116~120385422~123322201~124324574~124324582~124334916~124689245&tft=1796616292586&tfd=460&tids=AW-970895162&fmt=8",
+   "method": "POST",
+   "post": "",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://www.google.com/rmkt/collect/970895162/?random=1796616292568&cv=11&fst=1796616292568&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6c21v9210508635za208zb9196760184zd9196760184xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~117776796~118131809~119863601~120213116~120385422~123322201~124324574~124324582~124334916~124689245&u_w=1366&u_h=900&url=https%3A%2F%2Fwww.609.com.tw%2FCountry%2F%25E9%25A6%2599%25E6%25AA%25B3%25E6%25B0%25A3%25E6%25B3%25A1%25E9%2585%2592&rcb=9&frm=0&tiba=%E5%95%86%E5%93%81%E5%9C%8B%E5%88%A5%20%EF%BD%9C%E9%85%92%E6%A2%9D%E9%80%9A%E6%B4%8B%E9%85%92%E5%85%A8%E5%8F%B0%E6%9C%80%E5%A4%A7%E9%80%A3%E9%8E%96%E5%B0%88%E8%B3%A3%E5%BA%97-%E5%85%A8%E5%8F%B0%E5%9C%B0%E5%8D%80%E8%B2%B7%E9%85%92%E6%9C%80%E4%BE%BF%E5%AE%9C&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=2121242744.1796616236&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+   "method": "POST",
+   "post": "",
+   "status": 200,
+   "body": ""
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetKindList?id=",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"11威士忌\",\"12白蘭地\",\"13紅白酒\",\"14高粱酒\",\"15啤酒\",\"16調酒\",\"17清酒\",\"18禮盒\",\"1A香檳氣泡酒\",\"1B果實酒\",\"1D廠商紅白酒\",\"23進口礦泉水\",\"27尾牙春酒GO\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetCountryList?id=11%E5%A8%81%E5%A3%AB%E5%BF%8C",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"1101蘇格蘭\",\"1102日本\",\"1103美國\",\"1104加拿大\",\"1105台灣\",\"1106愛爾蘭\",\"1107印度\",\"1108法國\",\"1109西班牙\",\"1112瑞典\",\"1113英國\",\"1114德國\",\"1115澳洲\",\"1119裝瓶廠\",\"1120威士忌促銷\"]"
+  },
+  {
+   "url": "https://www.609.com.tw/Category/GetBrandFirst?id=11%E5%A8%81%E5%A3%AB%E5%BF%8C",
+   "method": "GET",
+   "post": "",
+   "status": 200,
+   "body": "[\"麥卡倫\",\"慕赫\",\"塔木嶺\",\"百富\",\"格蘭利威\",\"皇家禮炮\",\"泰斯卡\",\"阿貝\",\"格蘭艾樂奇\",\"汀士頓\",\"艾柏迪\",\"亞伯樂\",\"坦度\",\"布納哈本\",\"吉拉\",\"托本莫瑞\",\"仕高利達\",\"百齡譚\",\"老伯\",\"波摩\",\"布萊迪\",\"克里尼利基\",\"克拉格摩爾\",\"大摩\",\"卡爾里拉\",\"拉加維林\",\"拉佛格\",\"高原騎士\",\"安努克\",\"阿德莫爾\",\"裸鑽\",\"帝王\",\"失憶酒廠\",\"約翰走路\",\"卡杜\",\"格蘭多納\",\"格蘭昆奇\",\"格蘭花格\",\"格蘭洛斯\",\"格蘭哥尼\",\"格蘭冠\",\"格蘭傑\",\"格蘭斯貝\",\"格蘭菲迪\",\"格蘭路思\",\"格蘭帝\",\"格蘭德弗倫\",\""
+  },
+  {
+   "url": "https://capig.stape.nz/events/772c6c93ec0a1e9a6575bc37a48276ddfc7dbae532ee6ae65032bf67e37bda78",
+   "method": "POST",
+   "post": "{\"event_name\":\"PageView\",\"smart_setup\":{\"auto_web_details_data\":\"{\\\"price\\\":[{\\\"rid\\\":\\\"3879208505552109\\\",\\\"v\\\":[\\\"Best Choice\\\"]}],\\\"image_url\\\":[{\\\"rid\\\":\\\"1345247867433039\\\",\\\"v\\\":[\\\"https://www.6",
+   "status": 200,
+   "body": ""
+  }
+ ],
+ "609.com.tw": [
+  {
+   "url": "https://www.609.com.tw/Product/111999",
+   "text": "布坎南DELUXE-12年調和威士忌1000ml\n\nNT$：899",
+   "img": "https://www.609.com.tw/Images/%E7%B6%B2%E7%AB%99%E4%B8%BB%E6%8E%A8%E6%9C%89%E5%BA%95%E5%9C%96/%E5%B8%83%E5%9D%8E%E5%8D%97DELUXE-12%E5%B9%B4(%E4%B8%BB%E6%8E%A8%E5%9C%96).jpg",
+   "title": "布坎南DELUXE-12年調和威士忌1000ml"
+  },
+  {
+   "url": "https://www.609.com.tw/Product/113721",
+   "text": "Nikka Frontier90週年紀念調和威士忌500\n\nNT$：599",
+   "img": "https://www.609.com.tw/Images/%E7%B6%B2%E7%AB%99%E4%B8%BB%E6%8E%A8%E6%9C%89%E5%BA%95%E5%9C%96/NikkaFrontier90%E9%80%B1%E5%B9%B4%E7%B4%80%E5%BF%B5%E8%AA%BF%E5%92%8C%E5%A8%81%E5%A3%AB%E5%BF%8C500ml(%E4%B8%BB%E6%8E%A8%E5%9C%96).jpg",
+   "title": "Nikka Frontier90週年紀念調和威士忌500"
+  },
+  {
+   "url": "https://www.609.com.tw/Product/113769",
+   "text": "亡命之兔Dead Rabbit-5年調和威士忌700ml\n\nNT$：699",
+   "img": "https://www.609.com.tw/Images/%E7%B6%B2%E7%AB%99%E4%B8%BB%E6%8E%A8%E6%9C%89%E5%BA%95%E5%9C%96/%E4%BA%A1%E5%91%BD%E4%B9%8B%E5%85%94Dead-Rabbit-5%E5%B9%B4%E8%AA%BF%E5%92%8C%E5%A8%81%E5%A3%AB%E5%BF%8C(%E4%B8%BB%E6%8E%A8%E5%9C%96).jpg",
+   "title": "亡命之兔Dead Rabbit-5年調和威士忌700ml"
+  },
+  {
+   "url": "https://www.609.com.tw/Product/112819",
+   "text": "明石紅牌白橡木調和威士忌500ml\n\nNT$：499",
+   "img": "https://www.609.com.tw/Images/%E7%B6%B2%E7%AB%99%E4%B8%BB%E6%8E%A8%E6%9C%89%E5%BA%95%E5%9C%96/%E6%98%8E%E7%9F%B3%E7%B4%85%E7%89%8C%E7%99%BD%E6%A9%A1%E6%9C%A8%E8%AA%BF%E5%92%8C%E5%A8%81%E5%A3%AB%E5%BF%8C(%E4%B8%BB%E6%8E%A8%E5%9C%96).jpg",
+   "title": "明石紅牌白橡木調和威士忌500ml"
+  },
+  {
+   "url": "https://www.609.com.tw/Product/16070117",
+   "text": "諾蒂絲琴酒700ml\n\nNT$：999",
+   "img": "https://www.609.com.tw/Images/%E7%B6%B2%E7%AB%99%E4%B8%BB%E6%8E%A8%E6%9C%89%E5%BA%95%E5%9C%96/%E8%AB%BE%E8%92%82%E7%B5%B2%E7%90%B4%E9%85%92(%E4%B8%BB%E6%8E%A8%E5%9C%96).jpg",
+   "title": "諾蒂絲琴酒700ml"
+  }
+ ],
+ "609.com.tw (no cards)": [
+  {
+   "url": "https://www.609.com.tw/Country/%E5%A8%81%E5%A3%AB%E5%BF%8C",
+   "title": "商品國別 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁 /產品分類\n  國  別  \n  產  區  \n商 品 查 詢  \n \n威士忌\n白蘭地\n葡萄酒\n高粱酒\n啤酒\n調酒\n清酒\n禮盒\n香檳氣泡酒\n果實酒\n進口礦泉水\n尾牙春酒GO\n蘇格蘭\n麥卡倫\n慕赫\n塔木嶺\n百富\n格蘭利威\n皇家禮炮\n泰斯卡\n阿貝\n格蘭艾樂奇\n汀士頓\n艾柏迪\n亞伯樂\n坦度\n布納哈本\n吉拉\n托本莫瑞\n仕高利達\n百齡譚\n老伯\n波摩\n布萊迪\n克里尼利基\n克拉格摩爾\n大摩\n卡爾里拉\n拉加維林\n拉佛格\n高原騎士\n安努克\n阿德莫爾\n裸鑽\n帝王\n失憶酒廠\n約翰走路\n卡杜\n格蘭多納\n格蘭昆奇\n格蘭花格\n格蘭洛斯\n格蘭哥尼\n格蘭冠\n格蘭傑\n格蘭斯貝\n格蘭菲迪\n格蘭路思\n格蘭帝\n格蘭德弗倫\n班瑞克\n斯卡帕\n艾倫\n邑極摩\n三隻猴子\n富特尼\n提安妮涅克\n斯特拉斯米爾\n雅墨\n督柏汀\n詩貝\n道格拉斯蘭恩\n達爾維尼\n齊侯門\n歐本\n歐肯特軒\n龍摩恩\n蘇格登\n蘇摩克\n芬拉根\n鄧肯泰勒\nHB皇家\n里爵\n波特阿希卡\n威海指南針\n羅夢德湖\n詩貝奔\n巴布萊爾\n古董玩家\n格蘭\n黑樽\n托明多\n格蘭陀崙特\nJD-S\nJohn-Haig\nMashCut\nMJ\nPure-Scot\n六海島\n水紀元\n卡梅倫橋\n史特納奇\n布萊德諾赫\n伊奇\n老伯\n艾德多爾\n坎培爾鎮\n希爾代格\n奇富\n柯克考恩\n皇家柏克萊\n皇家藍勳\n朗格羅\n格蘭卡登\n格蘭達洛\n格蘭赫卡倫\n海瑞克\n班尼斯\n起瓦士\n麥靈堡\n凱普多尼克\n勞德老爺\n湯馬丁\n愛恩馬格雷\n蒙面狄肯\n魁列奇\n賽姆星\n日本\n悠步\n秩父\n白州\n響\n信州\n宮城峽\n三得利\nNIKKA\n竹鶴\n山崎\n余市\n戶河內\n厚岸\n遊佐\n富士山\n山陰\n輕井澤\n嘉之助\n富士山麓\n麒麟富士\n新里\n猿山\n波門崎\n海利歐斯\n朝倉\n津貫\n日之丸\n駒之岳\n櫻尾\n麒麟\n松井\n倉吉\n長濱\n山櫻\n明石\n美國\n布雷特\n野火雞\n沃福\n四朵玫瑰\n美格\n傑克丹尼\n金賓\n坦伯頓\n庫柏工藝\n喬治迪凱爾\n貝克\n貓頭鷹\n貝悅\n伊凡威廉\n原品博士\n錢櫃\n1792\n賽澤瑞克\n巴頓\n水牛城\n加拿大\n西格拉姆\n加拿大皇冠\n黑美人\n加國之霧\n台灣\n噶瑪蘭\n南投酒廠\n微醺八里\n愛爾蘭\n海德\n吹哨者\n天頂\n布米爾\n知更鳥\n威斯克\n尊美醇\n斯萊恩\n博恩\n羅伊\n都柏林自由\n亡命之兔\n印度\n雅沐特\n保羅約翰\n法國\n艾摩利克\n西班牙\nNomad\n瑞典\n麥格瑞\n英國\n潘迪恩\n德國\n史蘭利\n澳洲\n星向\n裝瓶廠\nLMDW\nTBY漫畫標\nDarkness\nSMWS\n雜誌紀念版\n東方命\nNorth-Star\nTHE-TEN\n聖佛利\n克萊斯頓\n鄧肯泰勒\n威士忌促銷\n有故事的酒\n雙十好時光\n泥煤香氣\n浪漫主義\n好酒成雙\n秋冬相聚\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/Country/%E7%99%BD%E8%98%AD%E5%9C%B0",
+   "title": "商品國別 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁 /產品分類\n  國  別  \n商 品 查 詢  \n \n威士忌\n白蘭地\n葡萄酒\n高粱酒\n啤酒\n調酒\n清酒\n禮盒\n香檳氣泡酒\n果實酒\n進口礦泉水\n尾牙春酒GO\n法國\n人頭馬\n軒尼詩\n馬爹利\n拿破崙\n布勒伊堡\n沃雅\n布拉德\n金豹\n台灣\n玉山\n西班牙\n多利士\n南非\n教堂地窖\n愛爾蘭\n博安\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/Country/%E8%91%A1%E8%90%84%E9%85%92",
+   "title": "商品國別 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁 /產品分類\n  國  別  \n商 品 查 詢  \n \n威士忌\n白蘭地\n葡萄酒\n高粱酒\n啤酒\n調酒\n清酒\n禮盒\n香檳氣泡酒\n果實酒\n進口礦泉水\n尾牙春酒GO\n法國\n波爾多\n超級波爾多\n波爾多丘\n梅多克\n里斯塔克\n聖艾美濃\n格拉夫\n波麗雅克\n聖艾斯提夫\n瑪歌\n聖朱利安\n波美侯\n隆河\n勃根地\n阿爾薩斯\n南法\n薄酒萊\n香檳產區\n美國\n格雷森\n紙牌屋\n酒斑\n希爾\n道格拉斯\n威爾森\n詹姆士哈登\n道歐\n生命之十\n恩貝德\n溫蒂\n黑曜石\n歐尼爾\n納帕莊園\n快樂露營者\n羅伯蒙岱維\n佩斯\n智利\n亞瑞斯堤\n威馬\n貝蕾莎\n蒙帝斯\n阿根廷\n蓓多卡萊\n馬拉索\n科沃斯\n安地斯之源\n澳洲\n湯姆森\n杰里科\n帕帕洛\n漫香之森\n悉尼威爾克斯\n奔富\n袋鼠\n海洋之醉\n西班牙\n雷諾\n安格斯特\n波布雷特\n步行者\n愛歐公爵\n艾希葛拉德\n雷姆德\n畢伯納\n勒加里斯\n福斯蒂諾\n伊莎貝拉\n艾爾頓傑米\n德國\n奧斯特曼\n托馬\n肯德曼\n瘋玩\n義大利\n北義\n中義\n南義\n紐西蘭\n蠔灣\n微風\n馬爾堡\n南非\n納皮爾\n旗岩\n圖卡納\n葡萄牙\n優達\n餐酒\n法國餐酒\n雪莉酒\n皇家寶藏\n波特酒\n葛拉漢\n羅馬里斯\n活動\n狂響三重送\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/Country/%E9%A6%99%E6%AA%B3%E6%B0%A3%E6%B3%A1%E9%85%92",
+   "title": "商品國別 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁 /產品分類\n  國  別  \n商 品 查 詢  \n \n威士忌\n白蘭地\n葡萄酒\n高粱酒\n啤酒\n調酒\n清酒\n禮盒\n香檳氣泡酒\n果實酒\n進口礦泉水\n尾牙春酒GO\n香檳\n香檳\n氣泡酒\n法國\n德國\n西班牙\n義大利\n美國\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/Country/%E6%B8%85%E9%85%92",
+   "title": "商品國別 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁 /產品分類\n  國  別  \n商 品 查 詢  \n \n威士忌\n白蘭地\n葡萄酒\n高粱酒\n啤酒\n調酒\n清酒\n禮盒\n香檳氣泡酒\n果實酒\n進口礦泉水\n尾牙春酒GO\n純米大吟釀\n獺祭\n月山\n天狗舞\n久保田\n十四代\n噴井\n水芭蕉\n紀土\n純米吟釀\n磯乃澤\n月山\n八海山\n久保田\n十四代\n上善如水\n東龍\n白龍\n福正宗\n御代櫻\n富翁\n噴井\n賀茂鶴\n京姬\n作\n宗政\n金(魚虎)\n梵\n越乃寒梅\n大吟釀\n越乃寒梅\n麒麟\n七福神\n十四代\n高砂\n白鶴\n吟釀\n磯乃澤\n久保田\n純米酒\n南部美人\n天狗舞\n八海山\n男山\n上善如水\n富士山藝術\n十四代\n晴雲\n日本橋\n梵\n麻原\n醉鯨\n本釀造\n越乃寒梅\n磯乃澤\n天狗舞\n八海山\n久保田\n男山\n朝日鷹\n其他類別\n南部美人\n磯乃澤\n天狗舞\n麒麟\n風雪男山\n寶登\n名城\n盛田\n氣泡清酒\n樂天\n濁酒\n獺祭\n泡盛\n新里\n韓國燒酒\n真露\n初飲初樂\n燒酎\n赤兔馬\n八海山\n杜之藏\n獺祭\n龜甲宮\nNanakubo\n魔界的誘惑\n右衛門\n霧島\n百年的孤獨\n白玉\n天孫降臨\n濱田\n活動\n品酒風情\n喝出有感\n味覺革命\n暖意清酒\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/Country/%E8%AA%BF%E9%85%92",
+   "title": "商品國別 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁 /產品分類\n  國  別  \n商 品 查 詢  \n \n威士忌\n白蘭地\n葡萄酒\n高粱酒\n啤酒\n調酒\n清酒\n禮盒\n香檳氣泡酒\n果實酒\n進口礦泉水\n尾牙春酒GO\n伏特加\nABS絕對\n雪樹\n灰雁\n詩洛柯\n鱘龍魚\n思美洛\n生命之水\n梅迪亞\n蒂朵思\n考夫曼\n幽靈\n野牛草\n蘇托力\n斯丹達\n龍舌蘭\n培恩\n唐胡立歐\n卡薩明戈\n金快活\n髂Kah\n沙諾特\n818\n海波浪\n克斯阿蘇爾\n特雷馬那\n蘭姆酒\n百家得\n外交官\n麥斯\n馬利寶\n薩凱帕\n甘蔗之花\n哈瓦那\n獨裁者\n摩根船長\n安格式\n加勒比之心\n杜蘭朵\n阿爾普敦\n卡莎夏\n桶爸爸\n老爺\n巴塞羅\n北海巨妖\n戈斯林\n琴酒\n坦奎麗\n英人\n龐貝\n亨利爵士\n倫敦\n猴子47\n鬥牛犬\n六ROKU\n季之美\n馬丁米勒\n植物學家\n紀凡\n洛克曼\n1689\n普利茅斯\n和美人\n大象\nH-S\n葛琳諾\nTBY琴酒\n紅門\n愛丁堡\n五十磅\n哈里斯\n利物浦\n薩科里德\n絲露\n銅色之雲\n所羅門\n湯瑪士戴金\nGold\n昌廣\n波特嘉\n天雀\n高登\n伯克利廣場\n欲YU\n諾蒂絲\n苦艾酒\n馬丁尼\n艾碧斯\n瓦德比諾\n利口酒\n野格\n金巴利\n南方安逸\n君度\nDita荔枝\n卡嚕哇\n吉寶\n貝禮詩\n利萊\n迪沙羅娜\n撒旦\n艾普羅\n班尼迪克丁\n艾絲瑞德\n梅里斯\n野火雞\n里刻\n婭娳婕\n柑曼怡\n軟性氣泡飲料\nRed Bull\n苦精\n安格式\n活動\n深夜談心\n果香鑲嵌\n今晚碰杯\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/Country/%e5%a8%81%e5%a3%ab%e5%bf%8c",
+   "title": "商品國別 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁 /產品分類\n  國  別  \n  產  區  \n商 品 查 詢  \n \n威士忌\n白蘭地\n葡萄酒\n高粱酒\n啤酒\n調酒\n清酒\n禮盒\n香檳氣泡酒\n果實酒\n進口礦泉水\n尾牙春酒GO\n蘇格蘭\n麥卡倫\n慕赫\n塔木嶺\n百富\n格蘭利威\n皇家禮炮\n泰斯卡\n阿貝\n格蘭艾樂奇\n汀士頓\n艾柏迪\n亞伯樂\n坦度\n布納哈本\n吉拉\n托本莫瑞\n仕高利達\n百齡譚\n老伯\n波摩\n布萊迪\n克里尼利基\n克拉格摩爾\n大摩\n卡爾里拉\n拉加維林\n拉佛格\n高原騎士\n安努克\n阿德莫爾\n裸鑽\n帝王\n失憶酒廠\n約翰走路\n卡杜\n格蘭多納\n格蘭昆奇\n格蘭花格\n格蘭洛斯\n格蘭哥尼\n格蘭冠\n格蘭傑\n格蘭斯貝\n格蘭菲迪\n格蘭路思\n格蘭帝\n格蘭德弗倫\n班瑞克\n斯卡帕\n艾倫\n邑極摩\n三隻猴子\n富特尼\n提安妮涅克\n斯特拉斯米爾\n雅墨\n督柏汀\n詩貝\n道格拉斯蘭恩\n達爾維尼\n齊侯門\n歐本\n歐肯特軒\n龍摩恩\n蘇格登\n蘇摩克\n芬拉根\n鄧肯泰勒\nHB皇家\n里爵\n波特阿希卡\n威海指南針\n羅夢德湖\n詩貝奔\n巴布萊爾\n古董玩家\n格蘭\n黑樽\n托明多\n格蘭陀崙特\nJD-S\nJohn-Haig\nMashCut\nMJ\nPure-Scot\n六海島\n水紀元\n卡梅倫橋\n史特納奇\n布萊德諾赫\n伊奇\n老伯\n艾德多爾\n坎培爾鎮\n希爾代格\n奇富\n柯克考恩\n皇家柏克萊\n皇家藍勳\n朗格羅\n格蘭卡登\n格蘭達洛\n格蘭赫卡倫\n海瑞克\n班尼斯\n起瓦士\n麥靈堡\n凱普多尼克\n勞德老爺\n湯馬丁\n愛恩馬格雷\n蒙面狄肯\n魁列奇\n賽姆星\n日本\n悠步\n秩父\n白州\n響\n信州\n宮城峽\n三得利\nNIKKA\n竹鶴\n山崎\n余市\n戶河內\n厚岸\n遊佐\n富士山\n山陰\n輕井澤\n嘉之助\n富士山麓\n麒麟富士\n新里\n猿山\n波門崎\n海利歐斯\n朝倉\n津貫\n日之丸\n駒之岳\n櫻尾\n麒麟\n松井\n倉吉\n長濱\n山櫻\n明石\n美國\n布雷特\n野火雞\n沃福\n四朵玫瑰\n美格\n傑克丹尼\n金賓\n坦伯頓\n庫柏工藝\n喬治迪凱爾\n貝克\n貓頭鷹\n貝悅\n伊凡威廉\n原品博士\n錢櫃\n1792\n賽澤瑞克\n巴頓\n水牛城\n加拿大\n西格拉姆\n加拿大皇冠\n黑美人\n加國之霧\n台灣\n噶瑪蘭\n南投酒廠\n微醺八里\n愛爾蘭\n海德\n吹哨者\n天頂\n布米爾\n知更鳥\n威斯克\n尊美醇\n斯萊恩\n博恩\n羅伊\n都柏林自由\n亡命之兔\n印度\n雅沐特\n保羅約翰\n法國\n艾摩利克\n西班牙\nNomad\n瑞典\n麥格瑞\n英國\n潘迪恩\n德國\n史蘭利\n澳洲\n星向\n裝瓶廠\nLMDW\nTBY漫畫標\nDarkness\nSMWS\n雜誌紀念版\n東方命\nNorth-Star\nTHE-TEN\n聖佛利\n克萊斯頓\n鄧肯泰勒\n威士忌促銷\n有故事的酒\n雙十好時光\n泥煤香氣\n浪漫主義\n好酒成雙\n秋冬相聚\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/Country/%e9%a6%99%e6%aa%b3%e6%b0%a3%e6%b3%a1%e9%85%92",
+   "title": "商品國別 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁 /產品分類\n  國  別  \n商 品 查 詢  \n \n威士忌\n白蘭地\n葡萄酒\n高粱酒\n啤酒\n調酒\n清酒\n禮盒\n香檳氣泡酒\n果實酒\n進口礦泉水\n尾牙春酒GO\n香檳\n香檳\n氣泡酒\n法國\n德國\n西班牙\n義大利\n美國\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/Country/%e8%91%a1%e8%90%84%e9%85%92",
+   "title": "商品國別 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁 /產品分類\n  國  別  \n商 品 查 詢  \n \n威士忌\n白蘭地\n葡萄酒\n高粱酒\n啤酒\n調酒\n清酒\n禮盒\n香檳氣泡酒\n果實酒\n進口礦泉水\n尾牙春酒GO\n法國\n波爾多\n超級波爾多\n波爾多丘\n梅多克\n里斯塔克\n聖艾美濃\n格拉夫\n波麗雅克\n聖艾斯提夫\n瑪歌\n聖朱利安\n波美侯\n隆河\n勃根地\n阿爾薩斯\n南法\n薄酒萊\n香檳產區\n美國\n格雷森\n紙牌屋\n酒斑\n希爾\n道格拉斯\n威爾森\n詹姆士哈登\n道歐\n生命之十\n恩貝德\n溫蒂\n黑曜石\n歐尼爾\n納帕莊園\n快樂露營者\n羅伯蒙岱維\n佩斯\n智利\n亞瑞斯堤\n威馬\n貝蕾莎\n蒙帝斯\n阿根廷\n蓓多卡萊\n馬拉索\n科沃斯\n安地斯之源\n澳洲\n湯姆森\n杰里科\n帕帕洛\n漫香之森\n悉尼威爾克斯\n奔富\n袋鼠\n海洋之醉\n西班牙\n雷諾\n安格斯特\n波布雷特\n步行者\n愛歐公爵\n艾希葛拉德\n雷姆德\n畢伯納\n勒加里斯\n福斯蒂諾\n伊莎貝拉\n艾爾頓傑米\n德國\n奧斯特曼\n托馬\n肯德曼\n瘋玩\n義大利\n北義\n中義\n南義\n紐西蘭\n蠔灣\n微風\n馬爾堡\n南非\n納皮爾\n旗岩\n圖卡納\n葡萄牙\n優達\n餐酒\n法國餐酒\n雪莉酒\n皇家寶藏\n波特酒\n葛拉漢\n羅馬里斯\n活動\n狂響三重送\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/Country/%e6%b8%85%e9%85%92",
+   "title": "商品國別 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁 /產品分類\n  國  別  \n商 品 查 詢  \n \n威士忌\n白蘭地\n葡萄酒\n高粱酒\n啤酒\n調酒\n清酒\n禮盒\n香檳氣泡酒\n果實酒\n進口礦泉水\n尾牙春酒GO\n純米大吟釀\n獺祭\n月山\n天狗舞\n久保田\n十四代\n噴井\n水芭蕉\n紀土\n純米吟釀\n磯乃澤\n月山\n八海山\n久保田\n十四代\n上善如水\n東龍\n白龍\n福正宗\n御代櫻\n富翁\n噴井\n賀茂鶴\n京姬\n作\n宗政\n金(魚虎)\n梵\n越乃寒梅\n大吟釀\n越乃寒梅\n麒麟\n七福神\n十四代\n高砂\n白鶴\n吟釀\n磯乃澤\n久保田\n純米酒\n南部美人\n天狗舞\n八海山\n男山\n上善如水\n富士山藝術\n十四代\n晴雲\n日本橋\n梵\n麻原\n醉鯨\n本釀造\n越乃寒梅\n磯乃澤\n天狗舞\n八海山\n久保田\n男山\n朝日鷹\n其他類別\n南部美人\n磯乃澤\n天狗舞\n麒麟\n風雪男山\n寶登\n名城\n盛田\n氣泡清酒\n樂天\n濁酒\n獺祭\n泡盛\n新里\n韓國燒酒\n真露\n初飲初樂\n燒酎\n赤兔馬\n八海山\n杜之藏\n獺祭\n龜甲宮\nNanakubo\n魔界的誘惑\n右衛門\n霧島\n百年的孤獨\n白玉\n天孫降臨\n濱田\n活動\n品酒風情\n喝出有感\n味覺革命\n暖意清酒\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/Country/%e8%aa%bf%e9%85%92",
+   "title": "商品國別 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁 /產品分類\n  國  別  \n商 品 查 詢  \n \n威士忌\n白蘭地\n葡萄酒\n高粱酒\n啤酒\n調酒\n清酒\n禮盒\n香檳氣泡酒\n果實酒\n進口礦泉水\n尾牙春酒GO\n伏特加\nABS絕對\n雪樹\n灰雁\n詩洛柯\n鱘龍魚\n思美洛\n生命之水\n梅迪亞\n蒂朵思\n考夫曼\n幽靈\n野牛草\n蘇托力\n斯丹達\n龍舌蘭\n培恩\n唐胡立歐\n卡薩明戈\n金快活\n髂Kah\n沙諾特\n818\n海波浪\n克斯阿蘇爾\n特雷馬那\n蘭姆酒\n百家得\n外交官\n麥斯\n馬利寶\n薩凱帕\n甘蔗之花\n哈瓦那\n獨裁者\n摩根船長\n安格式\n加勒比之心\n杜蘭朵\n阿爾普敦\n卡莎夏\n桶爸爸\n老爺\n巴塞羅\n北海巨妖\n戈斯林\n琴酒\n坦奎麗\n英人\n龐貝\n亨利爵士\n倫敦\n猴子47\n鬥牛犬\n六ROKU\n季之美\n馬丁米勒\n植物學家\n紀凡\n洛克曼\n1689\n普利茅斯\n和美人\n大象\nH-S\n葛琳諾\nTBY琴酒\n紅門\n愛丁堡\n五十磅\n哈里斯\n利物浦\n薩科里德\n絲露\n銅色之雲\n所羅門\n湯瑪士戴金\nGold\n昌廣\n波特嘉\n天雀\n高登\n伯克利廣場\n欲YU\n諾蒂絲\n苦艾酒\n馬丁尼\n艾碧斯\n瓦德比諾\n利口酒\n野格\n金巴利\n南方安逸\n君度\nDita荔枝\n卡嚕哇\n吉寶\n貝禮詩\n利萊\n迪沙羅娜\n撒旦\n艾普羅\n班尼迪克丁\n艾絲瑞德\n梅里斯\n野火雞\n里刻\n婭娳婕\n柑曼怡\n軟性氣泡飲料\nRed Bull\n苦精\n安格式\n活動\n深夜談心\n果香鑲嵌\n今晚碰杯\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/ProductList/%E6%A0%BC%E8%98%AD%E6%98%86%E5%A5%87",
+   "title": "格蘭昆奇 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁/ 產品類別 /產品細類\n威士忌\n商 品 查 詢  \n \n蘇格蘭\nHB皇家\n \n3\nJD-S\n \n1\nJohn-Haig\n \n1\nMashCut\n \n1\nMJ\n \n1\nPure-Scot\n \n1\n三隻猴子\n \n3\n大摩\n \n11\n六海島\n \n2\n巴布萊爾\n \n2\n水紀元\n \n1\n仕高利達\n \n5\n卡杜\n \n4\n卡梅倫橋\n \n1\n卡爾里拉\n \n3\n古董玩家\n \n1\n史特納奇\n \n1\n失憶酒廠\n \n1\n布納哈本\n \n11\n布萊迪\n \n5\n布萊德諾赫\n \n1\n汀士頓\n \n7\n伊奇\n \n1\n吉拉\n \n6\n安努克\n \n1\n托本莫瑞\n \n4\n托明多\n \n2\n百富\n \n15\n百齡譚\n \n6\n老伯\n \n1\n艾柏迪\n \n5\n艾倫\n \n6\n艾德多爾\n \n3\n克里尼利基\n \n2\n克拉格摩爾\n \n1\n坎培爾鎮\n \n1\n希爾代格\n \n3\n邑極摩\n \n1\n里爵\n \n1\n亞伯樂\n \n9\n坦度\n \n7\n奇富\n \n3\n拉加維林\n \n1\n拉佛格\n \n13\n波特阿希卡\n \n2\n波摩\n \n10\n芬拉根\n \n1\n阿貝\n \n10\n阿德莫爾\n \n1\n威海指南針\n \n1\n帝王\n \n10\n柯克考恩\n \n1\n皇家柏克萊\n \n2\n皇家禮炮\n \n29\n皇家藍勳\n \n1\n約翰走路\n \n16\n朗格羅\n \n1\n格蘭\n \n1\n格蘭卡登\n \n1\n格蘭多納\n \n6\n格蘭艾樂奇\n \n11\n格蘭利威\n \n21\n格蘭花格\n \n4\n格蘭陀崙特\n \n1\n格蘭冠\n \n6\n格蘭帝\n \n3\n格蘭洛斯\n \n1\n格蘭哥尼\n \n8\n格蘭傑\n \n13\n格蘭斯貝\n \n1\n格蘭菲迪\n \n13\n格蘭路思\n \n11\n格蘭達洛\n \n1\n格蘭赫卡倫\n \n1\n格蘭德弗倫\n \n2\n泰斯卡\n \n13\n海瑞克\n \n1\n班尼斯\n \n3\n班瑞克\n \n1\n起瓦士\n \n2\n高原騎士\n \n12\n麥卡倫\n \n42\n麥靈堡\n \n1\n凱普多尼克\n \n2\n勞德老爺\n \n2\n富特尼\n \n6\n提安妮涅克\n \n1\n斯卡帕\n \n3\n斯特拉斯米爾\n \n1\n湯馬丁\n \n1\n雅墨\n \n2\n黑樽\n \n1\n塔木嶺\n \n4\n愛恩馬格雷\n \n1\n督柏汀\n \n2\n詩貝\n \n5\n詩貝奔\n \n4\n道格拉斯蘭恩\n \n10\n達爾維尼\n \n2\n蒙面狄肯\n \n1\n裸鑽\n \n1\n魁列奇\n \n2\n齊侯門\n \n2\n慕赫\n \n5\n歐本\n \n1\n歐肯特軒\n \n8\n鄧肯泰勒\n \n7\n龍摩恩\n \n3\n賽姆星\n \n1\n羅夢德湖\n \n4\n蘇格登\n \n11\n蘇摩克\n \n3\n日本\n美國\n加拿大\n台灣\n愛爾蘭\n印度\n法國\n西班牙\n瑞典\n英國\n德國\n澳洲\n裝瓶廠\n威士忌促銷\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/ProductList/%E5%9D%A6%E4%BC%AF%E9%A0%93",
+   "title": "坦伯頓 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁/ 產品類別 /產品細類\n威士忌\n商 品 查 詢  \n \n蘇格蘭\n日本\n美國\n1792\n \n2\n巴頓\n \n2\n水牛城\n \n1\n四朵玫瑰\n \n3\n布雷特\n \n2\n伊凡威廉\n \n1\n沃福\n \n4\n貝克\n \n1\n貝悅\n \n1\n金賓\n \n2\n美格\n \n5\n原品博士\n \n1\n庫柏工藝\n \n1\n野火雞\n \n4\n傑克丹尼\n \n5\n喬治迪凱爾\n \n1\n貓頭鷹\n \n5\n錢櫃\n \n1\n賽澤瑞克\n \n1\n加拿大\n台灣\n愛爾蘭\n印度\n法國\n西班牙\n瑞典\n英國\n德國\n澳洲\n裝瓶廠\n威士忌促銷\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  },
+  {
+   "url": "https://www.609.com.tw/ProductList/%E5%A8%81%E6%96%AF%E5%85%8B",
+   "title": "威斯克 ｜酒條通洋酒全台最大連鎖專賣店-全台地區買酒最便宜",
+   "text": "酒條通洋酒\n關於我們\n \n產品介紹\n \n最新消息\n \n最佳選擇\n \n知識專區\n \n服務據點\n \n聯絡我們\n \n會員註冊\n \n會員登入\nTop\n首頁/ 產品類別 /產品細類\n威士忌\n商 品 查 詢  \n \n蘇格蘭\n日本\n美國\n加拿大\n台灣\n愛爾蘭\n亡命之兔\n \n1\n天頂\n \n1\n布米爾\n \n4\n吹哨者\n \n13\n知更鳥\n \n2\n海德\n \n20\n都柏林自由\n \n6\n博恩\n \n3\n尊美醇\n \n2\n斯萊恩\n \n1\n羅伊\n \n1\n印度\n法國\n西班牙\n瑞典\n英國\n德國\n澳洲\n裝瓶廠\n威士忌促銷\n禁止酒駕 酒後不開車 安 全 有 保 障 \n22152 新北市汐止區南陽街120巷30號之3 電話02-2694-2888 電子信箱enjoy609689@gmail.com\n免費專線0800-609689 周一至周五 AM09:00 - PM18:00\n   \n酒條通洋酒 JIO Group Corp. © All Rights Reserved. "
+  }
+ ],
+ "dutyzero pickup after": [
+  {
+   "airportPickup": true,
+   "hasChooseAirportPick": false,
+   "checkAirportType": 2
+  }
+ ],
+ "dutyzero mode after": [
+  {
+   "tag": "DIV",
+   "cls": "",
+   "text": "中国香港 DUTY ZERO by cdf 機場提貨 繁體中文 登錄 註冊 收藏",
+   "html": "<div data-v-2814dd4e=\"\" data-v-5d2761b8=\"\" data-v-11bd2ea2=\"\"><div id=\"common-header\" class=\"header-background\" data-v-2814dd4e=\"\"><div data-v-2814dd4e=\"\" class=\"\"></div> <div class=\"header-content\" data-v-2814dd4e=\"\"><div class=\"header-content__left\" data-v-2814dd4e=\"\"><div class=\"el-dropdown\" data"
+  },
+  {
+   "tag": "DIV",
+   "cls": "header-background",
+   "text": "中国香港 DUTY ZERO by cdf 機場提貨 繁體中文 登錄 註冊 收藏",
+   "html": "<div id=\"common-header\" class=\"header-background\" data-v-2814dd4e=\"\"><div data-v-2814dd4e=\"\" class=\"\"></div> <div class=\"header-content\" data-v-2814dd4e=\"\"><div class=\"header-content__left\" data-v-2814dd4e=\"\"><div class=\"el-dropdown\" data-v-2814dd4e=\"\"><div class=\"header-content__site cpr\" data-v-28"
+  },
+  {
+   "tag": "DIV",
+   "cls": "header-content",
+   "text": "中国香港 DUTY ZERO by cdf 機場提貨 繁體中文 登錄 註冊 收藏",
+   "html": "<div class=\"header-content\" data-v-2814dd4e=\"\"><div class=\"header-content__left\" data-v-2814dd4e=\"\"><div class=\"el-dropdown\" data-v-2814dd4e=\"\"><div class=\"header-content__site cpr\" data-v-2814dd4e=\"\" aria-haspopup=\"list\" aria-controls=\"dropdown-menu-9282\" role=\"button\" tabindex=\"0\"><img width=\"15px"
+  },
+  {
+   "tag": "DIV",
+   "cls": "header-content__left",
+   "text": "中国香港 DUTY ZERO by cdf 機場提貨 繁體中文",
+   "html": "<div class=\"header-content__left\" data-v-2814dd4e=\"\"><div class=\"el-dropdown\" data-v-2814dd4e=\"\"><div class=\"header-content__site cpr\" data-v-2814dd4e=\"\" aria-haspopup=\"list\" aria-controls=\"dropdown-menu-9282\" role=\"button\" tabindex=\"0\"><img width=\"15px\" height=\"15px\" src=\"http://img.shop2cn.cn/app/"
+  },
   {
    "tag": "LI",
    "cls": "el-dropdown-menu__item clearfix",
    "text": "DUTY ZERO by cdf 香港國際機場客運大樓",
-   "html": "<li data-v-2814dd4e=\"\" tabindex=\"-1\" class=\"el-dropdown-menu__item clearfix\" fragment=\"93b5078ca6\"><!----><div data-v-2814dd4e=\"\" class=\"fl region-dropdown__img\"><img data-v-2814dd4e=\"\" width=\"18px\" height=\"18px\" src=\"https://s1.cdfmembers.com/mallweb/img/region.9a2467f.png\" alt=\"\"></div> <div data-"
+   "html": "<li data-v-2814dd4e=\"\" tabindex=\"-1\" class=\"el-dropdown-menu__item clearfix\" fragment=\"97c53ef563\"><!----><div data-v-2814dd4e=\"\" class=\"fl region-dropdown__img\"><img data-v-2814dd4e=\"\" width=\"18px\" height=\"18px\" src=\"https://s1.cdfmembers.com/mallweb/img/region.9a2467f.png\" alt=\"\"></div> <div data-"
   },
   {
    "tag": "DIV",
@@ -19,284 +443,167 @@
    "html": "<p data-v-2814dd4e=\"\" class=\"text-1-hide\">香港國際機場客運大樓</p>"
   },
   {
-   "tag": "UL",
-   "cls": "el-dropdown-menu el-popper header-dropdown header-dropdown",
-   "text": "本地購買 機場提貨",
-   "html": "<ul data-v-2814dd4e=\"\" class=\"el-dropdown-menu el-popper header-dropdown header-dropdown\" id=\"dropdown-menu-1021\" style=\"display: none;\"><li data-v-2814dd4e=\"\" tabindex=\"-1\" class=\"el-dropdown-menu__item\"><!----><div data-v-2814dd4e=\"\" class=\"sub-shop-card\"><div data-v-2814dd4e=\"\" class=\"iconfont ic"
-  },
-  {
-   "tag": "LI",
-   "cls": "el-dropdown-menu__item",
+   "tag": "DIV",
+   "cls": "el-dropdown",
    "text": "機場提貨",
-   "html": "<li data-v-2814dd4e=\"\" tabindex=\"-1\" class=\"el-dropdown-menu__item\"><!----><div data-v-2814dd4e=\"\" class=\"sub-shop-card\"><div data-v-2814dd4e=\"\" class=\"iconfont icon-dianpu2\"></div> <div data-v-2814dd4e=\"\">機場提貨</div></div></li>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "sub-shop-card",
-   "text": "機場提貨",
-   "html": "<div data-v-2814dd4e=\"\" class=\"sub-shop-card\"><div data-v-2814dd4e=\"\" class=\"iconfont icon-dianpu2\"></div> <div data-v-2814dd4e=\"\">機場提貨</div></div>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "",
-   "text": "機場提貨",
-   "html": "<div data-v-2814dd4e=\"\">機場提貨</div>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "swiper-slide",
-   "text": "機場預購",
-   "html": "<div data-v-23cdba92=\"\" class=\"swiper-slide\"><!--fragment#169eed7966e#head--><a fragment=\"169eed7966e\" href=\"https://pre-order.dutyzero.com.hk/home\" onclick=\"\"><div data-v-23cdba92=\"\" class=\"navgation-item cpr\" style=\"margin-right: 44px; color: rgb(9, 10, 14);\">\n                    機場預購\n            "
-  },
-  {
-   "tag": "A",
-   "cls": "",
-   "text": "機場預購",
-   "html": "<a fragment=\"169eed7966e\" href=\"https://pre-order.dutyzero.com.hk/home\" onclick=\"\"><div data-v-23cdba92=\"\" class=\"navgation-item cpr\" style=\"margin-right: 44px; color: rgb(9, 10, 14);\">\n                    機場預購\n                    <div data-v-23cdba92=\"\" class=\"bottom-line\"></div></div></a>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "navgation-item cpr",
-   "text": "機場預購",
-   "html": "<div data-v-23cdba92=\"\" class=\"navgation-item cpr\" style=\"margin-right: 44px; color: rgb(9, 10, 14);\">\n                    機場預購\n                    <div data-v-23cdba92=\"\" class=\"bottom-line\"></div></div>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "swiper-slide",
-   "text": "機場預購",
-   "html": "<div data-v-23cdba92=\"\" class=\"swiper-slide\"><!--fragment#132341d8661#head--><a fragment=\"132341d8661\" href=\"https://pre-order.dutyzero.com.hk/home\" onclick=\"\"><div data-v-23cdba92=\"\" class=\"navgation-item cpr\" style=\"margin-right: 44px; color: rgb(9, 10, 14);\">\n                    機場預購\n            "
-  },
-  {
-   "tag": "A",
-   "cls": "",
-   "text": "機場預購",
-   "html": "<a fragment=\"132341d8661\" href=\"https://pre-order.dutyzero.com.hk/home\" onclick=\"\"><div data-v-23cdba92=\"\" class=\"navgation-item cpr\" style=\"margin-right: 44px; color: rgb(9, 10, 14);\">\n                    機場預購\n                    <div data-v-23cdba92=\"\" class=\"bottom-line\"></div></div></a>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "navgation-item cpr",
-   "text": "機場預購",
-   "html": "<div data-v-23cdba92=\"\" class=\"navgation-item cpr\" style=\"margin-right: 44px; color: rgb(9, 10, 14);\">\n                    機場預購\n                    <div data-v-23cdba92=\"\" class=\"bottom-line\"></div></div>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "serve-block__all serve-img-text footer-text__hover cpr mt4",
-   "text": "送 & 提貨細則",
-   "html": "<div data-v-71a4bb4e=\"\" class=\"serve-block__all serve-img-text footer-text__hover cpr mt4\"><!----> <div data-v-71a4bb4e=\"\" class=\"text ml0\">送 &amp; 提貨細則</div></div>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "text ml0",
-   "text": "送 & 提貨細則",
-   "html": "<div data-v-71a4bb4e=\"\" class=\"text ml0\">送 &amp; 提貨細則</div>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "sub-title",
-   "text": "DUTY ZERO by cdf 網店 請先選擇購買方式",
-   "html": "<div data-v-7185855b=\"\" class=\"sub-title\"><div data-v-7185855b=\"\" class=\"sub-title__name\">DUTY ZERO by cdf 網店</div> <div data-v-7185855b=\"\" class=\"sub-title__tips\">請先選擇購買方式</div></div>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "sub-title__tips",
-   "text": "請先選擇購買方式",
-   "html": "<div data-v-7185855b=\"\" class=\"sub-title__tips\">請先選擇購買方式</div>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "sub-card__label",
-   "text": "機場提貨",
-   "html": "<div data-v-7185855b=\"\" class=\"sub-card__label\"><div data-v-7185855b=\"\" class=\"iconfont icon-store-icon icon-xianxia\"></div> <div data-v-7185855b=\"\">機場提貨</div></div>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "",
-   "text": "機場提貨",
-   "html": "<div data-v-7185855b=\"\">機場提貨</div>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "airport-floor-item",
-   "text": "出發層 - 提貨點",
-   "html": "<div data-v-7185855b=\"\" class=\"airport-floor-item\"><div data-v-7185855b=\"\" class=\"floor-info\"><div data-v-7185855b=\"\" class=\"floor-name-content\"><div data-v-7185855b=\"\" class=\"pick-icon\"><div data-v-7185855b=\"\" class=\"iconfont icon-label icon-chufaceng\"></div></div> <div data-v-7185855b=\"\" class=\"fl"
-  },
-  {
-   "tag": "DIV",
-   "cls": "floor-info",
-   "text": "出發層 - 提貨點",
-   "html": "<div data-v-7185855b=\"\" class=\"floor-info\"><div data-v-7185855b=\"\" class=\"floor-name-content\"><div data-v-7185855b=\"\" class=\"pick-icon\"><div data-v-7185855b=\"\" class=\"iconfont icon-label icon-chufaceng\"></div></div> <div data-v-7185855b=\"\" class=\"floor-name\"><span data-v-7185855b=\"\" class=\"name-text"
-  },
-  {
-   "tag": "DIV",
-   "cls": "floor-name-content",
-   "text": "出發層 - 提貨點",
-   "html": "<div data-v-7185855b=\"\" class=\"floor-name-content\"><div data-v-7185855b=\"\" class=\"pick-icon\"><div data-v-7185855b=\"\" class=\"iconfont icon-label icon-chufaceng\"></div></div> <div data-v-7185855b=\"\" class=\"floor-name\"><span data-v-7185855b=\"\" class=\"name-text\">出發層 - 提貨點</span></div></div>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "floor-name",
-   "text": "出發層 - 提貨點",
-   "html": "<div data-v-7185855b=\"\" class=\"floor-name\"><span data-v-7185855b=\"\" class=\"name-text\">出發層 - 提貨點</span></div>"
-  },
-  {
-   "tag": "SPAN",
-   "cls": "name-text",
-   "text": "出發層 - 提貨點",
-   "html": "<span data-v-7185855b=\"\" class=\"name-text\">出發層 - 提貨點</span>"
-  },
-  {
-   "tag": "DIV",
-   "cls": "floor-info",
-   "text": "到達層 - 提貨點",
-   "html": "<div data-v-7185855b=\"\" class=\"floor-info\"><div data-v-7185855b=\"\" class=\"floor-name-content\"><div data-v-7185855b=\"\" class=\"pick-icon\"><div data-v-7185855b=\"\" class=\"iconfont icon-label icon-daodaceng1\"></div></div> <div data-v-7185855b=\"\" class=\"floor-name\"><span data-v-7185855b=\"\" class=\"name-tex"
-  }
- ],
- "dutyzero storage before": [
-  {
-   "lastExternalReferrerTime": "1796615195795",
-   "versionList": "{\"604163192\":[{\"agreementId\":35,\"agreementName\":\"中免隱私政策\",\"version\":18},{\"agreementId\":34,\"agreementName\":\"中免會員協議\",\"version\":28},{\"agreementId\":36,\"agreementName\":\"用戶協議\",\"version\":4},{\"agreementId\":38,",
-   "airportPickupStorageInfo": "{\"offlineStore\":false,\"checkAirportType\":2,\"hasChooseAirportPick\":false,\"airportPickup\":false,\"airportPickupList\":[{\"airportPickupType\":1,\"airportPickupName\":\"出發層 - 提貨點\",\"airportPickupIcon\":\"https://s",
-   "pc_sqidentity_deviceid": "\"4ed3c0a7-5521-0658-0c0e-129f83415afc\"",
-   "lastExternalReferrer": "empty",
-   "_gcl_ls": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1796615194628},\"expires\":1804391194628},\"gsid_dc\":{\"value\":{\"joinId\":\"i_2LnUZKCNWiA9sJmg",
-   "pc_sqidentity_cookieid": "\"1b39cd4d-7174-1840-8313-1b519f64de91\"",
-   "PC_SKIN_KEY": "{\"sub2Color\":\"rgba(233, 211, 157, 1)\",\"mainColor\":\"rgba(242, 51, 64, 1)\",\"sub1Color\":\"rgba(242, 51, 64, 1)\",\"overseasStyle\":0,\"--main-color\":\"rgba(242, 51, 64, 1)\",\"--main-color-2\":\"rgba(242, 51, 64, "
-  }
- ],
- "dutyzero cookies before": [
-  {
-   "_gcl_au": "1.1.17629631.1796615195"
-  },
-  {
-   "_ga": "GA1.1.512221919.1796615195"
-  },
-  {
-   "_ga_GXZMXL96VN": "GS2.1.s1796615194$o1$g0$t1796615194$j60$l0$h704982153"
-  },
-  {
-   "_fbp": "fb.2.1796615195821.544484292509610360"
-  },
-  {
-   "fr": "0f0K9HVdV88pgUCjI..BrFiwb...1.0.BrFiwb.AWcC1j_zRO6JzdUWTXlV6sUj2HE"
+   "html": "<div data-v-2814dd4e=\"\" class=\"el-dropdown\"><div data-v-2814dd4e=\"\" class=\"sub-shop cpr sub-shop__line el-dropdown-selfdefine\" aria-haspopup=\"list\" aria-controls=\"dropdown-menu-5278\" role=\"button\" tabindex=\"0\"><div data-v-2814dd4e=\"\" class=\"iconfont icon-dianpu2\"></div> <div data-v-2814dd4e=\"\" class"
   }
  ],
  "dutyzero menu": [
   {
-   "text": "中國酒",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E4%B8%AD%E5%9C%8B%E9%85%92-18566"
-  },
-  {
-   "text": "葡萄酒",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-22911"
-  },
-  {
    "text": "威士忌",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-18623"
-  },
-  {
-   "text": "干邑",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E5%B9%B2%E9%82%91-23089"
-  },
-  {
-   "text": "香檳/起泡酒",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E9%A6%99%E6%AA%B3-%E8%B5%B7%E6%B3%A1%E9%85%92-43795"
-  },
-  {
-   "text": "氈酒/其他酒類",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E6%B0%88%E9%85%92-%E5%85%B6%E4%BB%96%E9%85%92%E9%A1%9E-43797"
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-21029"
   },
   {
    "text": "中國酒",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E4%B8%AD%E5%9C%8B%E9%85%92-18566"
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E4%B8%AD%E5%9C%8B%E9%85%92-21032"
   },
   {
    "text": "葡萄酒",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-22911"
-  },
-  {
-   "text": "威士忌",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-18623"
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-21037"
   },
   {
    "text": "干邑",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E5%B9%B2%E9%82%91-23089"
-  },
-  {
-   "text": "香檳/起泡酒",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E9%A6%99%E6%AA%B3-%E8%B5%B7%E6%B3%A1%E9%85%92-43795"
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E5%B9%B2%E9%82%91-21034"
   },
   {
    "text": "氈酒/其他酒類",
-   "url": "https://www.dutyzero.com.hk/showactivity/%E6%B0%88%E9%85%92-%E5%85%B6%E4%BB%96%E9%85%92%E9%A1%9E-43797"
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E6%B0%88%E9%85%92-%E5%85%B6%E4%BB%96%E9%85%92%E9%A1%9E-21045"
   }
  ],
- "dutyzero.com.hk": [
+ "preorder.dutyzero.com.hk": [],
+ "preorder.dutyzero.com.hk (no cards)": [
   {
-   "url": "https://www.dutyzero.com.hk/item/p16160979",
-   "text": "滿6件享8折\n滿贈活動\nCloudy Bay\nCloudy Bay 雲霧之灣 長相思白葡萄酒 750毫升 l Cloudy Bay Sauvignon Blanc 750ml\nHK$\n260",
-   "img": "",
-   "title": ""
+   "url": "https://preorder.dutyzero.com.hk/home",
+   "title": "DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n機場提貨點\n到達層 - 提貨點\n搜索\n香水   |  威士忌   |  山崎   |  香槟   |  茅台   |  kavalan   |  Hibiki   |  香煙   |  小拉菲   |  Glenfiddich\n購物車0件\n美酒優惠\n葡萄酒/香檳\n食品優惠\n3倍積分\n精選品牌\n溫馨提示\n請注意，您正在瀏覽 DUTY ZERO by cdf 的線上預購系統。\n\n出行前至少提前12小時下單預購酒水，並於機場店自行提貨。\n\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\n我知道了\n關於DUTY ZERO by cdf 線上機場預購\n條款及細則\n常見問題\n提貨須知\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n門店資料\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部\n歡迎進入\nDUTY ZERO by cdf 網店\n請先選擇購買方式\n本地購買\n機場提貨\n出發層 - 提貨點\n到達層 - 提貨點\n若您購買酒類產品，請注意：\n如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\n確定"
   },
   {
-   "url": "https://www.dutyzero.com.hk/item/p15757387",
-   "text": "水井坊\n瀏覽更多\nShui Jing Fang\n水井坊 52度 白酒 750毫升\n活動價\nHK$\n957\nHK$1368\n7折",
-   "img": "https://pic.cdfmembers.com/cd/shenqimgmt/668e5b162f362c07cd976ff8.jpg",
-   "title": ""
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-21029",
+   "title": "威士忌-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n威士忌\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\nThe Dalmore\n格蘭菲迪\nJack Daniel's\nChivas Regal\nKavalan\nThe Glenlivet\nThe Balvenie\nJohnnie Walker\n雅柏\n波摩\n格蘭傑\nDewar's\n百齡壇\nThe Singleton\nRoyal Salute\nHighland Park\nThe Glen Grant\n布萊迪\nThe Macallan\n泰斯卡\n山崎\n慕赫\n富特尼\n渥福\n厚岸\nPenderyn\n響\n托明多\nMars Whisky\n白州\nABERLOUR\n拉弗格\nAultmore\n樂加維林\n格蘭格拉索\nNagahama\nJura\n尊美醇\nABERFELDY\nRoyal Brackla\n金賓\n班瑞克\n戶河內\nMars\n傲瑪\nMaker's Mark\nFettercairn\n坦度\nBushmills\n聖貝本\n坦納弗林\nGlencadam\n倉吉\nAuchentoshan\nWildmoor\nToki\nBalblair\nNikka\nThe Famous Grouse\nCanadian Club\nLambay\n威鳳凰\n三隻猴子\nCraigellachie\n格蘭多納\nGLEN DEVERON\n櫻尾\nTeeling\nTHE SIX ISLES\nKanosuke\nRedbreast\n三得利\nThe Lost Distillery\nGlengoyne\nGrant's\n羅曼德湖\n安努克\n卡爾裏拉\nTomatin\n克達赫\n貝佳世\nKnob Creek\n巴修海頓\n艾摩利克\nCragganmore\nTHE CHITA\nChieftain's\n艾雷島金牌\n杜麗巴汀\n教師\nCaperdonich\n古狼\nHELLYERS ROAD\nCLYNELISH\nLone Whisker\nCameron Brig\nOld Forester\nGentleman's Cut\nAinneamh\nThe Chuan\nMacleod's\nOld Parr\nOctomore\n更多 \n分類\n威士忌\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nHibiki\nHibiki 響大師精選調和威士忌新年限量版 700毫升| Hibiki Harmony Master's Select CNY Edition 700ml\nHK$\n960\nOctomore\nOctomore 16.1 單一麥芽蘇格蘭威士忌 700毫升丨Octomore 16.1 Single Malt Scotch Whisky 700ml\nHK$\n1350\n滿2件享9.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 13年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 13 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n625\n滿2件享7.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 19年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 19 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n2900\n滿2件享8.5折\nThe Dalmo"
   },
   {
-   "url": "https://www.dutyzero.com.hk/item/p15996465",
-   "text": "滿6件享8折\n滿贈活動\nPenfolds\nPenfolds 奔富 Bin 407赤霞珠红葡萄酒 750毫升 | Penfolds Bin 407 Cabernet Sauvignon 750ml\nHK$\n700",
-   "img": "",
-   "title": ""
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E4%B8%AD%E5%9C%8B%E9%85%92-21032",
+   "title": "中國酒-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n中國酒\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\n茅台\nLu zhou Lao jiao\nYang He\nGu Jing Gong Jiu\nLang Jiu\nShui Jing Fang\nWu Liang Ye\nFen Jiu\nKong Fu Jia\nYellow Crane Tower\nTapai\nXi Jiu\nShe De\nHuaimao\nNiu Lan Shan\n盛世中國\nYitan Haojiu\nHou Gong Fang\nLUZHOULAOJIAO\nJiu Gui Jiu\nJian Nan Chun\nTuopai\nShe De\nShuang Gou\n支云\nXi Feng\n更多 \n分類\n中國酒\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nMoutai\n53度貴州茅台酒 2020年 500毫升【2件裝】丨Flying Fairy Kwei Chow Moutai Chiew 2020 500ml (2pcs)\nHK$\n5398\nTapai\nTapai 塔牌紹興酒本酒 500毫升丨Tapai Shaoxing Chiew (Ben Jiu) 500ml\nHK$\n575\n滿2件減HK$104\nMoutai\nMoutai 53度茅台醇星座酒雙子座 375毫升丨53% Moutai Chun Astrology Edition - Gemini 375ml\nHK$\n238\n滿2件減HK$104\nMoutai\nMoutai 53度茅台醇 星座酒雙魚座 375毫升丨53% Moutai Chun Astrology Edition - Pisces 375ml\nHK$\n238\nMoutai\nMoutai 53度貴州茅台酒 (小批量勾兌) 375毫升丨53% Kweichow Moutai Small Batch Blend 375ml\nHK$\n2358\n滿2件減HK$104\nMoutai\nMoutai 53度茅台醇 星座酒摩羯座 375毫升丨53% Moutai Chun Astrology Edition - Capricorn 375ml\nHK$\n238\n滿2件減HK$104\nMoutai\nMoutai 53度茅台醇 星座酒白羊座 375毫升丨53% Moutai Chun Astrology Edition - Aries 375ml\nHK$\n238\nMoutai\n53度茅台國酒典藏 杜甫紀念版 375毫升 (2枝裝)丨Kweichow Moutai Legendary China Collection Du Fu 53% 375ml (Duo Set)\n活動價\nHK$\n4400\nHK$9020\n4.9折\nMoutai\n53度茅台國酒典藏 李白紀念版 375毫升 (2枝裝)丨Kweichow Moutai Legendary China Collection Libai 53% 375ml (Duo Set)\n活動價\nHK$\n4400\nHK$9020\n4.9折\nMoutai\n貴州茅台 53度白酒蛇年生肖 500毫升 (2枝裝)\n活動價\nHK$\n5202\nHK$5780\n9折\nJING 參茸勁酒 500毫升丨Shen Rong Jing Jiu 500ml\n活動價\nHK$\n245\nHK$288\n8.5折\nKweichow Zhenjiu 貴州珍酒珍十五 (傳奇絲路) 500毫升丨Kweichow Zhenjiu Zh"
   },
   {
-   "url": "https://www.dutyzero.com.hk/item/p15996464",
-   "text": "滿6件享8折\n滿贈活動\nPenfolds\n奔富Bin 28 設拉子红葡萄酒 750毫升 | Penfolds Bin 28 Shiraz Red Wine 750ml\n活動價\nHK$\n217\nHK$290\n7.5折",
-   "img": "",
-   "title": ""
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-21037",
+   "title": "葡萄酒-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n葡萄酒\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\nPenfolds\nAlbert Bichot\nM.Chapoutier\n路易拉圖\nRene Bouvier\nMasi\n波特嘉\nAmuse Bouche\n吉哈伯通\n柏瑞圖\n雲霧之灣\nInniskillin\nAntinori\n福斯蒂諾\nCarruades de Lafite\n木桐酒莊\nYann Durieux\nPaul Mas\nAlvaro Palacios\nTorres\nChateau Branaire Ducru\nChateau Margaux\nChateau Angelus\nChateau Lascombes\nBIBI GRAETZ\nForeign red wine\nHdV Hyde De Villaine\nDomaine Anne et Hervé Sigaut\nLe Clarence de Haut-Brion\nBiondi-Santi Brunello di Montalcino\n帕菲酒莊\nChateau Lafite Rothschild\nWolf Blass\n蝶伊絲柯蘭堡\nAntinori\n傑卡斯\nDOMINUS\n美人魚酒莊\n卡農酒莊\nCalon Segur\nChateau Ducru Beaucaillou\nJoseph Drouhin\nSimonnet-Febvre\nFamille Hugel\nChâteau Brane-Cantenac\nChateau d'Armailhac\nChâteau Montrose\nVérité\n馬天尼\n花神堡\n托布雷\nChâteau Figeac\n莫邑克斯家族\n臺階\nPrunotto\n金瑪斯\nChâteau Duhart Milon\n作品一號\nChateau Latour\n麥瑞尼森\n康田布朗酒堡\nChâteau La Mission Haut-Brion\nCastel Giocondo\nESCARPMENT\nSena\nParadise Ranch\nLes Forts De Latour\n木桐副牌\nALMAVIVA\nARNAUD ENTE\nChateau de Beaucastel\nChateau Gloria\nChateau D'YQUEM\nPoggio Antico\nPeter Michael\nNicolás Catena Zapata\nCastello Della Sala\nFavia\nCotes de Provence\nChâteau d'Issan\nLes Griffons de Pichon Baron\nBemberg Estate Wines\nEcho De Lynch Bages\nCarillon d'Angelus\nDomaine Pierre Damoy\nChevalier de Lascombes\nLa Sirène de Giscours\nChâteau Leoville Poyferre\nConnetable de Talbot\nLes Légendes R\nDomaine Claude Dugat\nChâteau Leoville Barton\nCastelgiocondo\nBruno Giacosa\n道斯酒莊\n奧賽羅\nChâteau Cantemerle\nChateau Talbot\nChâteau Grand Puy Ducasse\nChâteau Lynch Bages\nChâtea"
   },
   {
-   "url": "https://www.dutyzero.com.hk/item/p15772825",
-   "text": "滿6件享8折\n滿贈活動\nMasi\nMasi 瑪希瑪莎諾紅葡萄酒 750毫升 | Masi Mazzano Amarone Docg 750ml\n活動價\nHK$\n999\nHK$1250\n8折",
-   "img": "",
-   "title": ""
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E5%B9%B2%E9%82%91-21034",
+   "title": "經典干邑-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n經典干邑\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\nHennessy\nCamus\nRemy Martin\nMartell\nDuc de Fugue\nCourvoisier\n豪達\nChabot\n聖雷米\n豪達\nJanneau\n古殿\n路易十三\nRASTIGNAC\n路易老爺\n奇峰蘭\nGrand Marnier\nVALLEIN TERCINIER\n更多 \n分類\n白蘭地\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nRemy Martin\nRémy Martin 人頭馬 特級干邑 “邑想海風” 限量版 700毫升丨Rémy Martin CLUB HN Limited Edition 700ml\nHK$\n760\n滿2件享8.5折\nHennessy\nHennessy 軒尼詩 XO 1L 特別套裝【旅遊零售限定】丨Hennessy XO 1L Giftset 【Travel Exclusive】\nHK$\n2600\nRemy Martin\nRémy Martin 人頭馬 VSOP 1.5公升丨Rémy Martin VSOP 1.5L\n活動價\nHK$\n1008\nHK$1120\n9折\n滿2件享8.5折\nHennessy\nHennessy 軒尼詩 X.O 2026 中秋限量版 700毫升丨Hennessy X.O 2026 Mid-Autumn Festival Limited Edition 700ml\nHK$\n1820\nMartell\nMartell 馬爹利 尚選XXO 1公升 | Martell Chanteloup XXO 1L\n活動價\nHK$\n3902\nHK$4590\n8.5折\nGautier\nGautier 古殿 EXTRA 1755干邑 700毫升丨Gautier EXTRA 1755 Cognac 700ml\n活動價\nHK$\n915\nHK$1525\n6折\n售罄\nsold out\n滿2件享8折\nDuc de Fugue\nDuc de Fugue 帝佛卡 DIAMOND晶鑽干邑白蘭地禮盒 700毫升丨Duc de Fugue Cognac Diamond 80YO 700ml\nHK$\n19800\nHennessy\nHennessy 軒尼詩 百樂廷 50毫升丨Hennessy Paradis 50ml\nHK$\n860\nCamus\nCamus 卡慕 甄选4.186 Electrum 干邑白兰地 700毫升丨Camus Cuvee 4.186 Electrum 700ml\nHK$\n83424\nHennessy\nHennessy 軒尼詩 李察干邑 700毫升丨Hennessy Richard 700ml\nHK$\n55770\n滿2件享6.5折\nDuc de Fugue\nDuc de Fugue 帝佛卡 XO晶韻干邑白蘭地標準裝 700毫升丨Duc de Fugue XO Black Cognac 700ml\nHK$\n1435\n滿2件享9.5折\nHennessy\n軒尼詩 VSOP干邑白蘭地 1.5公升丨Hennessy VSOP Cognac 1.5L\nHK$\n1160\nDuc de Fugue\nDuc de Fugue 帝佛卡 X.O干邑白蘭地 700毫升丨Duc de Fugue XO Cognac 700ml\n活動價\nHK$\n767\nHK$1180\n6.5折\n售罄\nsold out\nDuc de Fugue\nDuc de Fugue"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E6%B0%88%E9%85%92-%E5%85%B6%E4%BB%96%E9%85%92%E9%A1%9E-21045",
+   "title": "其他酒類-DUTY ZERO by cdf - Airport Pickup",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n其他酒類\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\n絕對\n百加得\n灰雁\nJagermeister\n百利\n培恩\n亨利爵士\nRoku\nTanqueray\nBombay Sapphire\nN.I.P\nBenedictine\n深藍\nKinmen\n道斯酒莊\nCiroc\nParadise Ranch\n季之美\nCasamigos\nDon Julio\nTequila Herradura\nTeremana\n馬利寶\nThe Botanist\n必富達\n雷博士\nChoya\n哥頓\n櫻尾\n小正\nAPEROL\nTRANSCONTINENTAL\n波特嘉\nRon Zacapa\nMalfy\nSilent Pool\nGin Mare\nJack Daniel's\n斯米諾\n雪樹\n金巴厘\n希普史密斯\nBulldog\nLecompte\n白\nMonkey 47\n真露\nPerfume Trees\n更多 \n分類\n其他酒水\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nRoku\nRoku 六 氈酒清茶風味限定版 1公升丨Roku Gin Noryo Tea Edition 1L\nHK$\n360\nMalibu\nMalibu 馬利寶椰子朗姆酒 1公升丨Malibu Liqueur 1L\nHK$\n200\nRon Zacapa\nRon Zacapa 薩凱帕23索萊拉珍藏蘭姆酒 1公升丨Zacapa Solera Gran Reserva Premium Rum 1L\nHK$\n629\nGrey Goose\nGrey Goose 灰雁草莓檸檬草味伏特加 1公升丨Grey Goose Essence Strawberry and Lemongrass Vodka 1L\nHK$\n400\nHendrick's\nHendrick's 亨利爵士魔幻落日氈酒 1公升丨Hendrick's Sunspell Gin 1L\n活動價\nHK$\n340\nHK$425\n8折\nAbsolut\nAbsolut 絕對伏特加野生漿果 1公升丨Absolut Wild Berri 1L\nHK$\n200\nRoku\nRoku 六 氈酒植韻六重奏版 1公升丨Roku Gin Botanical Kasane Edition 1L\nHK$\n430\nTeremana\nTeremana 特倫瑪納 Reposado 龍舌蘭酒 1公升丨Teremana Reposado Tequila 1L\nHK$\n418\nTeremana\nTeremana 特倫瑪納 Blanco 龍舌蘭酒 1公升丨Teremana Blanco Tequila 1L\nHK$\n380\n滿2件享8.5折\nJagermeister\nJägermeister 野格 利口酒中免独家款 1公升丨Jagermeister Herb Liqueur CDFG Exclusive Label 1L\nHK$\n210\nTeremana\nTeremana 特倫瑪納 Anejo 龍舌蘭酒 1公升丨Teremana Anejo Tequila 1L\nHK$\n495\n滿2件享8.5折\nJagermeister\nJägermeister 野格 西西里橙利口酒 1公升丨Jagermeister Orange 1L\nHK$\n210\nRoku\nRoku 六 氈酒櫻花綻放版 1公升丨Roku Gin Sakura Bloom 2025 1L\nHK$\n365\nN.I.P\nN.I.P 無名氏 貓茶氈酒第"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E9%A6%99%E6%AA%B3-%E6%B0%A3%E6%B3%A1%E9%85%92-21039",
+   "title": "香檳/氣泡酒-DUTY ZERO by cdf - Airport Pickup",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n香檳/氣泡酒\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n品牌\nMoet & Chandon\nDelamotte\nBollinger\n凱歌香檳\nRuinart\nHenri Giraud\nDom Perignon\n路易王妃\n黑桃A\nTaittinger\n巴黎之花\nKRUG\n沙龍\nChampagne AR Lenoble\nPenfolds\nPommery\nBarons de Rothschild\n更多 \n分類\n其他酒水\n綜合\n銷量\n新品\n價格\n價格區間：\n-\n滿3件享8.5折\nHenri Giraud\nHenri Giraud 亨利 吉羅 白堊石香檳 750毫升 | Henri Giraud Blanc de Craie 750ml\nHK$\n750\n滿3件享8.5折\nHenri Giraud\nHenri Giraud 亨利-吉羅 MV20香檳 750毫升 | Henri Giraud MV20 Champagne 750ml\n活動價\nHK$\n1530\nHK$1800\n8.5折\n售罄\nsold out\n滿3件享8.5折\nBollinger\nBollinger 堡林爵 單一園黑中白香檳 750毫升丨Bollinger La Côte aux Enfants 750ml\nHK$\n10980\n售罄\nsold out\n滿3件享8.5折\nChampagne AR Lenoble\nChampagne AR Lenoble 樂尚白中白特級年份香檳 750毫升丨Champagne AR Lenoble Grand Cru Blanc De Blancs Champagne 750ml\nHK$\n1820\n售罄\nsold out\n滿3件享8.5折\nBollinger\nBollinger 堡林爵 年份桃紅香檳 750毫升丨Bollinger La Grande Année Rosé 750ml\nHK$\n1780\n滿3件享8.5折\nBollinger\nBollinger 堡林爵 年份香檳 750毫升丨Bollinger Vintage Champagne 750ml\n活動價\nHK$\n1260\nHK$1400\n9折\n滿3件享8.5折\nMoet & Chandon\nMoet & Chandon 酩悅特級年份香檳 750毫升 | Moët & Chandon Grand Vintage Champagne 750ml\nHK$\n660\n滿3件享8.5折\nDom Perignon\nDom Pérignon 唐培里儂 年份香檳 750毫升 | Dom Pérignon Vintage 750ml\n活動價\nHK$\n1530\nHK$1700\n9折\n滿3件享8.5折\nLouis Roederer\nLouis Roederer 路易王妃 禮盒裝珍藏香檳 750毫升 | Louis Roederer Collection Champagne Gift Box 750ml\n活動價\nHK$\n557\nHK$618\n9折\n售罄\nsold out\n滿3件享8.5折\nKRUG\nKrug 庫克 粉紅香檳 ÈME Edition 版 750毫升丨Krug Rosé ÈME Edition 750ml\nHK$\n2830\n滿3件享8.5折\nRuinart\nDom Ruinart 瑞納特白中白香檳 750毫升 | Dom Ruinart Blanc de Blancs 750ml\n活動價\nH"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/showactivity/32533",
+   "title": "預購須知-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n預購須知\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n關於DUTY ZERO by cdf 線上機場預購\n條款及細則\n常見問題\n提貨須知\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n門店資料\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部\n歡迎進入\nDUTY ZERO by cdf 網店\n請先選擇購買方式\n本地購買\n機場提貨\n出發層 - 提貨點\n到達層 - 提貨點\n若您購買酒類產品，請注意：\n如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\n確定"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/showactivity/59586",
+   "title": "202612 9週年慶-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 9週年慶\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n活動條款及細則：\n-精選干邑、威士忌、中國白酒、其他酒類低至45折！\n-領券購買滿指定金額可享高達HK$4,500優惠！\n$2,500-$120 | $4,000-$260 | $9,000-$900 | $50,000-$4,500\n(部分指定產品不適用優惠券)\n-活動優惠期：即日起至2027年1月3日。\n威士忌\n中國白酒\n干邑\n其他酒類\nBowmore\nBowmore 波摩 Frank Quitely 系列 34 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 34YO Single Malt Whisky 700ml\n活動價\nHK$\n24320\nHK$30400\n8折\nBushmills\nBushmills 布希米爾 25年單一麥芽威士忌 700毫升丨Bushmills 25YO Single Malt Whiskey 700ml\n活動價\nHK$\n4753\nHK$6790\n7折\nOld Pulteney\n富特尼 25年蘇格蘭單一麥芽威士忌\n活動價\nHK$\n4640\nHK$5800\n8折\nRoyal Brackla\nRoyal Brackla 皇家布萊克拉25年PX雪莉桶單一麥芽蘇格蘭威士忌 700毫升丨Royal Brackla 25 Year Old Single Malt Whisky PX Sherry Cask 700ml\n活動價\nHK$\n4310\nHK$5070\n8.5折\nBruichladdich\nBruichladdich 布赫拉迪 星圖11.1 單一麥芽蘇格蘭威士忌700毫升丨Bruichladdich Black Art Edition 11 Single Malt Scotch Whisky 700ml\n活動價\nHK$\n4050\nHK$4500\n9折\nThe Singleton\nSingleton 蘇格登 達夫鎮25年單一麥芽威士忌 700毫升丨The Singleton Of Dufftown 25YO Single Malt Whisky 700ml\n活動價\nHK$\n3705\nHK$4940\n7.5折\nJohnnie Walker\nJohnnie Walker 尊尼獲加喬治五世紀念版 700毫升丨John Walker & Sons King George V 700ml\n活動價\nHK$\n3267\nHK$3630\n9折\n蘇酋長 1996年單桶單一麥芽威士忌 700毫升丨Chieftain's Single Cask 1996 Single Malt Whiskey 700ml\n活動價\nHK$\n3089\nHK$5615\n5.5折\nBowmore\nBowmore 波摩 Frank Quitely 系列 24 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 24YO Single Malt Whisky 700ml\n活動價\nHK$\n2856\nHK$4080\n7折\nBallantine's\nBallantine's 百齡罈 30年威士忌 700毫升 | Ballantine's 30Yo 700ml\n活動價\nHK$\n2840\nHK$3550\n8折\nAinneamh\nAinneamh 20年單一麥芽威士忌 700毫升丨Ainneamh 20YO Si"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/showactivity/59588",
+   "title": "202612 葡萄酒及香檳-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 葡萄酒及香檳\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n-精選葡萄酒、香檳及氣泡酒: 單件低至5折。\n- 指定產品: 2件額外9折，3件額外85折。\n(部分指定產品不適用此優惠)\n-活動優惠期：即日起至2027年1月3日。\n紅葡萄酒\n白葡萄酒\n其他葡萄酒\n香檳及氣泡酒\n滿3件享8.5折\nDal Forno Romano logo\nDal Forno Romano 達爾福諾阿瑪羅內瓦坡利切拉紅葡萄酒 2016 750毫升丨Dal Forno Romano Amarone della Valpolicella Red Wine 2016 750ml\nHK$\n2880\n滿3件享8.5折\nOrnellaia\nOrnellaia 奧納亞紅葡萄酒 2022 750毫升丨Ornellaia Red Wine 2022 750ml\nHK$\n1980\n滿3件享8.5折\nVINEDO CHADWICK\nVinedo Chadwick 查德威克紅葡萄酒 2019 750毫升丨Vinedo Chadwick Red Wine 2019 750ml\nHK$\n2650\n滿3件享8.5折\nBruno Giacosa\nBruno Giacosa 嘉科薩酒莊巴羅洛紅葡萄酒 2018 750毫升丨Bruno Giacosa Barolo Red Wine 2018 750ml\nHK$\n1480\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼紅葡萄酒 2023 750毫升丨Domaine Anne et Herve Sigaut Chambolle-Musigny Red Wine 2023 750ml\nHK$\n830\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼一級園聖迪爾紅葡萄酒 2021 750毫升丨Domaine Anne et Hervé Sigaut Chambolle-Musigny 1er Cru Les Sentiers Red Wine 2021 750ml\nHK$\n1380\n滿3件享8.5折\nPoggio Antico\nPoggio Antico 波吉奧安蒂科布魯內羅蒙塔奇諾紅葡萄酒 2018 750毫升丨Poggio Antico Brunello di Montalcino Red Wine 2018 750ml\nHK$\n498\n滿3件享8.5折\nChâteau Cos d'Estournel\nChâteau Cos d'Estournel 愛詩途酒莊紅葡萄酒 2020 750毫升丨Château Cos d'Estournel Red Wine 2020 750ml\nHK$\n1880\n滿3件享8.5折\nLe Clarence de Haut-Brion\nLe Clarence de Haut-Brion 克拉斯奧比昂紅葡萄酒 2017 750毫升丨Le Clarence de Haut Brion Red Wine 2017 750ml\nHK$\n1250\n滿3件享8.5折\nChâteau Pichon-Longueville Lalande\nChâteau Pichon-Longueville La"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/showactivity/59669",
+   "title": "202612 中免會員3倍積分-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 中免會員3倍積分\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n中免會員3倍積分\n活動條款及細則：\n-選購指定美酒，享中免會員3倍積分!\n-活動優惠期：即日起至2026年12月31日。\n*3x積分僅為基本積分，不包含會員等级額外加乘積分，即每￥100人民幣即可獲得3積分。\n*優惠不適用於指定產品。活動優惠受條款及細則約束。\nLouis XIII\nLouis XIII 路易十三 經典裝干邑 700毫升 | Louis XIII The Classic Decanter 700ml\nHK$\n28500\n滿2件享7.5折\nRemy Martin\nRemy Martin 人頭馬 XO優質香檳區干邑 1公升 | Remy Martin XO 1L\nHK$\n2550\n滿2件享7.5折\nHennessy\nHennessy 軒尼詩 XO 1公升 | Hennessy XO 1L\nHK$\n2600\nThe Balvenie\nThe Balvenie 百富PX雪莉桶18年單一麥芽威士忌 700毫升 | The Balvenie Px Sherry Cask 18Yo Single Malt Whisky 700ml\n活動價\nHK$\n1428\nHK$1680\n8.5折\nGlenfiddich\nGlenfiddich 格蘭菲迪 21年 | Glenfiddich 21 Year 700ml\nHK$\n1380\n售罄\nsold out\nThe Balvenie\n百富25年珍稀融合單一麥芽威士忌丨Balvenie rare marriage 25 YO Single Malt Whisky\nHK$\n6200\nThe Singleton\n蘇格登 達夫鎮21年單一麥芽威士忌 700毫升丨The Singleton of Dufftown 21YO Sinle Malt Whisky 700ml\n活動價\nHK$\n1505\nHK$1770\n8.5折\nHennessy\nHennessy 軒尼詩 百樂廷干邑 700毫升丨Paradis 700ml\nHK$\n10140\nBowmore\nBowmore 波摩 22年蘇玳桶單一麥芽威士忌 700毫升丨Bowmore 22YO Sauternes Wine Cask Single Malt Whisky 700ml\n活動價\nHK$\n2600\nHK$4000\n6.5折\n滿2件享7.5折\nBowmore\nBowmore 波摩 19年勃艮第桶單一麥芽威士忌 700毫升丨Bowmore 19YO Burgundy Cask Single Malt Whisky 700ml\nHK$\n1600\nJohnnie Walker\nJohnnie Walker 尊尼獲加藍牌蘇格蘭威士忌 1公升丨Johnnie Walker Blue Label Blended Scotch Whisky 1L\n活動價\nHK$\n1445\nHK$1700\n8.5折\nJohnnie Walker\nJohnnie Walker 尊尼獲加 藍牌 Xordinaire 蘇格蘭威士忌 750毫升 | Johnnie Walker Blue Label Xordinaire Blended Scotch Whisky 750ml\n活動價\nHK$\n1836\nHK$2160\n8.5折\nGlenmorangie\nGlenmorangie ‌格蘭傑稀印典藏高地區單一"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/showactivity/57653",
+   "title": "葡萄酒熱門產區-DUTY ZERO by cdf - Airport Pickup",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n葡萄酒熱門產區\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n波爾多產區\n勃艮地產區\n朗格多克\n滿3件享8.5折\nChâteau Lascombes 力士金酒莊紅葡萄酒 750毫升 | Château Lascombes Red Wine 750ml\n活動價\nHK$\n539\nHK$598\n9折\n滿3件享8.5折\nChevalier de Lascombes 力士金騎士副牌 紅葡萄酒 750毫升 | Chevalier de Lascombes Red Wine 750ml\n活動價\nHK$\n284\nHK$298\n9.5折\n滿3件享8.5折\nEcho De Lynch Bages\nEcho de Lynch Bages 靚茨伯酒莊副牌紅葡萄酒 750毫升丨Echo de Lynch Bages Red Wine 750ml\nHK$\n388\n滿3件享8.5折\nChateau Talbot 太保莊園 紅葡萄酒 2014年 750毫升 | Chateau Talbot Red Wine 2014年 750ml\nHK$\n620\n滿3件享8.5折\nLa Sirène de Giscours\nLa Sirène de Giscours 美人魚酒莊副牌 紅葡萄酒 2018 750毫升丨La Sirene de Giscours Red Wine 2018 750ml\nHK$\n278\n滿3件享8.5折\nLe Clarence de Haut-Brion\nLe Clarence de Haut-Brion 侯伯王酒莊副牌 紅葡萄酒 2021 750毫升丨Le Clarence de Haut Brion Red Wine 2021 750ml\nHK$\n1250\n滿3件享8.5折\nChateau Giscours\nChâteau Giscours 美人魚酒莊紅葡萄酒2019 750毫升丨Chateau Giscours Red Wine 2019 750ml\nHK$\n550\n滿3件享8.5折\nChâteau Bourgneuf\nChâteau Bourgneuf 伯尼府酒莊紅葡萄酒 750毫升丨Chateau Bourgneuf Red Wine 750ml\n活動價\nHK$\n434\nHK$620\n7折\n滿3件享8.5折\nChateau Margaux\nChâteau Margaux 瑪歌酒莊 紅葡萄酒 2021 750毫升丨Château Margaux Red Wine 2021 750ml\nHK$\n4680\n滿3件享8.5折\nChâteau Leoville Poyferre\nChâteau Leoville Poyferre 龍博菲酒莊紅葡萄酒 2021 750毫升丨Chateau Leoville Poyferre Red Wine 2021 750ml\nHK$\n920\n滿3件享8.5折\nChateau Mouton Rothschild\nChâteau Mouton Rothschild 木桐酒莊紅葡萄酒 2015 750毫升丨Chateau Mouton Rothschild Red Wine 2015 750ml\nHK$\n6980\n滿3件享8.5折\nChâteau Duhart Milon\nChateau Duhart Milon 杜赫美倫酒莊紅葡萄酒 2021 750毫升丨Chateau Duhart Milon Red Win"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E7%BE%8E%E9%85%92%E5%84%AA%E6%83%A0-59586",
+   "title": "202612 9週年慶-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 9週年慶\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n活動條款及細則：\n-精選干邑、威士忌、中國白酒、其他酒類低至45折！\n-領券購買滿指定金額可享高達HK$4,500優惠！\n$2,500-$120 | $4,000-$260 | $9,000-$900 | $50,000-$4,500\n(部分指定產品不適用優惠券)\n-活動優惠期：即日起至2027年1月3日。\n威士忌\n中國白酒\n干邑\n其他酒類\nBowmore\nBowmore 波摩 Frank Quitely 系列 34 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 34YO Single Malt Whisky 700ml\n活動價\nHK$\n24320\nHK$30400\n8折\nBushmills\nBushmills 布希米爾 25年單一麥芽威士忌 700毫升丨Bushmills 25YO Single Malt Whiskey 700ml\n活動價\nHK$\n4753\nHK$6790\n7折\nOld Pulteney\n富特尼 25年蘇格蘭單一麥芽威士忌\n活動價\nHK$\n4640\nHK$5800\n8折\nRoyal Brackla\nRoyal Brackla 皇家布萊克拉25年PX雪莉桶單一麥芽蘇格蘭威士忌 700毫升丨Royal Brackla 25 Year Old Single Malt Whisky PX Sherry Cask 700ml\n活動價\nHK$\n4310\nHK$5070\n8.5折\nBruichladdich\nBruichladdich 布赫拉迪 星圖11.1 單一麥芽蘇格蘭威士忌700毫升丨Bruichladdich Black Art Edition 11 Single Malt Scotch Whisky 700ml\n活動價\nHK$\n4050\nHK$4500\n9折\nThe Singleton\nSingleton 蘇格登 達夫鎮25年單一麥芽威士忌 700毫升丨The Singleton Of Dufftown 25YO Single Malt Whisky 700ml\n活動價\nHK$\n3705\nHK$4940\n7.5折\nJohnnie Walker\nJohnnie Walker 尊尼獲加喬治五世紀念版 700毫升丨John Walker & Sons King George V 700ml\n活動價\nHK$\n3267\nHK$3630\n9折\n蘇酋長 1996年單桶單一麥芽威士忌 700毫升丨Chieftain's Single Cask 1996 Single Malt Whiskey 700ml\n活動價\nHK$\n3089\nHK$5615\n5.5折\nBowmore\nBowmore 波摩 Frank Quitely 系列 24 年單一麥芽威士忌 700 毫升丨Bowmore Frank Quitely Series 24YO Single Malt Whisky 700ml\n活動價\nHK$\n2856\nHK$4080\n7折\nBallantine's\nBallantine's 百齡罈 30年威士忌 700毫升 | Ballantine's 30Yo 700ml\n活動價\nHK$\n2840\nHK$3550\n8折\nAinneamh\nAinneamh 20年單一麥芽威士忌 700毫升丨Ainneamh 20YO Si"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-%E9%A6%99%E6%AA%B3-59588",
+   "title": "202612 葡萄酒及香檳-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 葡萄酒及香檳\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n-精選葡萄酒、香檳及氣泡酒: 單件低至5折。\n- 指定產品: 2件額外9折，3件額外85折。\n(部分指定產品不適用此優惠)\n-活動優惠期：即日起至2027年1月3日。\n紅葡萄酒\n白葡萄酒\n其他葡萄酒\n香檳及氣泡酒\n滿3件享8.5折\nDal Forno Romano logo\nDal Forno Romano 達爾福諾阿瑪羅內瓦坡利切拉紅葡萄酒 2016 750毫升丨Dal Forno Romano Amarone della Valpolicella Red Wine 2016 750ml\nHK$\n2880\n滿3件享8.5折\nOrnellaia\nOrnellaia 奧納亞紅葡萄酒 2022 750毫升丨Ornellaia Red Wine 2022 750ml\nHK$\n1980\n滿3件享8.5折\nVINEDO CHADWICK\nVinedo Chadwick 查德威克紅葡萄酒 2019 750毫升丨Vinedo Chadwick Red Wine 2019 750ml\nHK$\n2650\n滿3件享8.5折\nBruno Giacosa\nBruno Giacosa 嘉科薩酒莊巴羅洛紅葡萄酒 2018 750毫升丨Bruno Giacosa Barolo Red Wine 2018 750ml\nHK$\n1480\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼一級園聖迪爾紅葡萄酒 2021 750毫升丨Domaine Anne et Hervé Sigaut Chambolle-Musigny 1er Cru Les Sentiers Red Wine 2021 750ml\nHK$\n1380\n滿3件享8.5折\nDomaine Anne et Hervé Sigaut\nDomaine Anne et Hervé Sigaut 西高特酒莊香波慕西尼紅葡萄酒 2023 750毫升丨Domaine Anne et Herve Sigaut Chambolle-Musigny Red Wine 2023 750ml\nHK$\n830\n滿3件享8.5折\nPoggio Antico\nPoggio Antico 波吉奧安蒂科布魯內羅蒙塔奇諾紅葡萄酒 2018 750毫升丨Poggio Antico Brunello di Montalcino Red Wine 2018 750ml\nHK$\n498\n滿3件享8.5折\nChâteau Cos d'Estournel\nChâteau Cos d'Estournel 愛詩途酒莊紅葡萄酒 2020 750毫升丨Château Cos d'Estournel Red Wine 2020 750ml\nHK$\n1880\n滿3件享8.5折\nLe Clarence de Haut-Brion\nLe Clarence de Haut-Brion 克拉斯奧比昂紅葡萄酒 2017 750毫升丨Le Clarence de Haut Brion Red Wine 2017 750ml\nHK$\n1250\n滿3件享8.5折\nChâteau Pichon-Longueville Lalande\nChâteau Pichon-Longueville La"
+  },
+  {
+   "url": "https://preorder.dutyzero.com.hk/showactivity/3%E5%80%8D%E7%A9%8D%E5%88%86-59669",
+   "title": "202612 中免會員3倍積分-DUTY ZERO by cdf - 機場提貨",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n202612 中免會員3倍積分\n0\n首頁\n品牌\n威士忌\n中國酒\n葡萄酒\n干邑\n香檳/氣泡酒\n氈酒/其他酒類\n食品\n本地購買\n中免會員3倍積分\n活動條款及細則：\n-選購指定美酒，享中免會員3倍積分!\n-活動優惠期：即日起至2026年12月31日。\n*3x積分僅為基本積分，不包含會員等级額外加乘積分，即每￥100人民幣即可獲得3積分。\n*優惠不適用於指定產品。活動優惠受條款及細則約束。\nLouis XIII\nLouis XIII 路易十三 經典裝干邑 700毫升 | Louis XIII The Classic Decanter 700ml\nHK$\n28500\n滿2件享7.5折\nRemy Martin\nRemy Martin 人頭馬 XO優質香檳區干邑 1公升 | Remy Martin XO 1L\nHK$\n2550\n滿2件享7.5折\nHennessy\nHennessy 軒尼詩 XO 1公升 | Hennessy XO 1L\nHK$\n2600\nThe Balvenie\nThe Balvenie 百富PX雪莉桶18年單一麥芽威士忌 700毫升 | The Balvenie Px Sherry Cask 18Yo Single Malt Whisky 700ml\n活動價\nHK$\n1428\nHK$1680\n8.5折\nGlenfiddich\nGlenfiddich 格蘭菲迪 21年 | Glenfiddich 21 Year 700ml\nHK$\n1380\n售罄\nsold out\nThe Balvenie\n百富25年珍稀融合單一麥芽威士忌丨Balvenie rare marriage 25 YO Single Malt Whisky\nHK$\n6200\nThe Singleton\n蘇格登 達夫鎮21年單一麥芽威士忌 700毫升丨The Singleton of Dufftown 21YO Sinle Malt Whisky 700ml\n活動價\nHK$\n1505\nHK$1770\n8.5折\nHennessy\nHennessy 軒尼詩 百樂廷干邑 700毫升丨Paradis 700ml\nHK$\n10140\nBowmore\nBowmore 波摩 22年蘇玳桶單一麥芽威士忌 700毫升丨Bowmore 22YO Sauternes Wine Cask Single Malt Whisky 700ml\n活動價\nHK$\n2600\nHK$4000\n6.5折\n滿2件享7.5折\nBowmore\nBowmore 波摩 19年勃艮第桶單一麥芽威士忌 700毫升丨Bowmore 19YO Burgundy Cask Single Malt Whisky 700ml\nHK$\n1600\nJohnnie Walker\nJohnnie Walker 尊尼獲加藍牌蘇格蘭威士忌 1公升丨Johnnie Walker Blue Label Blended Scotch Whisky 1L\n活動價\nHK$\n1445\nHK$1700\n8.5折\nJohnnie Walker\nJohnnie Walker 尊尼獲加 藍牌 Xordinaire 蘇格蘭威士忌 750毫升 | Johnnie Walker Blue Label Xordinaire Blended Scotch Whisky 750ml\n活動價\nHK$\n1836\nHK$2160\n8.5折\nGlenmorangie\nGlenmorangie ‌格蘭傑稀印典藏高地區單一"
   }
  ],
- "dutyzero.com.hk (by price)": [
+ "preorder.dutyzero.com.hk (by price)": [
   {
-   "url": "https://www.dutyzero.com.hk/item/p15757268",
-   "text": "Moutai\n貴州茅台 飛天53度醬香型白酒（2022年）500毫升\n活動價\nHK$\n2150\nHK$2399\n9折",
-   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/622844d83daff27124d575a7.png/webp400",
-   "title": ""
+   "url": "https://preorder.dutyzero.com.hk/item/p16167813",
+   "text": "Hibiki\nHibiki 響大師精選調和威士忌新年限量版 700毫升| Hibiki Harmony Master's Select CNY Edition 700ml\nHK$\n960",
+   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/6b0f8c730f70411b3b65e4e5.jpg/webp400",
+   "title": "",
+   "detail": {
+    "abv": 43.0,
+    "volume": 700.0
+   }
   },
   {
-   "url": "https://www.dutyzero.com.hk/item/p15806587",
-   "text": "Moutai\n貴州茅台 醇1992柔和酱香型白酒 53度 500毫升\nHK$\n770",
-   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/69b8bccd6d61d627a7547a8f.png/webp400",
-   "title": ""
+   "url": "https://preorder.dutyzero.com.hk/item/p15919844",
+   "text": "Octomore\nOctomore 16.1 單一麥芽蘇格蘭威士忌 700毫升丨Octomore 16.1 Single Malt Scotch Whisky 700ml\nHK$\n1350",
+   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/691ff6fb2f362c07cd9c5ae3.jpg/webp400",
+   "title": "",
+   "detail": {
+    "abv": 59.3,
+    "volume": 700.0
+   }
   },
   {
-   "url": "https://www.dutyzero.com.hk/showactivity/39421",
-   "text": "水井坊\n瀏覽更多\nShui Jing Fang\n水井坊 52度 白酒 750毫升\n活動價\nHK$\n957\nHK$1368\n7折",
-   "img": "https://pic.cdfmembers.com/cd/shenqimgmt/668e5b162f362c07cd976ff8.jpg",
-   "title": ""
+   "url": "https://preorder.dutyzero.com.hk/item/p16157290",
+   "text": "滿2件享9.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 13年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 13 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n625",
+   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/6adae422e559a506cf26e4a9.jpg/webp400",
+   "title": "",
+   "detail": {
+    "abv": 43.0,
+    "volume": 700.0
+   }
   },
   {
-   "url": "https://www.dutyzero.com.hk/showactivity/18582",
-   "text": "五糧液\n瀏覽更多\nWu Liang Ye\n五糧液 長城裝 52度 500毫升\nHK$\n1950\nWu Liang Ye\n五糧液 熊貓酒 52度 500毫升\nHK$\n2620",
-   "img": "https://pic.cdfmembers.com/cd/shenqimgmt/63c50ce71c39e040e6137da9.jpg",
-   "title": ""
+   "url": "https://preorder.dutyzero.com.hk/item/p16156274",
+   "text": "滿2件享7.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 19年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 19 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n2900",
+   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/6adae4806d61d627a756ed80.jpg/webp400",
+   "title": "",
+   "detail": {
+    "abv": 47.0,
+    "volume": 700.0
+   }
   },
   {
-   "url": "https://www.dutyzero.com.hk/item/p15757232",
-   "text": "Wu Liang Ye\n五糧液 長城裝 52度 500毫升\nHK$\n1950",
-   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/66e3be12861d3b4f086e3443.jpg/webp400",
-   "title": ""
+   "url": "https://preorder.dutyzero.com.hk/item/p16157288",
+   "text": "滿2件享8.5折\nThe Dalmore\nThe Dalmore 大摩 時光的旅程 16年PX雪莉桶單一麥芽威士忌 700毫升 【旅遊零售限定】丨The Dalmore Anthology 16 Years Old PX Single Malt Whisky 700ml 【Travel Exclusive】\nHK$\n1290",
+   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/6adae467e559a506cf26e4ac.jpg/webp400",
+   "title": "",
+   "detail": {
+    "abv": 46.0,
+    "volume": 700.0
+   }
   }
  ],
  "dutyzero links": [
   {
-   "page": "https://www.dutyzero.com.hk/showactivity/中國酒-18566",
+   "page": "https://preorder.dutyzero.com.hk/showactivity/威士忌-21029",
    "patterns": {
     "/": [
      [
@@ -305,67 +612,53 @@
      ],
      [
       "",
-      "https://www.dutyzero.com.hk/"
+      "https://preorder.dutyzero.com.hk/"
      ]
     ],
     "/brands": [
      [
       "品牌",
-      "https://www.dutyzero.com.hk/brands"
+      "https://preorder.dutyzero.com.hk/brands"
      ]
     ],
     "/showactivity": [
      [
+      "威士忌",
+      "https://preorder.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-21029"
+     ],
+     [
       "中國酒",
-      "https://www.dutyzero.com.hk/showactivity/%E4%B8%AD%E5%9C%8B%E9%85%92-18566"
+      "https://preorder.dutyzero.com.hk/showactivity/%E4%B8%AD%E5%9C%8B%E9%85%92-21032"
      ],
      [
       "葡萄酒",
-      "https://www.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-22911"
-     ],
-     [
-      "威士忌",
-      "https://www.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-18623"
+      "https://preorder.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-21037"
      ]
     ],
     "/home": [
      [
-      "機場預購",
-      "https://pre-order.dutyzero.com.hk/home"
-     ]
-    ],
-    "/brand": [
-     [
-      "食品",
-      "https://www.dutyzero.com.hk/brand/%E9%A3%9F%E5%93%81-31772"
-     ],
-     [
-      "點擊查看",
-      "https://www.dutyzero.com.hk/brand/Moutai-27173"
-     ],
-     [
-      "點擊查看",
-      "https://www.dutyzero.com.hk/brand/Shui-Jing-Fang-28090"
+      "本地購買",
+      "https://www.dutyzero.com.hk/home"
      ]
     ],
     "/item": [
      [
-      "Moutai\n貴州茅台 飛天53度醬香型",
-      "https://www.dutyzero.com.hk/item/p15757268"
+      "Hibiki\nHibiki 響大師精選調",
+      "https://preorder.dutyzero.com.hk/item/p16167813"
      ],
      [
-      "Moutai\n貴州茅台 醇1992柔和酱",
-      "https://www.dutyzero.com.hk/item/p15806587"
+      "Octomore\nOctomore 16",
+      "https://preorder.dutyzero.com.hk/item/p15919844"
      ],
      [
-      "Shui Jing Fang\n水井坊 5",
-      "https://www.dutyzero.com.hk/item/p15757387"
+      "滿2件享9.5折\nThe Dalmore",
+      "https://preorder.dutyzero.com.hk/item/p16157290"
      ]
     ]
    }
   },
   {
-   "page": "https://www.dutyzero.com.hk/showactivity/葡萄酒-22911",
+   "page": "https://preorder.dutyzero.com.hk/showactivity/中國酒-21032",
    "patterns": {
     "/": [
      [
@@ -374,67 +667,53 @@
      ],
      [
       "",
-      "https://www.dutyzero.com.hk/"
+      "https://preorder.dutyzero.com.hk/"
      ]
     ],
     "/brands": [
      [
       "品牌",
-      "https://www.dutyzero.com.hk/brands"
+      "https://preorder.dutyzero.com.hk/brands"
      ]
     ],
     "/showactivity": [
      [
+      "威士忌",
+      "https://preorder.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-21029"
+     ],
+     [
       "中國酒",
-      "https://www.dutyzero.com.hk/showactivity/%E4%B8%AD%E5%9C%8B%E9%85%92-18566"
+      "https://preorder.dutyzero.com.hk/showactivity/%E4%B8%AD%E5%9C%8B%E9%85%92-21032"
      ],
      [
       "葡萄酒",
-      "https://www.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-22911"
-     ],
-     [
-      "威士忌",
-      "https://www.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-18623"
+      "https://preorder.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-21037"
      ]
     ],
     "/home": [
      [
-      "機場預購",
-      "https://pre-order.dutyzero.com.hk/home"
-     ]
-    ],
-    "/brand": [
-     [
-      "食品",
-      "https://www.dutyzero.com.hk/brand/%E9%A3%9F%E5%93%81-31772"
-     ],
-     [
-      "點擊查看",
-      "https://www.dutyzero.com.hk/brand/Penfolds-14303"
-     ],
-     [
-      "點擊查看",
-      "https://www.dutyzero.com.hk/brand/Masi-30942"
+      "本地購買",
+      "https://www.dutyzero.com.hk/home"
      ]
     ],
     "/item": [
      [
-      "滿6件享8折\n滿贈活動\nPenfolds",
-      "https://www.dutyzero.com.hk/item/p15996465"
+      "Moutai\n53度貴州茅台酒 2020",
+      "https://preorder.dutyzero.com.hk/item/p16152146"
      ],
      [
-      "滿6件享8折\n滿贈活動\nPenfolds",
-      "https://www.dutyzero.com.hk/item/p15996464"
+      "Tapai\nTapai 塔牌紹興酒本酒 ",
+      "https://preorder.dutyzero.com.hk/item/p16146925"
      ],
      [
-      "滿6件享8折\n滿贈活動\nMasi\nMas",
-      "https://www.dutyzero.com.hk/item/p15772825"
+      "滿2件減HK$104\nMoutai\nMo",
+      "https://preorder.dutyzero.com.hk/item/p16119968"
      ]
     ]
    }
   },
   {
-   "page": "https://www.dutyzero.com.hk/showactivity/威士忌-18623",
+   "page": "https://preorder.dutyzero.com.hk/showactivity/葡萄酒-21037",
    "patterns": {
     "/": [
      [
@@ -443,211 +722,157 @@
      ],
      [
       "",
-      "https://www.dutyzero.com.hk/"
+      "https://preorder.dutyzero.com.hk/"
      ]
     ],
     "/brands": [
      [
       "品牌",
-      "https://www.dutyzero.com.hk/brands"
+      "https://preorder.dutyzero.com.hk/brands"
      ]
     ],
     "/showactivity": [
      [
+      "威士忌",
+      "https://preorder.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-21029"
+     ],
+     [
       "中國酒",
-      "https://www.dutyzero.com.hk/showactivity/%E4%B8%AD%E5%9C%8B%E9%85%92-18566"
+      "https://preorder.dutyzero.com.hk/showactivity/%E4%B8%AD%E5%9C%8B%E9%85%92-21032"
      ],
      [
       "葡萄酒",
-      "https://www.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-22911"
-     ],
-     [
-      "威士忌",
-      "https://www.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-18623"
+      "https://preorder.dutyzero.com.hk/showactivity/%E8%91%A1%E8%90%84%E9%85%92-21037"
      ]
     ],
     "/home": [
      [
-      "機場預購",
-      "https://pre-order.dutyzero.com.hk/home"
-     ]
-    ],
-    "/brand": [
-     [
-      "食品",
-      "https://www.dutyzero.com.hk/brand/%E9%A3%9F%E5%93%81-31772"
-     ],
-     [
-      "點擊查看",
-      "https://www.dutyzero.com.hk/brand/The-Singleton-30932"
-     ],
-     [
-      "點擊查看",
-      "https://www.dutyzero.com.hk/brand/The-Macallan-27936"
+      "本地購買",
+      "https://www.dutyzero.com.hk/home"
      ]
     ],
     "/item": [
      [
-      "The Macallan\nThe Mac",
-      "https://www.dutyzero.com.hk/item/p15824083"
+      "滿3件享8.5折\nDal Forno R",
+      "https://preorder.dutyzero.com.hk/item/p16156275"
      ],
      [
-      "The Macallan\nThe Mac",
-      "https://www.dutyzero.com.hk/item/p15828207"
+      "滿3件享8.5折\nOrnellaia\nO",
+      "https://preorder.dutyzero.com.hk/item/p16157292"
      ],
      [
-      "The Macallan\nThe Mac",
-      "https://www.dutyzero.com.hk/item/p15832729"
+      "滿3件享8.5折\nChateau D'Y",
+      "https://preorder.dutyzero.com.hk/item/p16158037"
      ]
     ]
    }
   }
  ],
+ "dutyzero.com.hk": [],
  "dutyzero.com.hk (no cards)": [
-  {
-   "url": "https://www.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-18623",
-   "title": "威士忌-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n威士忌\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n精選威士忌品牌\n麥卡倫\nThe Macallan\nThe Macallan 麥卡倫 Harmony系列單一麥芽威士忌 700毫升 | The Macallan Harmony Collection Intense Arabica 700ml\n活動價\nHK$\n1596\nHK$2280\n7折\nThe Macallan\nThe Macallan 麥卡倫 雪莉橡木桶12年單一麥芽蘇格蘭威士忌700 毫升 | The Macallan 12 Years Old Highland Single Malt Sherry Oak Cask 700ml\nHK$\n800\nThe Macallan\nThe Macallan 麥卡倫 15 年高地單一麥芽雙桶威士忌 700毫升 | The Macallan 15 Years Old Highland Single Malt Double Cask 700ml\n活動價\nHK$\n1263\nHK$1330\n9.5折\nThe Macallan\nThe Macallan 麥卡倫18年雙桶單一麥芽威士忌 700毫升 | The Macallan 18 Years Old Highland Single Malt Double Cask\nHK$\n2920\n格蘭菲迪\nGlenfiddich\nGlenfiddich 格蘭菲迪 21年單一麥芽威士忌 700毫升 | Glenfiddich 21YO Scotch Single Malt Whisky 700ml\n活動價\nHK$\n1625\nHK$2500\n6.5折\nGlenfiddich\nGlenfiddich 格蘭菲迪12年單一麥芽蘇格蘭威士忌 700毫升 | Glenfiddich 12 Years Single Malt Scotch Whisky 700ml\n活動價\nHK$\n418\nHK$440\n9.5折\nGlenfiddich\nGlenfiddich 格蘭菲迪 30年單一純麥威士忌 700毫升 | Glenfiddich 30YO Single Malt Whisky 700ml\nHK$\n9800\n傑克丹尼\nJack Daniel's\nJack Daniel's 傑克丹尼火焰威士忌1公升 | Jack Daniel's Tennessee Fire 1L\n活動價\nHK$\n236\nHK$338\n7折\nJack Daniel's\nJack Daniel's 傑克丹尼紳士傑克威士忌 700毫升 | Jack Danielʼs Gentleman Jack Whiskey 700ml\nHK$\n455\nJack Daniel's\nJack Daniel's 傑克丹尼No.27金裝田納西威士忌 700毫升 | Jack Daniel's No. 27 Gold Tennessee Whiskey 700ml\n活動價\nHK$\n455\nHK$700\n6.5折\nJack Daniel's\nJack Daniel's 傑克丹尼辛納屈特選威士忌1公升 | Jack Daniel's Sinatra Select Whisky 1L\n活動價\nHK$\n880\nHK$1100\n8折\n布萊迪\nBruichladdich\nBruichladdich 布萊迪 艾雷島大麥單一純麥威士忌 700毫升 | Bruichladdich Islay"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/showactivity/%E5%B9%B2%E9%82%91-23089",
-   "title": "干邑-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n干邑\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n精選品牌\n至醇干邑\nMartell\nMartell 馬爹利尚選XXO 700毫升 | Martell Chanteloup XXO 700ml\nHK$\n5000\nRemy Martin\nRemy Martin 人頭馬特級干邑 700毫升 | Remy Martin Club 700ml\n活動價\nHK$\n792\nHK$880\n9折\nRemy Martin\nRemy Martin 人頭馬XO 700毫升 | Remy Martin XO 700ml\n活動價\nHK$\n1981\nHK$2330\n8.5折\nRemy Martin\nRemy Martin 人頭馬V.S.O.P 700毫升 | Remy Martin V.S.O.P 700ml\nHK$\n590\n為您推薦更多美酒\n滿港幣900享本地配送免運費！\n威士忌\n葡萄酒\n威士忌\n葡萄酒\nThe Singleton\n【優惠組合】Singleton 蘇格登 25 年 單一麥芽威士忌 700毫升 & Singleton 蘇格登 21年 單一麥芽威士忌 700毫升\n活動價\nHK$\n3603\nHK$6550\n5.5折\nGlenfiddich\nGlenfiddich 格蘭菲迪15年VAT 3單一麥芽蘇格蘭威士忌 700毫升 | Glenfiddich Vat #3 15YO Single Malt Scotch Whisky 700ml\n活動價\nHK$\n684\nHK$720\n9.5折\nThe Balvenie\nThe Balvenie 百富12年蒙地亞甜酒桶單一麥芽蘇格蘭威士忌 700毫升 | The Balvenie 12YO Montilla Wine Cask 700ml\nHK$\n690\nThe Balvenie\nBalvenie 百富15年馬德拉桶倪傳君版單一麥芽蘇格蘭威士忌 700毫升 | Balvenie 15Years Old Victo Ngai 700ml\n活動價\nHK$\n1140\nHK$1200\n9.5折\nThe Singleton\nSingleton 蘇格登12年單一麥芽蘇格蘭威士忌 700毫升 | Singleton of Glendullan 12 Years Old 700ml\n活動價\nHK$\n494\nHK$520\n9.5折\nTomintoul\nTomintoul 托明多 1998 初次波本桶單桶單一麥芽威士忌 桶號(18/439)-17 | Tomintoul 1998 First Fill Bourbon Barrel Single Cask Single Malt Whisky Cask NO. (18/439)-17\nHK$\n3825\nThe Balvenie\nThe Balvenie 14年泥煤單一麥芽威士忌 700毫升 | The Balvenie 14 Y Stories Series Single Malt Scotch Whisky 700ml\nHK$\n995\nThe Singleton\nSingleton 蘇格登14年 2024珍藏限量版單一麥芽威士忌 700毫升 | Singleton 14 Year Old Autumn Walk Special Releases 2024 700ml\n活動價\nHK$\n1106\nHK$1228\n9折\nBowmore\nBowmore 波摩19年單一麥芽蘇格蘭"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/showactivity/%E6%B0%88%E9%85%92-%E5%85%B6%E4%BB%96%E9%85%92%E9%A1%9E-43797",
-   "title": "氈酒 & 其他酒類-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n氈酒 & 其他酒類\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n精選品牌\n四柱\n四項基柱成就一瓶佳釀。當初酒廠以四柱為名，意指蒸餾器、雅拉河谷純淨水質、植物原料、以及製酒人們的熱情，這四個成就四柱氈酒的關鍵要素。\nFour Pillars\nFour Pillars 四柱 血紅設拉子氈酒 1公升 | Four Pillars Bloody Shiraz Gin 1L\n活動價\nHK$\n306\nHK$510\n6折\nFour Pillars\nFour Pillars 四柱海軍強度氈酒 1公升 | Four Pillars Navy Strength Gin 1L\n活動價\nHK$\n309\nHK$515\n6折\nFour Pillars\nFour Pillars 四柱橄欖葉氈酒 700毫升 | Four Pillars Olive Gin 700ml\n活動價\nHK$\n345\nHK$575\n6折\n百加得\n百加得（Bacardi）是世界最大的私有烈酒廠商，產品包括百加得陳釀（Bacardi Superior）和百加得151品牌的朗姆酒等。\nBacardi\nBacardi 百加得金蘭姆酒 1公升 | Bacardi Carta Oro Rum 1L\n活動價\nHK$\n127\nHK$212\n6折\nBacardi\nBacardi 百加得白蘭姆酒 1公升 | Bacardi Carta Blanca White Rum 1L\nHK$\n165\n氈酒\n⁡Gin\n伏特加\n⁡Vodka\n朗姆酒\nRum\n其他\nOthers\n氈酒\n⁡Gin\n伏特加\n⁡Vodka\n朗姆酒\nRum\n其他\nOthers\nBombay Sapphire\nBombay Sapphire 孟買藍寶石 星辰琴酒 700毫升 | Star Of Bombay Gin 700ml\n活動價\nHK$\n298\nHK$498\n6折\nBombay Sapphire\nBombay Sapphire 孟買藍寶石 星辰琴酒 700毫升 | Star Of Bombay Gin 700ml\n活動價\nHK$\n298\nHK$498\n6折\nRoku\n【買一送一】Roku 六 日本氈酒 700毫升\n活動價\nHK$\n490\nHK$980\n5折\nSakurao\n【買一送一】Sakurao 櫻尾 限量版氈酒 700毫升\n活動價\nHK$\n850\nHK$1700\n5折\nSIPSMITH\n【買一送一】Sipsmith 希普史密斯 倫敦 氈酒 700毫升\n活動價\nHK$\n480\nHK$960\n5折\nBombay Sapphire\n【買一送一】Star of Bombay 孟買之星 氈酒 1公升\n活動價\nHK$\n395\nHK$790\n5折\nBeefeater\n【買一送一】Beefeater 必富達24 金酒 1公升\n活動價\nHK$\n270\nHK$540\n5折\nFour Pillars\n【買一送一】Four Pillars四柱 珍稀氈酒 700毫升\n活動價\nHK$\n488\nHK$976\n5折\nSIPSMITH\n【買一送一】Sipsmith 希普史密斯 VJOP氈酒 700毫升\nHK$\n1376\nFour Pillars\n【買一送一】Four Pillars 四柱海軍強度氈酒 700毫升\n活動價\nHK$\n638\nHK$1276\n5折\n【買一送一】Scapegrace 極惡經典氈酒1公升\n活動價\nHK$\n405\nHK$810\n5折\nMat"
-  },
   {
    "url": "https://www.dutyzero.com.hk/showactivity/%E5%A8%81%E5%A3%AB%E5%BF%8C-11828",
    "title": "威士忌-DUTY ZERO by cdf",
    "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n威士忌\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n品牌\nJack Daniel's\n倉吉\n松井\nChivas Regal\n布萊迪\nMars\nPenderyn\n格蘭傑\nThe Glenlivet\n格蘭莫雷\n格蘭菲迪\nHighland Park\nAultmore\n戶河內\n鳥取\n更多 \n分類\n威士忌其他酒水\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nMatsui\nThe Matsui 松井櫻花木桶單一麥芽威士忌700毫升 | The Matsui Sakura Cask Single Malt Whisky 700ml\n活動價\nHK$\n490\nHK$980\n5折\nMatsui\nThe Matsui 松井泥煤單一麥芽日本威士忌 700毫升 | The Matsui Peated Single Malt Whisky 700ml\n活動價\nHK$\n337\nHK$750\n4.5折\nMatsui\nThe Matsui 松井水楢桶單一麥芽威士 700毫升 | Matsui Single Malt Whisky The Matsui Mizunar 700ml\n活動價\nHK$\n539\nHK$980\n5.5折\nGlen Moray\nGlen Moray 格蘭莫雷 25年單一麥芽威士忌 700毫升 | Glen Moray 25 YO Portwood Finish Single Malt Scotch Whisky 700ml\n活動價\nHK$\n2040\nHK$3400\n6折\nJack Daniel's\nJack Daniel's 傑克丹尼火焰威士忌1公升 | Jack Daniel's Tennessee Fire 1L\n活動價\nHK$\n236\nHK$338\n7折\nPenderyn\nPenderyn 威爾斯潘德林馬德拉桶單一純麥威士忌700毫升 | Penderyn Madeira Single Malt Cask Whisky 700ml\n活動價\nHK$\n368\nHK$490\n7.5折\nChivas Regal\nChivas Regal 芝華士18年蘇格蘭威士忌 700毫升 | Chivas 18YO Blended Scotch Whisky 700ml\n活動價\nHK$\n560\nHK$700\n8折\nHighland Park\nHighland Park 高原騎士 16年 雄鷹 單一麥芽威士忌 700毫升 | Highland Park Wings Eagle 16YO 700ml\n活動價\nHK$\n742\nHK$990\n7.5折\nChivas Regal\nChivas Regal 芝華士水楢威士忌 700毫升 | Chivas Mizunara Whisky 700ml\nHK$\n580\nMars\nMars 日本和美人氈酒 700毫升 | Mars Japanese Gin Wabigin 700ml\nHK$\n430\nKurayoshi\nThe Kurayosh 倉吉18年純麥威士忌700毫升 | The Kurayoshi 18 YO Matsui Pure Malt Whisky 700ml\n活動價\nHK$\n1722\nHK$2650\n6.5折\nPenderyn\nPenderyn 威爾斯潘德林法拉第單一純麥威士忌 700毫升 |Faraday Single Malt Welsh Whisky 700ml\n活動價\nHK$\n435\nHK$58"
+  }
+ ],
+ "dutyzero.com.hk (by price)": [
+  {
+   "url": "https://www.dutyzero.com.hk/item/p15743309",
+   "text": "Matsui\nThe Matsui 松井櫻花木桶單一麥芽威士忌700毫升 | The Matsui Sakura Cask Single Malt Whisky 700ml\n活動價\nHK$\n490\nHK$980\n5折",
+   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/6228455bde8ebe338622820a.png/webp400",
+   "title": "",
+   "detail": {
+    "abv": 48.0,
+    "volume": 700.0
+   }
   },
   {
-   "url": "https://www.dutyzero.com.hk/showactivity/%E5%84%AA%E6%83%A0%E7%B5%84%E5%90%88-58225",
-   "title": "網店限定優惠組合-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n網店限定優惠組合\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n網店限定優惠組合\n活動條款及細則：\n- 精選優惠組合，低至5折。\n- 組合優惠不參與其他形式優惠活動。\n- 活動優惠期：即日起至2026年12月31日。\nDom Perignon\n【優惠組合】 Dom Pérignon 唐培里儂 年份香檳 750毫升 & Napa Bridge 格蘭納帕酒莊 納帕橋赤霞珠紅葡萄酒 750毫升\n活動價\nHK$\n1720\nHK$2698\n6.4折\nThe Singleton\n【優惠組合】Singleton 蘇格登 25 年 單一麥芽威士忌 700毫升 & Singleton 蘇格登 21年 單一麥芽威士忌 700毫升\n活動價\nHK$\n3603\nHK$6550\n5.5折\nDom Perignon\n【優惠組合】Coup de Foudre 赤霞珠紅葡萄酒 750毫升 & Dom Pérignon 唐培里儂 年份香檳 750毫升\n活動價\nHK$\n1800\nHK$2570\n7折\n【優惠組合】Dom Ruinart 玫瑰香檳 750毫升 & Henri Giraud 亨利吉羅 橡木桶陳釀混合桃紅香檳 750毫升\n活動價\nHK$\n2957\nHK$4550\n6.5折\n【優惠組合】Delamotte 德拉夢白中白香檳 750毫升*2枝 & Dom Pérignon 唐培里儂 年份香檳 750毫升\n活動價\nHK$\n1900\nHK$3000\n6.3折\n【優惠組合】五糧液 濃香型白酒 52度 500毫升 & 洋河 藍色經典 夢之藍M6 40.8度白酒 500毫升\n活動價\nHK$\n1820\nHK$3640\n5折\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
+   "url": "https://www.dutyzero.com.hk/item/p15758031",
+   "text": "Matsui\nThe Matsui 松井泥煤單一麥芽日本威士忌 700毫升 | The Matsui Peated Single Malt Whisky 700ml\n活動價\nHK$\n337\nHK$750\n4.5折",
+   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/6228455b2794a275218b78f4.png/webp400",
+   "title": "",
+   "detail": {
+    "abv": 48.0,
+    "volume": 700.0
+   }
   },
   {
-   "url": "https://www.dutyzero.com.hk/showactivity/%E7%83%88%E9%85%92%E7%8B%82%E6%AD%A1-58230",
-   "title": "9週年烈酒狂歡-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n9週年烈酒狂歡\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n活動條款及細則：\n- 臻選威士忌、干邑、中國白酒，低至45折。\n消費淨額滿HK$999，領券額外減HK$80\n消費淨額滿HK$1,999，領券額外減HK$200\n消費淨額滿HK$2,999，領券額外減HK$450\n- 活動優惠期：即日起至2026年12月31日。\n- 活動受條款及細則約束。\n威士忌\n干邑\n中國白酒\n威士忌\n干邑\n中國白酒\nThe Macallan\nThe Macallan 麥卡倫18年雙桶單一麥芽威士忌 700毫升 | The Macallan 18 Years Old Highland Single Malt Double Cask\nHK$\n2920\nThe Macallan\nThe Macallan 麥卡倫 15 年高地單一麥芽雙桶威士忌 700毫升 | The Macallan 15 Years Old Highland Single Malt Double Cask 700ml\n活動價\nHK$\n1263\nHK$1330\n9.5折\nThe Singleton\nSingleton 蘇格登14年 2024珍藏限量版單一麥芽威士忌 700毫升 | Singleton 14 Year Old Autumn Walk Special Releases 2024 700ml\n活動價\nHK$\n1106\nHK$1228\n9折\nThe Macallan\nThe Macallan 麥卡倫 雪莉橡木桶12年單一麥芽蘇格蘭威士忌700 毫升 | The Macallan 12 Years Old Highland Single Malt Sherry Oak Cask 700ml\nHK$\n800\nThe Dalmore\nThe Dalmore 大摩 25年單一麥芽威士忌 | The Dalmore 25YO Single Malt Whisky 700ml\n活動價\nHK$\n16200\nHK$18000\n9折\nYAMAZAKI\nYamazaki 山崎 18年陳釀威士忌 700毫升丨Yamazaki 18YO 700ml\nHK$\n9680\nJohnnie Walker\nJohnnie Walker 尊尼獲加珍藏金牌蘇格蘭威士忌 750毫升| Johnnie Walker Gold Label Reserve Scotch Whisky 750ml\nHK$\n455\nThe Macallan\nThe Macallan 麥卡倫 三十年雪莉雙桶 單一麥芽威士忌 700毫升 | The Macallan Double Cask 30YO 700ml\n活動價\nHK$\n31500\nHK$35000\n9折\nHAKUSHU\nHakushu 白州酒窖珍藏日本單一麥芽威士忌 700毫升 | Hakushu Distiller's Reserve Japanese Single Malt Whisky 700ml\n活動價\nHK$\n920\nHK$1150\n8折\nGlenmorangie\nGlenmorangie 格蘭傑 18年單一麥芽威士忌 700毫升 | Glenmorangie 18 Year Old 700ml\n活動價\nHK$\n1104\nHK$1380\n8折\nChivas Regal\nChivas Regal 芝華士18年蘇格蘭威士忌 700毫升 | Chivas 18YO Blend"
+   "url": "https://www.dutyzero.com.hk/item/p15743840",
+   "text": "Matsui\nThe Matsui 松井水楢桶單一麥芽威士 700毫升 | Matsui Single Malt Whisky The Matsui Mizunar 700ml\n活動價\nHK$\n539\nHK$980\n5.5折",
+   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/66e3c3af1c39e040e618464e.jpg/webp400",
+   "title": "",
+   "detail": {
+    "abv": 48.0,
+    "volume": 700.0
+   }
   },
   {
-   "url": "https://www.dutyzero.com.hk/showactivity/%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80-58808",
-   "title": "網店限定買一送一-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n網店限定買一送一\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n活動條款及細則：\n- 精選烈酒，買一送一！\n- 不參與其他形式優惠活動。\n- 活動優惠期：即日起至2026年12月31日。\nBacardi\n【買一送一】Bacardi 百加得16年特級珍藏蘭姆酒1公升\n活動價\nHK$\n825\nHK$1650\n5折\nBelvedere\n【買一送一】Belvedere 雪樹煙燻森林伏特加 1公升\n活動價\nHK$\n460\nHK$920\n5折\nCiroc\n【買一送一】Ciroc 詩珞珂椰子伏特加 1公升\n活動價\nHK$\n365\nHK$730\n5折\nRoku\n【買一送一】Roku 六 日本氈酒 700毫升\n活動價\nHK$\n490\nHK$980\n5折\nSakurao\n【買一送一】Sakurao 櫻尾 限量版氈酒 700毫升\n活動價\nHK$\n850\nHK$1700\n5折\nSIPSMITH\n【買一送一】Sipsmith 希普史密斯 倫敦 氈酒 700毫升\n活動價\nHK$\n480\nHK$960\n5折\nBeefeater\n【買一送一】Beefeater 必富達24 金酒 1公升\n活動價\nHK$\n270\nHK$540\n5折\nFour Pillars\n【買一送一】Four Pillars 四柱海軍強度氈酒 700毫升\n活動價\nHK$\n638\nHK$1276\n5折\nFour Pillars\n【買一送一】Four Pillars四柱 珍稀氈酒 700毫升\n活動價\nHK$\n488\nHK$976\n5折\nBombay Sapphire\n【買一送一】Star of Bombay 孟買之星 氈酒 1公升\n活動價\nHK$\n395\nHK$790\n5折\n【買一送一】Scapegrace 極惡經典氈酒1公升\n活動價\nHK$\n405\nHK$810\n5折\nMount Gay\n【買一送一】Mount Gay 摩亞1703大師精選朗姆酒 700毫升\n活動價\nHK$\n2900\nHK$5800\n5折\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
+   "url": "https://www.dutyzero.com.hk/item/p15743305",
+   "text": "Glen Moray\nGlen Moray 格蘭莫雷 25年單一麥芽威士忌 700毫升 | Glen Moray 25 YO Portwood Finish Single Malt Scotch Whisky 700ml\n活動價\nHK$\n2040\nHK$3400\n6折",
+   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/6228452434f7df36c53d43c8.jpg/webp400",
+   "title": "",
+   "detail": {
+    "abv": 43.0,
+    "volume": 700.0
+   }
   },
   {
-   "url": "https://www.dutyzero.com.hk/brand/Moutai-27173",
-   "title": "茅台-Moutai-moutai-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\n茅台\n\n茅台\n\n國家：中國 在售2件商品\n\n品牌\n茅台\n分類\n中國酒\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nMoutai\n貴州茅台 飛天53度醬香型白酒（2022年）500毫升\n活動價\nHK$\n2150\nHK$2399\n9折\nMoutai\n貴州茅台 醇1992柔和酱香型白酒 53度 500毫升\nHK$\n770\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
+   "url": "https://www.dutyzero.com.hk/item/p15757079",
+   "text": "Jack Daniel's\nJack Daniel's 傑克丹尼火焰威士忌1公升 | Jack Daniel's Tennessee Fire 1L\n活動價\nHK$\n236\nHK$338\n7折",
+   "img": "https://pic.cdfmembers.com/cd/shenqiProduct/622847663daff27124d58541.jpg/webp400",
+   "title": "",
+   "detail": {
+    "abv": 35.0
+   }
+  }
+ ],
+ "dutyzero item": [
+  {
+   "url": "https://preorder.dutyzero.com.hk/item/p16167813",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n搜索\n香水   |  威士忌   |  山崎   |  香槟   |  茅台   |  kavalan   |  Hibiki   |  香煙   |  小拉菲   |  Glenfiddich\n購物車0件\n您的位置：\n首頁\n響\nHibiki 響大師精選調和威士忌新年限量版 700毫升| Hibiki Harmony Master's Select CNY Edition 700ml\n分享\n 收藏\nHibiki 響大師精選調和威士忌新年限量版 700毫升| Hibiki Harmony Master's Select CNY Edition 700ml\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n價格\nHK$\n960\ncdf會員\n開通會員，取得專屬權益\n立即開通\n積分\n參與積分贈送和抵扣\n配送\n僅支持自提\n數量\n限購1件\n提貨點\n出發層 - 提貨點\n到達層 - 提貨點\n如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\n 加入購物車\n立即購買\nDUTY ZERO by cdf - 機場提貨\n商品數量975\n進店逛逛\n響\n在售商品 6 件\n查看更多\n商品詳情\n圖文詳情\n商品參數\n品牌\nHibiki\n酒精度\n43\n容量\n700毫升\n產地\n日本\n商品介紹\n大師精選混合威士忌完美呈現了日本大自然與工藝之間的和諧關係，絕無僅有。香甜雪梨酒不但帶出了精緻和諧的表現，味道還清爽多變。混合了超過10款麥芽與穀物的威士忌，創造明亮和諧的味道與香氣。\n關於DUTY ZERO by cdf 線上機場預購\n條款及細則\n常見問題\n提貨須知\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n門店資料\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部\n歡迎進入\nDUTY ZERO by cdf 網店\n請先選擇購買方式\n本地購買\n機場提貨\n出發層 - 提貨點\n到達層 - 提貨點\n若您購買酒類產品，請注意：\n如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\n確定"
   },
   {
-   "url": "https://www.dutyzero.com.hk/brand/Shui-Jing-Fang-28090",
-   "title": "水井坊-Shui Jing Fang-shui_jing_fang-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nShui Jing Fang\n\nShui Jing Fang\n\n國家：中國 在售2件商品\n\n品牌\nShui Jing Fang\n分類\n中國酒\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nShui Jing Fang\n水井坊 52度白酒 500毫升\n活動價\nHK$\n867\nHK$1020\n8.5折\nShui Jing Fang\n水井坊 52度 白酒 750毫升\n活動價\nHK$\n957\nHK$1368\n7折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
+   "url": "https://preorder.dutyzero.com.hk/item/p15919844",
+   "text": "中国香港\nDUTY ZERO by cdf\n機場提貨\n繁體中文\n登錄\n註冊\n收藏\n搜索\n香水   |  威士忌   |  山崎   |  香槟   |  茅台   |  kavalan   |  Hibiki   |  香煙   |  小拉菲   |  Glenfiddich\n購物車0件\n您的位置：\n首頁\nOctomore\nOctomore 16.1 單一麥芽蘇格蘭威士忌 700毫升丨Octomore 16.1 Single Malt Scotch Whisky 700ml\n分享\n 收藏\nOctomore 16.1 單一麥芽蘇格蘭威士忌 700毫升丨Octomore 16.1 Single Malt Scotch Whisky 700ml\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n價格\nHK$\n1350\ncdf會員\n開通會員，取得專屬權益\n立即開通\n積分\n參與積分贈送和抵扣\n配送\n僅支持自提\n數量\n提貨點\n出發層 - 提貨點\n到達層 - 提貨點\n如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\n 加入購物車\n立即購買\nDUTY ZERO by cdf - 機場提貨\n商品數量975\n進店逛逛\nOctomore\n在售商品 1 件\n查看更多\n商品詳情\n圖文詳情\n商品參數\n品牌\nOctomore\n酒精度\n59.3\n容量\n700毫升\n產地\n蘇格蘭\n商品介紹\nOctomore 16.1採用 100% 蘇格蘭大陸協奏曲大麥釀造，泥煤酚達到 101.4 PPM，並在橡木桶中陳釀 5 年，酒精度為 59.3%。這款優雅的酒體在初裝波本桶中陳釀，帶來濃鬱的泥煤煙燻氣息，口感細膩得令人驚喜。鹹焦糖、蜜瓜和杏子的芬芳，交織著巧克力和椰子的芬芳，伴隨著柔和的泥土礦物感和悠長的煙燻味。\n關於DUTY ZERO by cdf 線上機場預購\n條款及細則\n常見問題\n提貨須知\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n門店資料\n根據香港法律，不得在業務過程中，向未成年人售賣或供應令人醺醉的酒類。\nUnder the law of Hong Kong, intoxicating liquor must not be sold or supplied to a minor in the course of business.\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部\n歡迎進入\nDUTY ZERO by cdf 網店\n請先選擇購買方式\n本地購買\n機場提貨\n出發層 - 提貨點\n到達層 - 提貨點\n若您購買酒類產品，請注意：\n如選擇到達層提貨，每張訂單只可包括1瓶酒精度高於30度及不多於1公升的烈酒商品\n確定"
+  }
+ ],
+ "my9 page": [
+  {
+   "url": "https://www.my9.com.tw/products/詩貝-12年-金色薄霧第二版-spey-golden-mist-12y-2nd-limited-edition",
+   "hits": [
+    "蒂芬妮月亮寶石夢幻藍瓶 佳節時刻就要喝香檳！ 琴珮娜香檳 MY9享好禮🎁 附精美好禮香檳氣泡一次看 精選禮盒專區 品酒會/活動專區 活動資訊/會後分享一次看 無酒精 礦泉水及氣泡水 碳酸飲料及能量飲料 所有無酒精一次看 迷你酒 迷你酒 客服中心 詢問單流程 退換貨說明 品質保證 配送資訊 FAQ常見問題 關於買酒網 關於買",
+    "珮娜香檳 MY9享好禮🎁 附精美好禮香檳氣泡一次看 精選禮盒專區 品酒會/活動專區 活動資訊/會後分享一次看 無酒精 礦泉水及氣泡水 碳酸飲料及能量飲料 所有無酒精一次看 迷你酒 迷你酒 客服中心 詢問單流程 退換貨說明 品質保證 配送資訊 FAQ常見問題 關於買酒網 關於買酒網 媒體報導 和我們合作 人才招募 和我們聯絡",
+    "記中🍶 新品優惠 威士忌 葡萄酒 調烈酒 白蘭地 中式白酒 看所有中式白酒產品 > 金門高粱 限量中式白酒 中式白酒禮盒 清酒燒酎 香檳氣泡酒 果實酒 啤酒 無酒精 看所有無酒精產品 > 礦泉水及氣泡水 碳酸飲料及能量飲料 交換禮物送出滿滿蘋果香🍎 聖誕奶酒來一口暖意擴散🍫 柑橘金箔雪花酒強勢回歸✨ 聖誕就選來自雪國的心意",
+    "惠 威士忌 葡萄酒 調烈酒 白蘭地 中式白酒 看所有中式白酒產品 > 金門高粱 限量中式白酒 中式白酒禮盒 清酒燒酎 香檳氣泡酒 果實酒 啤酒 無酒精 看所有無酒精產品 > 礦泉水及氣泡水 碳酸飲料及能量飲料 交換禮物送出滿滿蘋果香🍎 聖誕奶酒來一口暖意擴散🍫 柑橘金箔雪花酒強勢回歸✨ 聖誕就選來自雪國的心意🥃 安柏夫人白",
+    "版🎄🥂 TOSO氣泡酒享聖誕優惠🍾 天上夢幻小雪人限量登場☃️ 獺祭冬季限定生酒登記中🍶 看所有中式白酒產品 > 金門高粱 限量中式白酒 中式白酒禮盒 看所有無酒精產品 > 礦泉水及氣泡水 碳酸飲料及能量飲料 分類 看所有威士忌產品 > 限量威士忌 單一麥芽威士忌 調和威士忌 威士忌原酒 威士忌年份酒 波本威士忌 調和麥芽",
+    " 今年聖誕/跨年的派對酒，換一支不甜膩的梅酒吧！聖誕限定：6瓶只要3600💥 分類 看所有啤酒產品 > 小麥啤酒 愛爾啤酒 拉格啤酒 黑啤酒 生啤酒 蘋果酒 零酒精啤酒 國家 臺灣 Taiwan 比利時 Belgium 日本 Japan 美國 USA 德國 Germany 法國 France 荷蘭 the Netherla"
+   ],
+   "len": 10952
   },
   {
-   "url": "https://www.dutyzero.com.hk/brand/Wu-Liang-Ye-27174",
-   "title": "DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nWu Liang Ye\n\nWu Liang Ye\n\n國家：中國 在售3件商品\n\n品牌\nWu Liang Ye\n分類\n中國酒\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nWu Liang Ye\n五糧液 經典52度濃香型白酒 500毫升\nHK$\n4280\nWu Liang Ye\n五糧液 長城裝 52度 500毫升\nHK$\n1950\nWu Liang Ye\n五糧液 熊貓酒 52度 500毫升\nHK$\n2620\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
+   "url": "https://www.my9.com.tw/products/慕赫-16年-無界系列-2-重生-mortlach-16y-neverbound-collection-release-2nd-edition",
+   "hits": [
+    "蒂芬妮月亮寶石夢幻藍瓶 佳節時刻就要喝香檳！ 琴珮娜香檳 MY9享好禮🎁 附精美好禮香檳氣泡一次看 精選禮盒專區 品酒會/活動專區 活動資訊/會後分享一次看 無酒精 礦泉水及氣泡水 碳酸飲料及能量飲料 所有無酒精一次看 迷你酒 迷你酒 客服中心 詢問單流程 退換貨說明 品質保證 配送資訊 FAQ常見問題 關於買酒網 關於買",
+    "珮娜香檳 MY9享好禮🎁 附精美好禮香檳氣泡一次看 精選禮盒專區 品酒會/活動專區 活動資訊/會後分享一次看 無酒精 礦泉水及氣泡水 碳酸飲料及能量飲料 所有無酒精一次看 迷你酒 迷你酒 客服中心 詢問單流程 退換貨說明 品質保證 配送資訊 FAQ常見問題 關於買酒網 關於買酒網 媒體報導 和我們合作 人才招募 和我們聯絡",
+    "記中🍶 新品優惠 威士忌 葡萄酒 調烈酒 白蘭地 中式白酒 看所有中式白酒產品 > 金門高粱 限量中式白酒 中式白酒禮盒 清酒燒酎 香檳氣泡酒 果實酒 啤酒 無酒精 看所有無酒精產品 > 礦泉水及氣泡水 碳酸飲料及能量飲料 交換禮物送出滿滿蘋果香🍎 聖誕奶酒來一口暖意擴散🍫 柑橘金箔雪花酒強勢回歸✨ 聖誕就選來自雪國的心意",
+    "惠 威士忌 葡萄酒 調烈酒 白蘭地 中式白酒 看所有中式白酒產品 > 金門高粱 限量中式白酒 中式白酒禮盒 清酒燒酎 香檳氣泡酒 果實酒 啤酒 無酒精 看所有無酒精產品 > 礦泉水及氣泡水 碳酸飲料及能量飲料 交換禮物送出滿滿蘋果香🍎 聖誕奶酒來一口暖意擴散🍫 柑橘金箔雪花酒強勢回歸✨ 聖誕就選來自雪國的心意🥃 安柏夫人白",
+    "版🎄🥂 TOSO氣泡酒享聖誕優惠🍾 天上夢幻小雪人限量登場☃️ 獺祭冬季限定生酒登記中🍶 看所有中式白酒產品 > 金門高粱 限量中式白酒 中式白酒禮盒 看所有無酒精產品 > 礦泉水及氣泡水 碳酸飲料及能量飲料 分類 看所有威士忌產品 > 限量威士忌 單一麥芽威士忌 調和威士忌 威士忌原酒 威士忌年份酒 波本威士忌 調和麥芽",
+    " 今年聖誕/跨年的派對酒，換一支不甜膩的梅酒吧！聖誕限定：6瓶只要3600💥 分類 看所有啤酒產品 > 小麥啤酒 愛爾啤酒 拉格啤酒 黑啤酒 生啤酒 蘋果酒 零酒精啤酒 國家 臺灣 Taiwan 比利時 Belgium 日本 Japan 美國 USA 德國 Germany 法國 France 荷蘭 the Netherla"
+   ],
+   "len": 11172
   },
   {
-   "url": "https://www.dutyzero.com.hk/brand/Lu-zhou-Lao-jiao-28043",
-   "title": "DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nLu zhou Lao jiao\n\nLu zhou Lao jiao\n\n國家：中國 在售2件商品\n\n品牌\nLu zhou Lao jiao\n分類\n中國酒\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nLu zhou Lao jiao\n瀘州老窖 國窖1573· 中國品味 52度 500毫升\nHK$\n3175\nLu zhou Lao jiao\n瀘州老窖 國窖1573·澳網紀念版 40度 750毫升\nHK$\n2000\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Fen-Jiu-28001",
-   "title": "汾酒-Fen Jiu-fen_jiu-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nFen Jiu\n\nFen Jiu\n\n國家：中國 在售2件商品\n\n品牌\nFen Jiu\n分類\n中國酒\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nFen Jiu\n汾酒 絲路揚帆汾酒 55度 750毫升\n活動價\nHK$\n2247\nHK$3210\n7折\nFen Jiu\n汾酒 40 53度 500毫升\n活動價\nHK$\n595\nHK$850\n7折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Yang-He-28047",
-   "title": "洋河-Yang He-yang_he-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nYang He\n\nYang He\n\n國家：中國 在售7件商品\n\n品牌\nYang He\n分類\n中國酒\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nYang He\n洋河 夢之藍水晶版 52度白酒 500毫升\n活動價\nHK$\n864\nHK$1080\n8折\nYang He\n洋河 藍色經典天之藍白酒 52度 500毫升\n活動價\nHK$\n558\nHK$698\n8折\nYang He\n洋河 藍色經典 夢之藍M6 40.8度白酒 500毫升\n活動價\nHK$\n1246\nHK$1780\n7折\nYang He\n洋河 藍色經典 海之藍 52度白酒480毫升\n活動價\nHK$\n264\nHK$310\n8.5折\nYang He\n洋河 藍色經典 海之藍42度白酒 480毫升\n活動價\nHK$\n196\nHK$280\n7折\nYang He\n洋河 藍色經典 夢之藍M9 52度白酒 500毫升\n活動價\nHK$\n1633\nHK$2178\n7.5折\nYang He\n洋河 藍色經典夢之藍M6+ 52度白酒 500毫升\n活動價\nHK$\n1135\nHK$1335\n8.5折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Lang-Jiu-28042",
-   "title": "郎酒-郎酒-__-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nLang Jiu\n\nLang Jiu\n\n國家：中國 在售2件商品\n\n品牌\nLang Jiu\n分類\n中國酒\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nLang Jiu\n郎酒 20年青花郎酒 53度 500毫升\n活動價\nHK$\n1296\nHK$1728\n7.5折\nLang Jiu\n郎酒 一帶一路 53度 500毫升\nHK$\n978\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/The-Singleton-30932",
-   "title": "苏格登-The Singleton-the_singleton-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nThe Singleton\n\nThe Singleton\n\n國家：美國 在售6件商品\n\n品牌\nThe Singleton\n分類\n威士忌\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nThe Singleton\nSingleton 蘇格登14年 2024珍藏限量版單一麥芽威士忌 700毫升 | Singleton 14 Year Old Autumn Walk Special Releases 2024 700ml\n活動價\nHK$\n1106\nHK$1228\n9折\nThe Singleton\nSingleton 蘇格登 21年 單一麥芽威士忌 700毫升 | Singleton 21 Years Old Single Malt Whisky 700ml\nHK$\n1900\nThe Singleton\nSingleton 蘇格登12年單一麥芽蘇格蘭威士忌 700毫升 | Singleton of Glendullan 12 Years Old 700ml\n活動價\nHK$\n494\nHK$520\n9.5折\nThe Singleton\nThe Singleton 蘇格登 12年雪莉桶單一麥芽威士忌 700毫升 | The Singleton 12 Years Old Sherry Cask Whisky 700ml\nHK$\n540\nThe Singleton\nThe Singleton 蘇格登 18年純麥威士忌 700毫升 | The Singleton 18 Years Old Single Malt Whisky 700ml\nHK$\n1380\nThe Singleton\n【優惠組合】Singleton 蘇格登 25 年 單一麥芽威士忌 700毫升 & Singleton 蘇格登 21年 單一麥芽威士忌 700毫升\n活動價\nHK$\n3603\nHK$6550\n5.5折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/The-Macallan-27936",
-   "title": "麦卡伦-The Macallan-the_macallan-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nThe Macallan\n\nThe Macallan\n\n國家：蘇格蘭 在售5件商品\n\n品牌\nThe Macallan\n分類\n威士忌\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nThe Macallan\nThe Macallan 麥卡倫 雪莉橡木桶12年單一麥芽蘇格蘭威士忌700 毫升 | The Macallan 12 Years Old Highland Single Malt Sherry Oak Cask 700ml\nHK$\n800\nThe Macallan\nThe Macallan 麥卡倫 Harmony系列單一麥芽威士忌 700毫升 | The Macallan Harmony Collection Intense Arabica 700ml\n活動價\nHK$\n1596\nHK$2280\n7折\nThe Macallan\nThe Macallan 麥卡倫 15 年高地單一麥芽雙桶威士忌 700毫升 | The Macallan 15 Years Old Highland Single Malt Double Cask 700ml\n活動價\nHK$\n1263\nHK$1330\n9.5折\nThe Macallan\nThe Macallan 麥卡倫18年雙桶單一麥芽威士忌 700毫升 | The Macallan 18 Years Old Highland Single Malt Double Cask\nHK$\n2920\nThe Macallan\nThe Macallan 麥卡倫 三十年雪莉雙桶 單一麥芽威士忌 700毫升 | The Macallan Double Cask 30YO 700ml\n活動價\nHK$\n31500\nHK$35000\n9折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/The-Balvenie-27998",
-   "title": "百富-The Balvenie-the_balvenie-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nThe Balvenie\n\nThe Balvenie\n\n國家：蘇格蘭 在售5件商品\n\n品牌\nThe Balvenie\n分類\n威士忌\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nThe Balvenie\nBalvenie 百富15年馬德拉桶倪傳君版單一麥芽蘇格蘭威士忌 700毫升 | Balvenie 15Years Old Victo Ngai 700ml\n活動價\nHK$\n1140\nHK$1200\n9.5折\nThe Balvenie\nThe Balvenie 百富12年蒙地亞甜酒桶單一麥芽蘇格蘭威士忌 700毫升 | The Balvenie 12YO Montilla Wine Cask 700ml\nHK$\n690\nThe Balvenie\nThe Balvenie 14年泥煤單一麥芽威士忌 700毫升 | The Balvenie 14 Y Stories Series Single Malt Scotch Whisky 700ml\nHK$\n995\nThe Balvenie\nThe Balvenie 百富 21年波特桶單一麥芽威士忌 700毫升丨The Balvenie 21YO Portwood Single Malt Whisky 700ml\nHK$\n2730\nThe Balvenie\nThe Balvenie 百富14年加勒比海蘭姆桶單一純麥威士忌 700毫升 | The The Balvenie Caribbean Cask Aged 14YO 700ml\n活動價\nHK$\n796\nHK$995\n8折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Highland-Park-28016",
-   "title": "高原骑士-Highland Park-highland_park-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nHighland Park\n\nHighland Park\n\n國家：英國 在售5件商品\n\n品牌\nHighland Park\n分類\n威士忌\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nHighland Park\nHighland Park 高原騎士 12年 單一麥芽威士忌 700毫升 | Highland Park 12 Years Old Single Malt Whisky 700ml\n活動價\nHK$\n495\nHK$618\n8折\nHighland Park\nHighland Park 高原騎士 25年單一純麥威士忌 700毫升 | Highland Park 25 Years Old Single Malt Whisky 700ml\n活動價\nHK$\n3915\nHK$7830\n5折\nHighland Park\nHighland Park 高原騎士 16年 雄鷹 單一麥芽威士忌 700毫升 | Highland Park Wings Eagle 16YO 700ml\n活動價\nHK$\n742\nHK$990\n7.5折\nHighland Park\nHighland Park 高原騎士15年單一麥芽威士忌 700毫升 | Highland Park 15YO Single Malt Scotch Whisky 700ml\n活動價\nHK$\n817\nHK$1090\n7.5折\nHighland Park\nHighland Park 高原騎士18年單一麥芽威士忌 700毫升 | Highland Park 18YO Single Malt Scotch Whisky 700ml\n活動價\nHK$\n1101\nHK$1468\n7.5折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Bruichladdich-30875",
-   "title": "布萊迪-Bruichladdich-bruichladdich-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\n布萊迪\n\n布萊迪\n\n國家：英國 在售5件商品\n\n品牌\n布萊迪\n分類\n威士忌\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nBruichladdich\nBruichladdich 布萊迪 蘇格蘭經典單一純麥威士忌 700毫升 | Bruichladdich Scottish Barley 700ml\n活動價\nHK$\n507\nHK$780\n6.5折\nBruichladdich\nBruichladdich 布萊迪經典單一純麥威士忌 700毫升 | Bruichladdich The Classic Laddie Single Malt Whisky 700ml\n活動價\nHK$\n451\nHK$645\n7折\nBruichladdich\nBruichladdich 布萊迪 Port Charlotte 蘇格蘭大麥 10年 單一麥芽威士忌 700毫升 | Bruichladdich Port Charlotte Scottish Barley 10yo Single Malt Whisky 700ml\n活動價\nHK$\n563\nHK$750\n7.5折\nBruichladdich\nBruichladdich 布萊迪 波夏MRC:01 2010年單一純麥威士忌 700毫升 | Bruichladdich Port Charlotte MRC:01 2010 Single Malt Scotch Whisky 700ml\n活動價\nHK$\n1020\nHK$1360\n7.5折\nBruichladdich\nBruichladdich 布萊迪 艾雷島大麥單一純麥威士忌 700毫升 | Bruichladdich Islay Barley 700ml\n活動價\nHK$\n513\nHK$790\n6.5折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Matsui-30990",
-   "title": "松井-Matsui-matsui-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\n松井\n\n松井\n\n國家：日本 在售5件商品\n\n品牌\n松井\n分類\n威士忌其他酒水\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nMatsui\nThe Matsui 松井 單一麥芽威士忌禮盒套裝 (3 x 200毫升) | The Matsui Single Malt Whisky Gift Set (3x200ml)\n活動價\nHK$\n337\nHK$750\n4.5折\nMatsui\nThe Matsui 松井櫻花木桶單一麥芽威士忌700毫升 | The Matsui Sakura Cask Single Malt Whisky 700ml\n活動價\nHK$\n490\nHK$980\n5折\nMatsui\nThe Matsui 松井泥煤單一麥芽日本威士忌 700毫升 | The Matsui Peated Single Malt Whisky 700ml\n活動價\nHK$\n337\nHK$750\n4.5折\nMatsui\nThe Matsui 松井水楢桶單一麥芽威士 700毫升 | Matsui Single Malt Whisky The Matsui Mizunar 700ml\n活動價\nHK$\n539\nHK$980\n5.5折\nMatsui\nThe Hakuto 白兔精釀頂級氈酒 700毫升 | The Hakuto Gin 700ml\nHK$\n380\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Hunter-Laing-31298",
-   "title": "亨特梁-Hunter Laing-hunter_laing-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\n亨特梁\n\n亨特梁\n\n國家：英國 在售5件商品\n\n品牌\n亨特梁\n分類\n威士忌\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nHunter Laing\nHunter Laing 亨特梁赫伯恩精選費特肯12年波本桶單一麥芽威士忌 700毫升 | Hepburn's Choice Fettercairn 12YO Bourbon Finishedsingle Malt Whisky 700ml\n活動價\nHK$\n468\nHK$852\n5.5折\nHunter Laing\nHunter Laing 亨特梁老麥芽桶朗摩15年單一麥芽威士忌三號裝(桶號15697)200毫升 | Longmorn Old Malt Cask 15yo Whisky（Cask No 15697) 200ml\n活動價\nHK$\n308\nHK$560\n5.5折\nHunter Laing\nHunter Laing 亨特梁 FE奧克羅斯克21年單一麥芽威士忌 700毫升 | Hunter Laing First Edition Auchroisk 21YO Single Malt Whisky\n活動價\nHK$\n1400\nHK$2547\n5.5折\nHunter Laing\nHunter Laing 亨特梁老麥芽桶朗摩15年單一麥芽威士忌三號裝(桶號16559) 200毫升 | Longmorn Old Malt Cask 15yo Whisky（Cask No 16559) 200ml\n活動價\nHK$\n292\nHK$532\n5.5折\nHunter Laing\nHunter Laing 亨特梁2019艾雷傑家族拉弗格18年單一麥芽威士忌 700毫升 | 2019 THE KINSHIP LAPHROAIG 18YO 700ml\n活動價\nHK$\n4080\nHK$8160\n5折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Jack-Daniel's-11983",
-   "title": "杰克丹尼-Jack Daniel's-jack_daniel_s-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nJack Daniel's\n\nJack Daniel's\n\n國家：美國 在售4件商品\n\n品牌\nJack Daniel's\n分類\n威士忌\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nJack Daniel's\nJack Daniel's 傑克丹尼火焰威士忌1公升 | Jack Daniel's Tennessee Fire 1L\n活動價\nHK$\n236\nHK$338\n7折\nJack Daniel's\nJack Daniel's 傑克丹尼紳士傑克威士忌 700毫升 | Jack Danielʼs Gentleman Jack Whiskey 700ml\nHK$\n455\nJack Daniel's\nJack Daniel's 傑克丹尼No.27金裝田納西威士忌 700毫升 | Jack Daniel's No. 27 Gold Tennessee Whiskey 700ml\n活動價\nHK$\n455\nHK$700\n6.5折\nJack Daniel's\nJack Daniel's 傑克丹尼辛納屈特選威士忌1公升 | Jack Daniel's Sinatra Select Whisky 1L\n活動價\nHK$\n880\nHK$1100\n8折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/The-Dalmore-27446",
-   "title": "大摩-The Dalmore-the_dalmore-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nThe Dalmore\n\nThe Dalmore\n\n國家：蘇格蘭 在售3件商品\n\n品牌\nThe Dalmore\n分類\n威士忌\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nThe Dalmore\nThe Dalmore 大摩18年蘇格蘭威士忌 700毫升 | The Dalmore 18 Years Single Malt Whisky 700ml\n活動價\nHK$\n1915\nHK$3830\n5折\nThe Dalmore\nDalmore 大摩 18年 單一麥芽威士忌 700毫升 | Dalmore 18 Years Old Single Malt Whisky 700ml\n活動價\nHK$\n2298\nHK$3830\n6折\nThe Dalmore\nThe Dalmore 大摩 25年單一麥芽威士忌 | The Dalmore 25YO Single Malt Whisky 700ml\n活動價\nHK$\n16200\nHK$18000\n9折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Martell-26391",
-   "title": "马爹利-Martell-martell-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nMartell\n\nMartell\n\n國家：法國 在售3件商品\n\n品牌\nMartell\n分類\n白蘭地\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nMartell\nMartell 馬爹利尚選XXO 700毫升 | Martell Chanteloup XXO 700ml\nHK$\n5000\nMartell\nMartell 馬爹利 X.O 2026馬年限定版 700毫升 | Martell X.O Limited Edition 2026 700ml\n活動價\nHK$\n1879\nHK$2088\n9折\nMartell\nMartell 馬爹利 藍帶 2026馬年限定版 700ml | Martell Cordon Bleu Limited Edition 2026 700ml\n活動價\nHK$\n1609\nHK$1788\n9折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Remy-Martin-27140",
-   "title": "人头马-Remy Martin-remy_martin-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nRemy Martin\n\nRemy Martin\n\n國家：法國 在售3件商品\n\n品牌\nRemy Martin\n分類\n白蘭地\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nRemy Martin\nRemy Martin 人頭馬特級干邑 700毫升 | Remy Martin Club 700ml\n活動價\nHK$\n792\nHK$880\n9折\nRemy Martin\nRemy Martin 人頭馬V.S.O.P 700毫升 | Remy Martin V.S.O.P 700ml\nHK$\n590\nRemy Martin\nRemy Martin 人頭馬XO 700毫升 | Remy Martin XO 700ml\n活動價\nHK$\n1981\nHK$2330\n8.5折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Bombay-Sapphire-31511",
-   "title": "DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nBombay Sapphire\n\nBombay Sapphire\n\n國家：英國 在售7件商品\n\n品牌\nBombay Sapphire\n分類\n其他酒水\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nBombay Sapphire\n【買一送一】Star of Bombay 孟買之星 氈酒 1公升\n活動價\nHK$\n395\nHK$790\n5折\nBombay Sapphire\nBombay Sapphire 孟買藍寶石 孟買之星 倫敦氈酒 1公升 | Bombay Sapphire Star Of Bombay London Dry Gin 1L\nHK$\n395\nBombay Sapphire\nBombay Sapphire 孟買藍寶石氈酒 750毫升 | Bombay Sapphire Gin 750ml\nHK$\n230\nBombay Sapphire\nBombay Sapphire 孟買藍寶石 星辰琴酒 700毫升 | Star Of Bombay Gin 700ml\n活動價\nHK$\n298\nHK$498\n6折\nBombay Sapphire\nBombay Sapphire 孟買藍寶石 星辰琴酒 700毫升 | Star Of Bombay Gin 700ml\n活動價\nHK$\n298\nHK$498\n6折\nBombay Sapphire\nBombay Sapphire 孟買藍寶石 氈酒 1公升 | Bombay Sapphire Dry Gin 1L\nHK$\n230\nBombay Sapphire\nBombay 孟買藍寶石氈酒 1公升 | Bombay Sapphire Dry Gin 1L\nHK$\n200\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Bacardi-27977",
-   "title": "百加得-Bacardi-bacardi-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\n百加得\n\n百加得\n\n國家：古巴 在售6件商品\n\n品牌\n百加得\n分類\n其他酒水\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nBacardi\n【買一送一】Bacardi 百加得16年特級珍藏蘭姆酒1公升\n活動價\nHK$\n825\nHK$1650\n5折\nBacardi\nBacardi 百加得8年蘭姆酒 1公升 | Bacardi Reserva Ocho 1L\n活動價\nHK$\n174\nHK$290\n6折\nBacardi\nBacardi 百加得金蘭姆酒 1公升 | Bacardi Carta Oro Rum 1L\n活動價\nHK$\n127\nHK$212\n6折\nBacardi\nBacardi 百加得白蘭姆酒 1公升 | Bacardi Carta Blanca White Rum 1L\nHK$\n165\nBacardi\nBacardi 百加得 黑標（Carta Negra） 蘭姆酒 700毫升 | Bacardi Carta Negra Rum 700ml\nHK$\n180\nBacardi\nBacardi 百加得 Ocho 八年 蘭姆酒 700毫升 | Bacardi Carta Ocho Rum 700ml\nHK$\n350\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Belvedere-27955",
-   "title": "雪树-Belvedere-belvedere-DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\n雪樹\n\n雪樹\n\n國家：波蘭 在售4件商品\n\n品牌\n雪樹\n分類\n其他酒水\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nBelvedere\n【買一送一】Belvedere 雪樹煙燻森林伏特加 1公升\n活動價\nHK$\n460\nHK$920\n5折\nBelvedere\nBelvedere 雪樹伏特加香檸味 1公升 | Belvedere Macerated - Citrus 1l\n活動價\nHK$\n234\nHK$390\n6折\nBelvedere\nBelvedere 雪樹醇粹伏特加 1公升 | Belvedere Intense Proof Vodka 1L\n活動價\nHK$\n273\nHK$455\n6折\nBelvedere\n【買一送一】Belvedere 雪樹粉紅西柚伏特加 1公升\nHK$\n820\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
-  },
-  {
-   "url": "https://www.dutyzero.com.hk/brand/Four-Pillars-31181",
-   "title": "DUTY ZERO by cdf",
-   "text": "中国香港\nDUTY ZERO by cdf\n本地購買\n繁體中文\n登錄\n註冊\n收藏\n品牌頁\n0\n首頁\n品牌\n中國酒\n葡萄酒\n威士忌\n干邑\n香檳/起泡酒\n氈酒/其他酒類\n機場預購\n食品\n您的位置：\n首頁\nFour Pillars\n\nFour Pillars\n\n國家：澳大利亞 在售5件商品\n\n品牌\nFour Pillars\n分類\n其他酒水\n綜合\n銷量\n新品\n價格\n價格區間：\n-\nFour Pillars\n【買一送一】Four Pillars四柱 珍稀氈酒 700毫升\n活動價\nHK$\n488\nHK$976\n5折\nFour Pillars\nFour Pillars 四柱 血紅設拉子氈酒 1公升 | Four Pillars Bloody Shiraz Gin 1L\n活動價\nHK$\n306\nHK$510\n6折\nFour Pillars\nFour Pillars 四柱海軍強度氈酒 1公升 | Four Pillars Navy Strength Gin 1L\n活動價\nHK$\n309\nHK$515\n6折\nFour Pillars\nFour Pillars 四柱橄欖葉氈酒 700毫升 | Four Pillars Olive Gin 700ml\n活動價\nHK$\n345\nHK$575\n6折\nFour Pillars\n【買一送一】Four Pillars 四柱海軍強度氈酒 700毫升\n活動價\nHK$\n638\nHK$1276\n5折\n1\n關於我們\n隱私政策\n下載APP\n顧客服務\n自提點\n門店資料\n退換政策\n送 & 提貨細則\n常見問題\n中免會員\n中免會員手冊\n中免會員服務協議\n中免隱私政策\n根據香港法律，不得在業務過程中，向未成年人(18歲以下人士)售賣或供應令人醺醉的酒類。\nDUTY ZERO by cdf 網店所售賣的應貨稅酒類均為已完稅商品。\n電話: +852 9738 9786\n電郵：customerservice@dutyzero.com.hk\n下載 DUTY ZERO 手機應用程式\n© 2024 CDF-LAGARDERE COMPANY LIMITED. All Rights Reserved.\n本網站通過使用 Cookies 或類似技術來進一步改善功能，以便時刻為您提供最佳的網上體驗，並提供您會感興趣的資訊。《Cookies Policy》\nCookies 設置\n接受全部"
+   "url": "https://www.my9.com.tw/products/詩貝-雪茄15年-spey-cigar-malt-15y",
+   "hits": [
+    "蒂芬妮月亮寶石夢幻藍瓶 佳節時刻就要喝香檳！ 琴珮娜香檳 MY9享好禮🎁 附精美好禮香檳氣泡一次看 精選禮盒專區 品酒會/活動專區 活動資訊/會後分享一次看 無酒精 礦泉水及氣泡水 碳酸飲料及能量飲料 所有無酒精一次看 迷你酒 迷你酒 客服中心 詢問單流程 退換貨說明 品質保證 配送資訊 FAQ常見問題 關於買酒網 關於買",
+    "珮娜香檳 MY9享好禮🎁 附精美好禮香檳氣泡一次看 精選禮盒專區 品酒會/活動專區 活動資訊/會後分享一次看 無酒精 礦泉水及氣泡水 碳酸飲料及能量飲料 所有無酒精一次看 迷你酒 迷你酒 客服中心 詢問單流程 退換貨說明 品質保證 配送資訊 FAQ常見問題 關於買酒網 關於買酒網 媒體報導 和我們合作 人才招募 和我們聯絡",
+    "記中🍶 新品優惠 威士忌 葡萄酒 調烈酒 白蘭地 中式白酒 看所有中式白酒產品 > 金門高粱 限量中式白酒 中式白酒禮盒 清酒燒酎 香檳氣泡酒 果實酒 啤酒 無酒精 看所有無酒精產品 > 礦泉水及氣泡水 碳酸飲料及能量飲料 交換禮物送出滿滿蘋果香🍎 聖誕奶酒來一口暖意擴散🍫 柑橘金箔雪花酒強勢回歸✨ 聖誕就選來自雪國的心意",
+    "惠 威士忌 葡萄酒 調烈酒 白蘭地 中式白酒 看所有中式白酒產品 > 金門高粱 限量中式白酒 中式白酒禮盒 清酒燒酎 香檳氣泡酒 果實酒 啤酒 無酒精 看所有無酒精產品 > 礦泉水及氣泡水 碳酸飲料及能量飲料 交換禮物送出滿滿蘋果香🍎 聖誕奶酒來一口暖意擴散🍫 柑橘金箔雪花酒強勢回歸✨ 聖誕就選來自雪國的心意🥃 安柏夫人白",
+    "版🎄🥂 TOSO氣泡酒享聖誕優惠🍾 天上夢幻小雪人限量登場☃️ 獺祭冬季限定生酒登記中🍶 看所有中式白酒產品 > 金門高粱 限量中式白酒 中式白酒禮盒 看所有無酒精產品 > 礦泉水及氣泡水 碳酸飲料及能量飲料 分類 看所有威士忌產品 > 限量威士忌 單一麥芽威士忌 調和威士忌 威士忌原酒 威士忌年份酒 波本威士忌 調和麥芽",
+    " 今年聖誕/跨年的派對酒，換一支不甜膩的梅酒吧！聖誕限定：6瓶只要3600💥 分類 看所有啤酒產品 > 小麥啤酒 愛爾啤酒 拉格啤酒 黑啤酒 生啤酒 蘋果酒 零酒精啤酒 國家 臺灣 Taiwan 比利時 Belgium 日本 Japan 美國 USA 德國 Germany 法國 France 荷蘭 the Netherla"
+   ],
+   "len": 10936
   }
  ]
 }
