@@ -1,2 +1,2 @@
-sites=hk,changi
-2026-12-07T06:06:58Z
+sites=all
+2026-12-07T06:19:14Z
