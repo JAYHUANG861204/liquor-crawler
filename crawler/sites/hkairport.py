@@ -48,37 +48,85 @@ JS_MODE_ELEMS = r"""() => [...document.querySelectorAll('body *')]
 JS_STORAGE = r"""() => Object.fromEntries(Object.keys(localStorage).map(k => [k, String(localStorage.getItem(k)).slice(0, 200)]))"""
 
 
+JS_PICKUP = r"""() => { try { return JSON.parse(localStorage.getItem('airportPickupStorageInfo') || '{}') } catch (e) { return {} } }"""
+
+
 def switch_to_airport(page) -> bool:
-    """DUTY ZERO 預設「市區購買」，改成「機場提貨」（價格與商品可能不同）。
-    先記下頁面上相關的按鈕文字（放進 debug_samples），再試著點「機場」那個選項。"""
+    """DUTY ZERO 預設「本地購買」，改成「機場提貨」。
+    頁首有一個下拉選單（本地購買／機場提貨），滑鼠移上去才會展開；選好後網站記在
+    localStorage 的 airportPickupStorageInfo（airportPickup: true）。"""
     from ..browser import SAMPLES
     try:
-        before = page.evaluate(JS_MODE_ELEMS)
-        SAMPLES["dutyzero mode before"] = before
-        SAMPLES["dutyzero storage before"] = [page.evaluate(JS_STORAGE)]
-        SAMPLES["dutyzero cookies before"] = [{c["name"]: c["value"][:80]} for c in page.context.cookies()]
-        target = page.get_by_text(re.compile(r"機場(提貨|取貨|提取|自提)"), exact=False).first
-        if target.count() == 0:
-            target = page.get_by_text(re.compile(r"^\s*機場\s*$")).first
-        if target.count() == 0:
-            log.warning("hk 找不到「機場提貨」選項（相關元素見 debug_samples 的 dutyzero mode before）")
-            return False
-        target.click(timeout=5000)
-        page.wait_for_timeout(2000)
-        for label in ("確定", "確認", "OK", "是"):
+        if page.evaluate(JS_PICKUP).get("airportPickup"):
+            return True
+        item = page.locator("li.el-dropdown-menu__item", has_text="機場提貨").first
+        # 找到這個選單的觸發按鈕（同一個 el-dropdown 裡的第一個元素），移上去讓選單展開
+        triggers = page.locator(".el-dropdown").filter(has_text=re.compile("本地購買|機場提貨|市區"))
+        if triggers.count() == 0:
+            triggers = page.locator(".el-dropdown")
+        for k in range(min(triggers.count(), 6)):
+            t = triggers.nth(k)
+            try:
+                t.hover(timeout=3000)
+                page.wait_for_timeout(600)
+                if item.is_visible():
+                    break
+                t.click(timeout=3000)
+                page.wait_for_timeout(600)
+                if item.is_visible():
+                    break
+            except Exception:  # noqa: BLE001
+                continue
+        if item.is_visible():
+            item.click(timeout=5000)
+        else:   # 選單打不開：直接用 JavaScript 點那個選項
+            page.evaluate("""() => { const li = [...document.querySelectorAll('li.el-dropdown-menu__item')]
+                .find(x => (x.innerText || '').includes('機場提貨')); if (li) li.click(); }""")
+        page.wait_for_timeout(2500)
+        # 可能跳出「選擇提貨點」的視窗：選出發層，再按確定
+        for txt in ("出發層", "離港"):
+            loc = page.get_by_text(re.compile(txt)).first
+            if loc.count() and loc.is_visible():
+                loc.click(timeout=3000)
+                page.wait_for_timeout(800)
+                break
+        for label in ("確定", "確認", "OK"):
             btn = page.get_by_role("button", name=re.compile(label))
-            if btn.count():
+            if btn.count() and btn.first.is_visible():
                 btn.first.click(timeout=3000)
                 page.wait_for_timeout(1500)
                 break
-        SAMPLES["dutyzero mode after"] = page.evaluate(JS_MODE_ELEMS)
-        SAMPLES["dutyzero storage after"] = [page.evaluate(JS_STORAGE)]
-        SAMPLES["dutyzero cookies after"] = [{c["name"]: c["value"][:80]} for c in page.context.cookies()]
-        log.info("hk 已點選「機場提貨」")
-        return True
+        info = page.evaluate(JS_PICKUP)
+        SAMPLES["dutyzero pickup after"] = [{k: info.get(k) for k in ("airportPickup", "hasChooseAirportPick", "checkAirportType")}]
+        SAMPLES["dutyzero mode after"] = page.evaluate(JS_MODE_ELEMS)[:8]
+        if info.get("airportPickup"):
+            log.info("hk 已切換成「機場提貨」")
+            return True
+        log.warning("hk 點了「機場提貨」但網站沒有記錄切換（airportPickup=%s）", info.get("airportPickup"))
+        return False
     except Exception as e:  # noqa: BLE001
         log.warning("hk 切換機場提貨失敗：%s", e)
         return False
+
+
+JS_TEXT = "() => document.body ? document.body.innerText : ''"
+
+
+def detail_info(text: str) -> dict:
+    """商品頁文字裡的酒精濃度、容量。"""
+    from ..common import parse_abv as _abv
+    out = {}
+    m = re.search(r"(?:酒精濃度|酒精度|度數|ABV|Alcohol)\s*[:：]?\s*(\d{1,2}(?:\.\d+)?)\s*(?:%|度|°)?", text, re.I)
+    if m and 3 <= float(m.group(1)) <= 75:
+        out["abv"] = float(m.group(1))
+    else:
+        v = _abv(text, strict=True)
+        if v:
+            out["abv"] = v
+    m = re.search(r"(?:容量|規格|淨含量)\s*[:：]?\s*([\d.,]+\s*(?:ml|毫升|l|升|cl))", text, re.I)
+    if m:
+        out["volume"] = parse_volume(m.group(1).replace("毫升", "ml").replace("升", "l"))
+    return out
 
 
 def crawl(limit: int | None = None) -> list[Product]:
@@ -147,6 +195,25 @@ def crawl(limit: int | None = None) -> list[Product]:
                 log.warning("hk 頁面失敗 %s: %s", u, e)
             if limit and len(cards) >= limit:
                 break
+        # 商品頁：補酒精濃度（列表上沒有）
+        details = 0
+        for c in list(cards.values())[: (limit or 10**6)]:
+            if not c.get("url") or "/item/" not in c["url"]:
+                continue
+            try:
+                pg = open_page(ctx, c["url"], wait_ms=1500)
+                txt = pg.evaluate(JS_TEXT)
+                pg.close()
+            except Exception as e:  # noqa: BLE001
+                log.warning("hk 商品頁失敗 %s: %s", c["url"], e)
+                continue
+            c["detail"] = detail_info(txt)
+            details += 1
+            if details <= 2:
+                from ..browser import SAMPLES
+                SAMPLES.setdefault("dutyzero item", []).append({"url": c["url"], "text": txt[:1500]})
+        log.info("hk 打開 %d 個商品頁，取得酒精濃度 %d 筆", details,
+                 sum(1 for c in cards.values() if (c.get("detail") or {}).get("abv")))
     log.info("hk 開了 %d 頁（分類 %d、品牌 %d），共 %d 件", len(seen),
              sum("/brand/" not in x for x in seen), sum("/brand/" in x for x in seen), len(cards))
     out = [parse_card(c) for c in cards.values()]
@@ -183,8 +250,8 @@ def parse_card(c: dict) -> Product:
         site=SITE,
         brand=brands.normalize(brand_line, name),
         name=name,
-        volume_ml=parse_volume(name),
-        abv=parse_abv(name),
+        volume_ml=parse_volume(name) or (c.get("detail") or {}).get("volume"),
+        abv=parse_abv(name) or (c.get("detail") or {}).get("abv"),
         list_price=lp,
         promo_price=pp,
         currency="HKD",

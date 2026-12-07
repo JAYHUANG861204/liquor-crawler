@@ -12,7 +12,10 @@ from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
-from ..common import Product, session, get, parse_volume, parse_abv, to_num, clean, abs_url, log
+from datetime import date
+
+from ..common import (Product, session, get, parse_volume, parse_abv, to_num, clean, abs_url, log,
+                      previous_products, load_state, save_state)
 from .. import brands
 
 SITE = "9city"
@@ -27,7 +30,7 @@ START = [
 PRODUCT_RE = re.compile(r"(/product/P\d+|product\.php\?pid_for_show=\d+)")
 CATEGORY_RE = re.compile(r"category\.php\?[^\"'#]*arem=\d+[^\"'#]*")
 MAX_CATEGORY_PAGES = 60
-MAX_PRODUCTS = 1500   # 商品頁上限（每頁約 1～2 秒，1500 頁約 40 分鐘）
+MAX_PRODUCTS = 2500   # 每次打開的商品頁上限（每頁約 1～2 秒，2500 頁約 1 小時）；其他的沿用上次資料，輪流更新
 
 
 def _links(html: str, base: str) -> tuple[set[str], set[str]]:
@@ -105,28 +108,63 @@ def collect_links(s) -> list[str]:
     return sorted(prods)
 
 
+def sitemap_links(s) -> list[str]:
+    """網站地圖 sitemap.xml 列出所有商品頁（分類頁只看得到一部分）。"""
+    try:
+        xml = s.html(BASE + "sitemap.xml")
+    except Exception as e:  # noqa: BLE001
+        log.warning("9city 網站地圖讀取失敗：%s", e)
+        return []
+    return sorted(set(re.findall(r"https?://www\.9city\.com\.tw/product/P\d+", xml)))
+
+
+def _pid(url: str) -> str:
+    m = re.search(r"/product/(P\d+)|pid_for_show=(\d+)", url)
+    return (m.group(1) or m.group(2)) if m else url
+
+
 def crawl(limit: int | None = None) -> list[Product]:
     s = Fetcher()
     try:
-        links = collect_links(s)
-        log.info("9city 找到 %d 個商品連結（使用%s）", len(links), "瀏覽器" if s.use_browser else "requests")
+        cat_links = collect_links(s)
+        map_links = sitemap_links(s)
+        log.info("9city 分類頁找到 %d 個商品連結，網站地圖 %d 個（使用%s）",
+                 len(cat_links), len(map_links), "瀏覽器" if s.use_browser else "requests")
+        # 同一個商品可能有兩種網址：以 /product/P… 為準
+        links = {}
+        for u in map_links + cat_links:
+            links.setdefault(_pid(u), u)
         if not links:
-            raise RuntimeError("首頁與分類頁都找不到商品連結，網站結構可能改了")
-        out, seen = [], set()
-        todo = links[: (limit or MAX_PRODUCTS)]
-        if len(links) > len(todo):
-            log.info("9city 商品連結 %d 個，這次抓前 %d 個（上限 MAX_PRODUCTS）", len(links), len(todo))
-        for i, url in enumerate(todo, 1):
+            raise RuntimeError("首頁、分類頁、網站地圖都找不到商品連結，網站結構可能改了")
+        state = load_state(SITE)
+        fetched = state.setdefault("fetched", {})
+        on_shelf = {_pid(u) for u in cat_links}
+        # 先開：沒開過的 → 分類頁上看得到的（在架上、價格較常變）→ 最久沒開的
+        order = sorted(links, key=lambda pid: (pid in fetched, pid not in on_shelf, fetched.get(pid, ""), pid))
+        todo = order[: (limit or MAX_PRODUCTS)]
+        log.info("9city 共 %d 個商品，這次打開 %d 個（已開過 %d 個）", len(links), len(todo), len(fetched))
+        today = date.today().isoformat()
+        fresh: dict[str, Product] = {}
+        for i, pid in enumerate(todo, 1):
+            url = links[pid]
             if i % 50 == 0 or i == len(todo):
-                log.info("9city 商品頁進度：%d / %d（已取得 %d 筆）", i, len(todo), len(out))
+                log.info("9city 商品頁進度：%d / %d（已取得 %d 筆）", i, len(todo), len(fresh))
             try:
                 p = parse_product(s.html(url), url)
             except Exception as e:  # noqa: BLE001
                 log.warning("9city 商品頁失敗 %s: %s", url, e)
                 continue
-            if p and p.url not in seen:
-                seen.add(p.url)
-                out.append(p)
+            fetched[pid] = today
+            if p:
+                fresh[pid] = p
+        save_state(SITE, state)
+        out = list(fresh.values())
+        if not limit:
+            for old in previous_products(SITE):
+                pid = _pid(old.get("url") or "")
+                if pid in links and pid not in fresh:
+                    out.append(Product(**{k: v for k, v in old.items() if k in Product.__dataclass_fields__}))
+        log.info("9city 這次新抓 %d 筆，合計 %d 筆", len(fresh), len(out))
         return out
     finally:
         s.close()

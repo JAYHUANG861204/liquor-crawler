@@ -6,6 +6,7 @@
 """
 from __future__ import annotations
 
+import re
 from urllib.parse import quote
 
 from ..common import Product, parse_volume, parse_abv, split_prices, log
@@ -24,7 +25,7 @@ def urls() -> list[str]:
 
 # 分類頁上的品牌/國別連結（例如 /ProductList/麥卡倫），逐一打開才看得到商品
 LIST_RE = r"609\.com\.tw/(ProductList|Country|Area|Brand|Product/List|Search)[/?]"
-MAX_PAGES = 150
+MAX_PAGES = 250
 
 JS_LINKS = """(pat) => [...new Set([...document.querySelectorAll('a[href]')]
   .map(a => a.href.split('#')[0]).filter(h => new RegExp(pat).test(h)))]"""
@@ -33,7 +34,19 @@ JS_LINKS = """(pat) => [...new Set([...document.querySelectorAll('a[href]')]
 def crawl(limit: int | None = None) -> list[Product]:
     cards: dict[str, dict] = {}
     queue, seen = urls(), set()
+    from ..browser import SAMPLES
+    xhr = SAMPLES.setdefault("609 xhr", [])
+
+    def on_resp(r):   # 記下網頁背後呼叫的資料網址（找有沒有一次列出全部商品的 API）
+        try:
+            if r.request.resource_type in ("xhr", "fetch") and len(xhr) < 40:
+                body = r.text()[:300] if "json" in (r.headers.get("content-type") or "") else ""
+                xhr.append({"url": r.url, "method": r.request.method, "post": (r.request.post_data or "")[:200],
+                            "status": r.status, "body": body})
+        except Exception:  # noqa: BLE001
+            pass
     with browser() as ctx:
+        ctx.on("response", on_resp)
         while queue and len(seen) < MAX_PAGES:
             u = queue.pop(0)
             if u in seen:
@@ -53,7 +66,60 @@ def crawl(limit: int | None = None) -> list[Product]:
     log.info("609 開了 %d 頁，找到 %d 件", len(seen), len(cards))
     out = [parse_card(c) for c in cards.values()]
     out = [p for p in out if p.name]
-    return out[:limit] if limit else out
+    if limit:
+        out = out[:limit]
+    add_details(out, limit)
+    return out
+
+
+MAX_DETAILS = 900   # 每天打開的商品頁（補酒精濃度、容量；約 1.3 秒一頁）；其他沿用上次的
+
+
+def detail_info(html: str) -> dict:
+    """商品頁規格表：「酒精濃度 | 產地 | 容量」下一列「48% | 日本 | 500ml」。"""
+    from bs4 import BeautifulSoup
+    text = BeautifulSoup(html, "html.parser").get_text(" ")
+    text = re.sub(r"\s+", " ", text)
+    out = {}
+    m = re.search(r"酒精濃度[\s|｜]*(?:產地[\s|｜]*)?(?:容量[\s|｜]*)?(\d{1,2}(?:\.\d+)?)\s*%", text)
+    if m:
+        out["abv"] = float(m.group(1))
+    m = re.search(r"容量.{0,40}?(?<![\d.])(\d[\d,.]*\s*(?:ml|ML|mL|l|L|cl))\b", text)
+    if m:
+        out["volume"] = parse_volume(m.group(1))
+    return out
+
+
+def add_details(products: list[Product], limit: int | None) -> None:
+    from datetime import date
+    from ..common import session, get, previous_products, load_state, save_state
+    prev = {p.get("url"): p for p in previous_products(SITE)}
+    state = load_state(SITE)
+    fetched = state.setdefault("fetched", {})
+    order = sorted(products, key=lambda p: (p.url in fetched, fetched.get(p.url, "")))
+    todo = order[: (limit or MAX_DETAILS)]
+    s = session()
+    got = 0
+    for i, p in enumerate(todo, 1):
+        try:
+            info = detail_info(get(s, p.url, retries=2).text)
+        except Exception as e:  # noqa: BLE001
+            log.warning("609 商品頁失敗 %s: %s", p.url, e)
+            continue
+        fetched[p.url] = date.today().isoformat()
+        if info.get("abv"):
+            p.abv = info["abv"]
+            got += 1
+        if info.get("volume") and not p.volume_ml:
+            p.volume_ml = info["volume"]
+        if i % 100 == 0:
+            log.info("609 商品頁進度 %d / %d", i, len(todo))
+    for p in products:   # 這次沒輪到的：沿用上次商品頁的酒精濃度
+        if p.abv is None and prev.get(p.url, {}).get("abv"):
+            p.abv = prev[p.url]["abv"]
+    save_state(SITE, state)
+    log.info("609 打開 %d 個商品頁，取得酒精濃度 %d 筆；全部有酒精濃度 %d / %d 筆",
+             len(todo), got, sum(1 for p in products if p.abv), len(products))
 
 
 def parse_card(c: dict) -> Product:

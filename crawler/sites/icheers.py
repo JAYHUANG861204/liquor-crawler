@@ -28,15 +28,30 @@ BASE = "https://www.icheers.tw"
 # 烈酒在前：比價表其他網站以烈酒為主
 SITEMAPS = ["sitemap_Spirits01.xml", "sitemap_Wine01.xml", "sitemap_Wine02.xml", "sitemap_Wine03.xml",
             "sitemap_Sake01.xml"]
-MAX_PER_RUN = 1000
+MAX_PER_RUN = 2500   # 自己電腦跑：約 1.5 秒一頁，2500 頁約 1 小時；全部商品幾天內輪完
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 DETAIL_RE = re.compile(r"/iCheers/m?(Wine|Spirits|Sake|Beer)/WineDetail/wine_detail/(\d+)", re.I)
+
+
+def sitemap_list(s) -> list[str]:
+    """先讀總網站地圖（sitemap.xml）找出所有分地圖，讀不到再用內建清單。"""
+    found = []
+    try:
+        root = ET.fromstring(get(s, f"{BASE}/sitemap.xml", retries=1).content)
+        for loc in root.iter():
+            if loc.tag.endswith("loc") and re.search(r"sitemap_\w+\.xml", loc.text or ""):
+                found.append(re.search(r"sitemap_\w+\.xml", loc.text).group(0))
+    except Exception as e:  # noqa: BLE001
+        log.info("iCheers 讀不到總網站地圖（%s），用內建清單", e)
+    names = list(dict.fromkeys(SITEMAPS + found))
+    # 烈酒在前
+    return sorted(names, key=lambda n: (0 if "Spirit" in n else 1, n))
 
 
 def sitemap_urls(s) -> list[tuple[str, str, str, int]]:
     """回傳 [(商品編號, 網址, lastmod, 地圖順序)]。"""
     out, seen = [], set()
-    for order, sm in enumerate(SITEMAPS):
+    for order, sm in enumerate(sitemap_list(s)):
         try:
             xml = get(s, f"{BASE}/{sm}").content
             root = ET.fromstring(xml)

@@ -112,6 +112,11 @@ def publish_via_api(message: str, cfg: dict | None = None) -> bool:
     from .publish import state_files
     ran, mine_products, mine_status = ran_sites()
     states = state_files(ran)
+    # 自己電腦的執行紀錄也放上去（run_local.log），出問題時才查得到
+    log_path = os.path.join(ROOT, "docs", "data", "run.log")
+    if os.path.exists(log_path):
+        with open(log_path, "rb") as f:
+            states["docs/data/run_local.log"] = b"".join(f.readlines()[-600:])
     if not mine_status:
         print("  這次沒有執行任何網站，不上傳。")
         return False

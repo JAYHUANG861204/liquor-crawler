@@ -116,6 +116,11 @@ def parse_abv(text: str, strict: bool = False) -> Optional[float]:
     m = re.search(r"(\d{1,2}(?:\.\d+)?)\s*%\s*(?:vol|abv|alc)", text, re.I)
     if m:
         return float(m.group(1))
+    # 中式寫法「53度」「52°」（排除「精米…度」「溫度」「角度」）
+    m = re.search(r"(?<![\d.])(\d{2}(?:\.\d)?)\s*(?:度(?!數)|°)", text)
+    lo = 30 if strict else 10   # 長篇描述裡的「侍酒溫度 16-18度」不算
+    if m and lo <= float(m.group(1)) <= 75 and not re.search(r"精米|溫|角|熱|冰", text[max(0, m.start() - 10):m.start()]):
+        return float(m.group(1))
     if strict:
         return None
     # 寬鬆：任何 xx%，但排除折扣、精米步合等

@@ -31,7 +31,23 @@ def crawl(limit: int | None = None) -> list[Product]:
             out.append(parse_product(p))
             if limit and len(out) >= limit:
                 return out
+    _probe_pages(s, out)
     return out
+
+
+def _probe_pages(s, out) -> None:
+    """products.json 沒有酒精濃度；看商品網頁上有沒有（記到 debug_samples 供判斷）。"""
+    from ..browser import SAMPLES
+    picks = [p for p in out if (p.extra or {}).get("type") in ("威士忌", "調烈酒", "白蘭地")][:3]
+    for p in picks:
+        try:
+            html = get(s, p.url, retries=1).text
+        except Exception as e:  # noqa: BLE001
+            SAMPLES.setdefault("my9 page", []).append({"url": p.url, "error": str(e)[:200]})
+            continue
+        text = _strip_html(re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", html))
+        hits = [text[max(0, m.start() - 80): m.end() + 80] for m in re.finditer(r"酒精|ABV|%\s*vol|度數", text)][:6]
+        SAMPLES.setdefault("my9 page", []).append({"url": p.url, "hits": hits, "len": len(text)})
 
 
 def parse_product(p: dict) -> Product:

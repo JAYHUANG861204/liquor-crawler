@@ -276,3 +276,17 @@ def test_changi_shared_image_goes_to_owner():
     c2 = Product(site="changi", brand="Craggy Range", name="CRAGGY RANGE TE MUNA 750ML", image="https://x/image1_2026.jpeg", url="u4")
     fix_shared_images([a, b, c1, c2])
     assert (a.image, b.image, c1.image, c2.image) == (None, img, None, None)
+
+
+def test_parse_abv_chinese_degree():
+    from crawler.common import parse_abv
+    assert parse_abv("貴州茅台 飛天53度醬香型白酒 500毫升") == 53.0
+    assert parse_abv("精米步合40度") is None
+    assert parse_abv("建議侍酒溫度：16-18度，搭配牛排", strict=True) is None
+    assert parse_abv("金門高粱 58度 600ml", strict=True) == 58.0
+
+
+def test_609_detail_table():
+    from crawler.sites.s609 import detail_info
+    html = '<table><tr><th>酒精濃度</th><th>產地</th><th>容量</th></tr><tr><td>48%</td><td>日本</td><td>500ml</td></tr></table>'
+    assert detail_info(html) == {"abv": 48.0, "volume": 500.0}
