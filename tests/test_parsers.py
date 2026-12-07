@@ -330,3 +330,14 @@ def test_dutyzero_api_product():
     assert (p.abv, p.volume_ml, p.list_price, p.stock, p.brand) == (59.3, 700.0, 1350.0, "有貨", "Octomore")
     assert p.url.endswith("/item/p15919844") and p.image == "https://pic.cdfmembers.com/a.png"
     assert _items({"count": 1, "productList": [it]}) == [it]
+
+
+def test_clean_drops_glassware():
+    from crawler.clean import clean_product
+    base = dict(site="9city", brand="", volume_ml=340.0, abv=None, list_price=1200.0, promo_price=None,
+                currency="TWD", stock=None, image=None, url="https://x/g", extra={})
+    assert clean_product(dict(base, name="BOHEMIA 捷克 Attimo 白酒杯 340ml x6")) is None
+    assert clean_product(dict(base, name="路卡瑞司 LUCARIS 泰國 上海系列 分酒杯 285ml x6")) is None
+    keep = dict(base, site="icheers", abv=46.0, volume_ml=700.0,
+                name="Kilchoman Machir Bay 齊侯門 馬齊爾灣 威士忌禮盒 附二入聞香杯")
+    assert clean_product(keep) is not None

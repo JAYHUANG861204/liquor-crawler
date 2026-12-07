@@ -23,7 +23,7 @@ PROMO_NAME = re.compile(r"^[\-–•*]|滿\s*(HK\$|NT\$|\$)?\s*[\d,]+.{0,12}(送
 NOT_LIQUOR = re.compile(r"開瓶器|酒杯|杯組|醒酒器|冰桶|酒架|禮袋|提袋|購物袋|紅櫻桃|糖漿|小菜|零食|雪茄剪|"
                         r"opener|decanter|corkscrew|wine glass|tumbler|ice bucket", re.I)
 # 酒櫃、醒酒器：品名上常寫容量（1840ml、28入），所以有容量也剔除，除非標了酒精濃度（例如路易十三 Decanter 40%）
-EQUIPMENT = re.compile(r"酒櫃|醒酒器|醒酒瓶")  # 不用英文 wine cellar：很多酒莊叫 Wine Cellars
+EQUIPMENT = re.compile(r"酒櫃|醒酒器|醒酒瓶|醒酒壺|杯\s*[\d.]*\s*ml\s*[x×]\s*\d|杯\s*[x×]\s*\d|試酒杯|水晶杯|杯墊|^BOHEMIA\b")  # 不用英文 wine cellar：很多酒莊叫 Wine Cellars
 # 飲料（不管有沒有容量都剔除）
 DRINK_NOT_ALCOHOL = re.compile(r"礦泉水|氣泡水|蘇打水|汽水|通寧水|碳酸水|可爾必思|無酒精|non-?alcoholic|0% alcohol|"
                                r"mineral water|soda water|tonic water|sparkling water|ginger ale|\bwater$|"
