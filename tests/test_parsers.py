@@ -264,3 +264,15 @@ def test_clean_all_drops_identical_looking_rows():
                 list_price=419.0, promo_price=None, currency="SGD", stock="有貨", image=None, extra={})
     out, _ = clean_all([dict(base, url="https://a/1"), dict(base, url="https://a/2"), dict(base, url="https://a/3", list_price=399.0)])
     assert [p["url"] for p in out] == ["https://a/1", "https://a/3"]
+
+
+def test_changi_shared_image_goes_to_owner():
+    from crawler.common import Product
+    from crawler.sites.changi import fix_shared_images
+    img = "https://ishopchangi.scene7.com/is/image/changiairport/mp00088855-1-courvoisier-1726818310663"
+    a = Product(site="changi", brand="Martell", name="Martell Noblige Noir 1000ML 40%", image=img, url="u1")
+    b = Product(site="changi", brand="Courvoisier", name="COURVOISIER VSOP 1000ML 40%", image=img, url="u2")
+    c1 = Product(site="changi", brand="Hendrick's", name="HENDRICK'S GIN 1000ML", image="https://x/image1_2026.jpeg", url="u3")
+    c2 = Product(site="changi", brand="Craggy Range", name="CRAGGY RANGE TE MUNA 750ML", image="https://x/image1_2026.jpeg", url="u4")
+    fix_shared_images([a, b, c1, c2])
+    assert (a.image, b.image, c1.image, c2.image) == (None, img, None, None)

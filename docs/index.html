@@ -100,7 +100,12 @@ details li{margin:6px 0;font-size:15px}
 .lb-info h3{margin:2px 0 8px;font-size:18px;line-height:1.35}
 .lb-info .row{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;font-size:15px}
 .lb-info .btn{margin-top:12px}
-.img button{border:0;background:none;padding:0;cursor:zoom-in;display:block}
+.img button{border:0;background:none;padding:0;cursor:zoom-in;display:block;position:relative}
+/* 示意圖：同一張照片被同網站好幾個不同商品（多半是不同年份）共用 */
+.img .demo{display:block;white-space:nowrap;position:absolute;left:0;right:0;bottom:0;font-size:10px;line-height:15px;text-align:center;color:#fff;background:#000000a0;border-radius:0 0 6px 6px;pointer-events:none}
+.lb-img{position:relative}
+.lb-demo{position:absolute;left:10px;top:10px;font-size:13px;font-weight:700;color:#fff;background:#000000b0;padding:4px 10px;border-radius:999px}
+.lb-note{font-size:13px;color:var(--mute);margin:8px 0 0}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.stack td.n{text-align:start}}
 @media(prefers-reduced-motion:no-preference){tbody tr{animation:in .25s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
 </style>
@@ -162,7 +167,7 @@ window.__imgFail=img=>{
   // wine0222 同一張圖有縮圖 t_xxx 和原圖 xxx 兩種，有的只有其中一種：先換另一種試一次
   const u=img.getAttribute('src')||'';
   if(!img.dataset.alt&&/wine0222\.com\/+upload\//.test(u)){img.dataset.alt='1';img.src=/\/upload\/t_/.test(u)?u.replace(/\/upload\/t_/,'/upload/'):u.replace(/\/upload\//,'/upload/t_');return}
-  const c=img.dataset.c;img.replaceWith(Object.assign(document.createElement('span'),{innerHTML:bottle(c)}))};
+  const c=img.dataset.c;img.parentElement?.querySelector('.demo')?.remove();img.replaceWith(Object.assign(document.createElement('span'),{innerHTML:bottle(c)}))};
 
 const fillSites=()=>{
   $('fSite').innerHTML='<option value="">全部網站</option>'+Object.values(SITES).map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('');
@@ -195,7 +200,7 @@ const render=()=>{
   VIEW=rows;
   $('rows').innerHTML=rows.length?rows.slice(0,show).map((r,i)=>{
     const img=safeUrl(r.image),url=safeUrl(r.url);
-    const im=img?`<button type="button" data-i="${i}" title="放大圖片"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-c="${col(r)}" onerror="__imgFail(this)"></button>`:`<span>${bottle(col(r))}</span>`;
+    const im=img?`<button type="button" data-i="${i}" title="放大圖片"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-c="${col(r)}" onerror="__imgFail(this)">${r._demo?'<span class="demo">示意圖</span>':''}</button>`:`<span>${bottle(col(r))}</span>`;
     const nm=url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(r.name)}</a>`:esc(r.name);
     const hasP=r.promo_price!=null&&r.list_price!=null&&r.promo_price<r.list_price;
     const sc=r.stock?(/缺貨|少量|Few/i.test(r.stock)?'warn':'ok'):'';
@@ -229,9 +234,9 @@ const lbShow=i=>{
   if(!withImg.length)return;
   if(!withImg.includes(i))i=withImg[0];
   const r=VIEW[i],url=safeUrl(r.url);
-  $('lbImg').innerHTML=`<img src="${esc(safeUrl(r.image))}" alt="${esc(r.name)}" referrerpolicy="no-referrer" onerror="if(!this.dataset.alt&&/wine0222\.com\/+upload\//.test(this.src)){this.dataset.alt=1;this.src=/\/upload\/t_/.test(this.src)?this.src.replace(/\/upload\/t_/,'/upload/'):this.src.replace(/\/upload\//,'/upload/t_')}">`;
+  $('lbImg').innerHTML=`<img src="${esc(safeUrl(r.image))}" alt="${esc(r.name)}" referrerpolicy="no-referrer" onerror="if(!this.dataset.alt&&/wine0222\.com\/+upload\//.test(this.src)){this.dataset.alt=1;this.src=/\/upload\/t_/.test(this.src)?this.src.replace(/\/upload\/t_/,'/upload/'):this.src.replace(/\/upload\//,'/upload/t_')}">`+(r._demo?'<span class="lb-demo">示意圖</span>':'');
   const hasP=r.promo_price!=null&&r.list_price!=null&&r.promo_price<r.list_price;
-  $('lbInfo').innerHTML=`<b>${esc(r.brand)}・${esc(SITES[r.site]?.name||r.site)}</b><h3>${esc(r.name)}</h3>
+  $('lbInfo').innerHTML=`<b>${esc(r.brand)}・${esc(SITES[r.site]?.name||r.site)}</b><h3>${esc(r.name)}</h3>${r._demo?'<p class="lb-note">網站上好幾個商品共用這張照片，酒標上的年份或容量可能和這個商品不同。</p>':''}
     <div class="row">${r.volume_ml?`<span>${esc(r.volume_ml)} ml</span>`:''}${r.abv!=null?`<span>${esc(r.abv)}%</span>`:''}
     <span class="${hasP?'strike':''}">${money(r.list_price,r.currency)}</span>${r.promo_price!=null?`<span class="promo">${money(r.promo_price,r.currency)}</span>`:''}
     ${r.stock?`<span class="stock">${esc(r.stock)}</span>`:''}</div>
@@ -252,7 +257,11 @@ document.addEventListener('keydown',e=>{if($('lb').hidden)return;
 // 本機報表（report.html）把資料直接放在網頁裡；網站版則從 data/ 讀取
 (window.__PRODUCTS__&&window.__SITES__?Promise.resolve([window.__PRODUCTS__,window.__SITES__]):
  Promise.all([fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()),fetch('data/sites.json',{cache:'no-store'}).then(r=>r.json())]))
-.then(([p,s])=>{D=p;s.sites=s.sites.filter(x=>x.name);   // 舊版程式上傳時可能夾帶已移除的網站（沒有名稱）：不顯示
+.then(([p,s])=>{D=p;
+  // 找出示意圖：同一網站裡，同一張照片用在 2 個以上不同品名的商品
+  {const names={};for(const r of p){if(!r.image)continue;const k=r.site+'|'+r.image;(names[k]??=new Set()).add(r.name.toLowerCase())}
+   for(const r of p)r._demo=!!r.image&&names[r.site+'|'+r.image].size>1}
+s.sites=s.sites.filter(x=>x.name);   // 舊版程式上傳時可能夾帶已移除的網站（沒有名稱）：不顯示
   SITES=Object.fromEntries(s.sites.map(x=>[x.id,x]));$('sub').textContent=`${s.sites.length} 個酒類網站，共 ${p.length.toLocaleString('en')} 件商品。最後更新：${fmtTime(s.updated)}`;
   if(st.site&&!SITES[st.site])st.site='';fillSites();fillBrands();render()})
 .catch(e=>{$('cnt').textContent='資料載入失敗';$('rows').innerHTML=`<tr><td colspan="8" class="empty">讀不到 data/products.json：${esc(e.message)}</td></tr>`});

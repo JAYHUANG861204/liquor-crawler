@@ -27,7 +27,34 @@ def crawl(limit: int | None = None) -> list[Product]:
         cards = extract_cards(page, PRODUCT_RE)
     out = [parse_card(c) for c in cards]
     out = [p for p in out if p.name]
+    fix_shared_images(out)
     return out[:limit] if limit else out
+
+
+def _slug_words(url: str) -> set[str]:
+    """樟宜圖檔名：mp00088855-1-courvoisier-1726818310663 → {"courvoisier"}"""
+    m = re.search(r"mp\d+-\d+-([a-z0-9-]+?)-\d{10,}", url or "", re.I)
+    return {w for w in (m.group(1).lower().split("-") if m else []) if len(w) >= 3}
+
+
+def fix_shared_images(products) -> int:
+    """有些商品卡沒有自己的圖，會抓到隔壁商品的圖（Martell 配到波爾多紅酒的圖）。
+    同一張圖被不同商品共用時：圖檔名的字出現在品名裡的那個才是主人，其他人的圖拿掉；分不出來就全部拿掉。"""
+    from collections import defaultdict
+    groups = defaultdict(list)
+    for p in products:
+        if p.image:
+            groups[p.image].append(p)
+    removed = 0
+    for img, ps in groups.items():
+        if len({p.name.lower() for p in ps}) < 2:
+            continue
+        words = _slug_words(img)
+        for p in ps:
+            if not words or not any(w in p.name.lower() for w in words):
+                p.image = None
+                removed += 1
+    return removed
 
 
 def _name_from_slug(url: str) -> str:
