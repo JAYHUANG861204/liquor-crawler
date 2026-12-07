@@ -162,10 +162,11 @@ def crawl(limit: int | None = None) -> list[Product]:
         def on_resp(r):   # 記下網站背後的資料網址（找有沒有一次列出全部商品的 API）
             try:
                 ct = r.headers.get("content-type") or ""
-                if r.request.resource_type in ("xhr", "fetch") and "json" in ct and len(xhr) < 60 \
-                        and re.search(r"dutyzero|cdfmembers|cdf", r.url):
+                if r.request.resource_type in ("xhr", "fetch") and "json" in ct and len(xhr) < 40 \
+                        and "preorder." in r.url and re.search(r"product|search|categ|item|activity|list", r.url, re.I) \
+                        and not re.search(r"agreement|shophomepartdata|hotwords|floatinglist|dialoglist", r.url):
                     xhr.append({"url": r.url[:300], "method": r.request.method,
-                                "post": (r.request.post_data or "")[:300], "body": r.text()[:400]})
+                                "post": (r.request.post_data or "")[:500], "body": r.text()[:900]})
             except Exception:  # noqa: BLE001
                 pass
         ctx.on("response", on_resp)
