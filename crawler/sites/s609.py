@@ -72,7 +72,7 @@ def crawl(limit: int | None = None) -> list[Product]:
     return out
 
 
-MAX_DETAILS = 900   # 每天打開的商品頁（補酒精濃度、容量；約 1.3 秒一頁）；其他沿用上次的
+MAX_DETAILS = 600   # 每天打開的商品頁（補酒精濃度、容量；約 1.7 秒一頁）；沒有酒精濃度的優先，其他沿用上次的
 
 
 def detail_info(html: str) -> dict:
@@ -96,7 +96,7 @@ def add_details(products: list[Product], limit: int | None) -> None:
     prev = {p.get("url"): p for p in previous_products(SITE)}
     state = load_state(SITE)
     fetched = state.setdefault("fetched", {})
-    order = sorted(products, key=lambda p: (p.url in fetched, fetched.get(p.url, "")))
+    order = sorted(products, key=lambda p: (bool(prev.get(p.url, {}).get("abv")), p.url in fetched, fetched.get(p.url, "")))
     todo = order[: (limit or MAX_DETAILS)]
     s = session()
     got = 0

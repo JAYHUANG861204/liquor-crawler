@@ -28,6 +28,7 @@ JS_MENU = """(pat) => [...document.querySelectorAll('a[href]')]
   .filter(a => new RegExp(pat).test((a.innerText || '').trim()))
   .map(a => [(a.innerText || '').trim(), a.href.split('#')[0]])"""
 MAX_PAGES = 300
+MAX_DETAILS = 400   # 每次最多打開的商品頁（約 4 秒一頁）；已有酒精濃度的沿用上次
 # 分類頁上只放「精選品牌」的幾件商品，完整商品在各品牌頁（/brand/Moutai-27173），所以也要逛品牌頁
 BRAND_RE = r"dutyzero\.com\.hk/brand/"
 JS_BRANDS = """(pat) => [...document.querySelectorAll('a[href]')]
@@ -129,18 +130,59 @@ def detail_info(text: str) -> dict:
     return out
 
 
+PREORDER = "https://preorder.dutyzero.com.hk/"
+
+
+def visit_store(ctx, SAMPLES) -> None:
+    """試探：商品頁上的「進店逛逛」（機場提貨店，商品數量 975）會到哪個網址、列出多少商品。"""
+    try:
+        pg = open_page(ctx, PREORDER + "item/p15919844", wait_ms=2500)
+        link = pg.get_by_text("進店逛逛").first
+        if link.count():
+            link.click(timeout=5000)
+            pg.wait_for_timeout(4000)
+        SAMPLES["dutyzero store"] = [{"url": pg.url}]
+        slow_scroll(pg)
+        scroll_and_more(pg, max_rounds=8)
+        n_links = pg.evaluate("() => document.querySelectorAll('a[href*=\"/item/\"]').length")
+        SAMPLES["dutyzero store"].append({"items_after_scroll": n_links,
+                                          "text": pg.evaluate("() => document.body.innerText")[:1500]})
+        log.info("hk 機場店頁面 %s：%d 個商品連結", pg.url, n_links)
+        pg.close()
+    except Exception as e:  # noqa: BLE001
+        log.warning("hk 機場店頁面試探失敗：%s", e)
+
+
 def crawl(limit: int | None = None) -> list[Product]:
     cards: dict[str, dict] = {}
     with browser() as ctx:
+        from ..browser import SAMPLES
+        xhr = SAMPLES.setdefault("dutyzero xhr", [])
+
+        def on_resp(r):   # 記下網站背後的資料網址（找有沒有一次列出全部商品的 API）
+            try:
+                ct = r.headers.get("content-type") or ""
+                if r.request.resource_type in ("xhr", "fetch") and "json" in ct and len(xhr) < 60 \
+                        and re.search(r"dutyzero|cdfmembers|cdf", r.url):
+                    xhr.append({"url": r.url[:300], "method": r.request.method,
+                                "post": (r.request.post_data or "")[:300], "body": r.text()[:400]})
+            except Exception:  # noqa: BLE001
+                pass
+        ctx.on("response", on_resp)
         home = open_page(ctx, BASE, wait_ms=3000)
-        switch_to_airport(home)
+        airport = switch_to_airport(home)
+        if airport:
+            home.goto(PREORDER, wait_until="domcontentloaded")
+            home.wait_for_timeout(3000)
+            visit_store(ctx, SAMPLES)
         menu = home.evaluate(JS_MENU, MENU_TEXT.pattern)
         menu_urls = list(dict.fromkeys(u for _, u in menu if u.startswith("http")))
         log.info("hk 選單分類：%s", "、".join(f"{t}" for t, _ in menu[:12]) or "（沒找到）")
         from ..browser import SAMPLES
         SAMPLES.setdefault("dutyzero menu", []).extend([{"text": t, "url": u} for t, u in menu[:20]])
         # 先逛選單上的完整分類，再逛首頁上的活動頁
-        queue = menu_urls + SEEDS + [u for u in home.evaluate(JS_LINKS, CATEGORY_RE)
+        seeds = [u for u in SEEDS if not airport or "preorder." in u]   # 機場提貨模式只逛 preorder 網站
+        queue = menu_urls + seeds + [u for u in home.evaluate(JS_LINKS, CATEGORY_RE)
                                      if not SKIP_CATEGORY.search(unquote(u)) and u not in menu_urls]
         for c in extract_cards(home, PRODUCT_RE):
             cards.setdefault(c["url"], c)
@@ -197,9 +239,18 @@ def crawl(limit: int | None = None) -> list[Product]:
                 break
         # 商品頁：補酒精濃度（列表上沒有）
         details = 0
-        for c in list(cards.values())[: (limit or 10**6)]:
+        from ..common import previous_products
+        prev = {p.get("url"): p for p in previous_products(SITE)}
+        todo = []
+        for c in cards.values():
             if not c.get("url") or "/item/" not in c["url"]:
                 continue
+            pv = prev.get(c["url"]) or {}
+            if pv.get("abv"):     # 上次已經有酒精濃度：沿用，不用再開
+                c["detail"] = {"abv": pv["abv"], "volume": pv.get("volume_ml")}
+            else:
+                todo.append(c)
+        for c in todo[: (limit or MAX_DETAILS)]:
             try:
                 pg = open_page(ctx, c["url"], wait_ms=1500)
                 txt = pg.evaluate(JS_TEXT)
