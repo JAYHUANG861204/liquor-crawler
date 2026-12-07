@@ -1,66 +1,51 @@
-2026-12-07 12:54:14,263 INFO ==== DUTY ZERO 香港 開始 ====
-2026-12-07 12:54:32,798 WARNING hk 切換機場提貨失敗：Locator.click: Timeout 3000ms exceeded.
-Call log:
-  - waiting for get_by_text(re.compile(r"出發層")).first
-    - locator resolved to <span class="name-text" data-v-7185855b="">出發層 - 提貨點</span>
-  - attempting click action
-    2 × waiting for element to be visible, enabled and stable
-      - element is visible, enabled and stable
-      - scrolling into view if needed
-      - done scrolling
-      - <div data-v-2be8a195="" class="dialog__content">請注意，您正在瀏覽 DUTY ZERO by cdf 的線上預購系統。↵↵出行前至少提前12小時下…</div> from <div data-v-11bd2ea2="" data-v-5d2761b8="">…</div> subtree intercepts pointer events
-    - retrying click action
-    - waiting 20ms
-    2 × waiting for element to be visible, enabled and stable
-      - element is visible, enabled and stable
-      - scrolling into view if needed
-      - done scrolling
-      - <div data-v-2be8a195="" class="dialog__content">請注意，您正在瀏覽 DUTY ZERO by cdf 的線上預購系統。↵↵出行前至少提前12小時下…</div> from <div data-v-11bd2ea2="" data-v-5d2761b8="">…</div> subtree intercepts pointer events
-    - retrying click action
-      - waiting 100ms
-    5 × waiting for element to be visible, enabled and stable
-      - element is visible, enabled and stable
-      - scrolling into view if needed
-      - done scrolling
-      - <div data-v-2be8a195="" class="dialog__content">請注意，您正在瀏覽 DUTY ZERO by cdf 的線上預購系統。↵↵出行前至少提前12小時下…</div> from <div data-v-11bd2ea2="" data-v-5d2761b8="">…</div> subtree intercepts pointer events
-    - retrying click action
-      - waiting 500ms
-    - waiting for element to be visible, enabled and stable
-    - element is visible, enabled and stable
-    - scrolling into view if needed
-
-2026-12-07 12:54:32,802 INFO hk 選單分類：威士忌、中國酒、葡萄酒、干邑、氈酒/其他酒類、威士忌、中國酒、葡萄酒、干邑、氈酒/其他酒類
-2026-12-07 12:56:22,139 INFO hk r.dutyzero.com.hk/showactivity/威士忌-21029：19 件
-2026-12-07 12:58:11,858 INFO hk r.dutyzero.com.hk/showactivity/中國酒-21032：25 件
-2026-12-07 13:00:01,445 INFO hk r.dutyzero.com.hk/showactivity/葡萄酒-21037：20 件
-2026-12-07 13:01:51,023 INFO hk er.dutyzero.com.hk/showactivity/干邑-21034：20 件
-2026-12-07 13:03:40,539 INFO hk tyzero.com.hk/showactivity/氈酒-其他酒類-21045：20 件
-2026-12-07 13:03:53,019 INFO hk w.dutyzero.com.hk/showactivity/威士忌-11828：26 件
-2026-12-07 13:05:42,457 INFO hk utyzero.com.hk/showactivity/香檳-氣泡酒-21039：20 件
-2026-12-07 13:07:31,853 INFO hk order.dutyzero.com.hk/showactivity/32533：0 件
-2026-12-07 13:09:21,894 INFO hk order.dutyzero.com.hk/showactivity/59586：26 件
-2026-12-07 13:11:12,528 INFO hk order.dutyzero.com.hk/showactivity/59588：25 件
-2026-12-07 13:13:01,934 INFO hk order.dutyzero.com.hk/showactivity/59669：15 件
-2026-12-07 13:14:51,749 INFO hk order.dutyzero.com.hk/showactivity/57653：24 件
-2026-12-07 13:16:41,291 INFO hk .dutyzero.com.hk/showactivity/美酒優惠-59586：26 件
-2026-12-07 13:18:31,196 INFO hk utyzero.com.hk/showactivity/葡萄酒-香檳-59588：25 件
-2026-12-07 13:20:20,564 INFO hk .dutyzero.com.hk/showactivity/3倍積分-59669：15 件
-2026-12-07 13:22:11,437 INFO hk 打開 26 個商品頁，取得酒精濃度 220 筆
-2026-12-07 13:22:11,483 INFO hk 開了 15 頁（分類 15、品牌 0），共 223 件
-2026-12-07 13:22:11,527 INFO ==== DUTY ZERO 香港 結束：ok 223 筆，1677 秒 ====
-2026-12-07 13:22:12,712 INFO 清理完成：保留 21424 筆，剔除 1 筆（無效品名、促銷公告、非酒類、重複）
-2026-12-07 13:22:13,001 INFO 共 21424 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
-2026-12-07 13:22:13,327 INFO 品質檢查 609：1150 筆，嚴重問題 無
-2026-12-07 13:22:13,327 INFO 品質檢查 changi：1247 筆，嚴重問題 無
-2026-12-07 13:22:13,327 INFO 品質檢查 hk：222 筆，嚴重問題 無
-2026-12-07 13:22:13,328 INFO 品質檢查 9city：849 筆，嚴重問題 無
-2026-12-07 13:22:13,328 INFO 品質檢查 my9：2462 筆，嚴重問題 無
-2026-12-07 13:22:13,328 INFO 品質檢查 icheers：932 筆，嚴重問題 無
-2026-12-07 13:22:13,328 INFO 品質檢查 chateaux：11648 筆，嚴重問題 無
-2026-12-07 13:22:13,328 INFO 品質檢查 wine0222：2914 筆，嚴重問題 {'品牌是促銷文字': 1, '以容量來看價格太低': 1}
-2026-12-07 13:22:13,603 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
-2026-12-07 13:24:36,793 INFO Excel 縮圖 1496 / 1500
-2026-12-07 13:24:56,039 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
+2026-12-07 13:29:41,477 INFO ==== DUTY ZERO 香港 開始 ====
+2026-12-07 13:29:56,986 INFO hk 已切換成「機場提貨」
+2026-12-07 13:30:00,932 INFO hk 關掉提示視窗：我知道了
+2026-12-07 13:30:02,444 INFO hk 關掉提示視窗：我知道了
+2026-12-07 13:30:03,952 INFO hk 關掉提示視窗：出發層 - 提貨點
+2026-12-07 13:30:05,458 INFO hk 關掉提示視窗：出發層 - 提貨點
+2026-12-07 13:30:06,961 INFO hk 目前在機場預購網站（機場提貨）
+2026-12-07 13:30:06,963 INFO hk 選單分類：威士忌、中國酒、葡萄酒、干邑、氈酒/其他酒類、威士忌、中國酒、葡萄酒、干邑、氈酒/其他酒類
+2026-12-07 13:31:56,219 INFO hk r.dutyzero.com.hk/showactivity/威士忌-21029：19 件
+2026-12-07 13:33:45,404 INFO hk r.dutyzero.com.hk/showactivity/中國酒-21032：25 件
+2026-12-07 13:35:34,481 INFO hk r.dutyzero.com.hk/showactivity/葡萄酒-21037：20 件
+2026-12-07 13:37:23,552 INFO hk er.dutyzero.com.hk/showactivity/干邑-21034：20 件
+2026-12-07 13:39:12,698 INFO hk tyzero.com.hk/showactivity/氈酒-其他酒類-21045：20 件
+2026-12-07 13:41:01,665 INFO hk utyzero.com.hk/showactivity/香檳-氣泡酒-21039：20 件
+2026-12-07 13:42:50,909 INFO hk order.dutyzero.com.hk/showactivity/32533：0 件
+2026-12-07 13:44:40,610 INFO hk order.dutyzero.com.hk/showactivity/59586：26 件
+2026-12-07 13:46:30,111 INFO hk order.dutyzero.com.hk/showactivity/59588：25 件
+2026-12-07 13:48:18,996 INFO hk order.dutyzero.com.hk/showactivity/59669：15 件
+2026-12-07 13:50:08,233 INFO hk order.dutyzero.com.hk/showactivity/57653：24 件
+2026-12-07 13:51:57,375 INFO hk .dutyzero.com.hk/showactivity/美酒優惠-59586：26 件
+2026-12-07 13:53:46,610 INFO hk utyzero.com.hk/showactivity/葡萄酒-香檳-59588：25 件
+2026-12-07 13:55:35,248 INFO hk .dutyzero.com.hk/showactivity/3倍積分-59669：15 件
+2026-12-07 13:55:40,058 INFO hk 打開 1 個商品頁，取得酒精濃度 196 筆
+2026-12-07 13:55:57,069 INFO hk 分類 384310：網站說有 489 件，累計 487 件
+2026-12-07 13:55:59,958 INFO hk 分類 384316：網站說有 123 件，累計 610 件
+2026-12-07 13:56:12,197 INFO hk 分類 384386：網站說有 461 件，累計 1067 件
+2026-12-07 13:56:14,812 INFO hk 分類 384350：網站說有 115 件，累計 1182 件
+2026-12-07 13:56:17,598 INFO hk 分類 384541：網站說有 140 件，累計 1322 件
+2026-12-07 13:56:19,141 INFO hk 分類 384430：網站說有 66 件，累計 1388 件
+2026-12-07 13:56:22,200 INFO hk 分類 1193403：網站說有 122 件，累計 1388 件
+2026-12-07 13:56:28,387 INFO hk 分類 1193421：網站說有 240 件，累計 1388 件
+2026-12-07 13:56:29,676 INFO hk 分類 1146215：網站說有 39 件，累計 1388 件
+2026-12-07 13:56:29,677 INFO hk 商品列表共 1388 件，其中酒類 1388 件
+2026-12-07 14:07:09,982 INFO hk 用商品列表取得 1388 件（有酒精濃度 303 件）
+2026-12-07 14:07:10,025 INFO ==== DUTY ZERO 香港 結束：ok 1388 筆，2249 秒 ====
+2026-12-07 14:07:10,644 INFO 清理完成：保留 22590 筆，剔除 0 筆（無效品名、促銷公告、非酒類、重複）
+2026-12-07 14:07:10,840 INFO 共 22590 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
+2026-12-07 14:07:11,039 INFO 品質檢查 609：1150 筆，嚴重問題 無
+2026-12-07 14:07:11,039 INFO 品質檢查 changi：1247 筆，嚴重問題 無
+2026-12-07 14:07:11,039 INFO 品質檢查 hk：1388 筆，嚴重問題 {'品牌是單位或數字': 1}
+2026-12-07 14:07:11,039 INFO 品質檢查 9city：849 筆，嚴重問題 無
+2026-12-07 14:07:11,039 INFO 品質檢查 my9：2462 筆，嚴重問題 無
+2026-12-07 14:07:11,039 INFO 品質檢查 icheers：932 筆，嚴重問題 無
+2026-12-07 14:07:11,040 INFO 品質檢查 chateaux：11648 筆，嚴重問題 無
+2026-12-07 14:07:11,040 INFO 品質檢查 wine0222：2914 筆，嚴重問題 {'品牌是促銷文字': 1, '以容量來看價格太低': 1}
+2026-12-07 14:07:11,223 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
+2026-12-07 14:09:39,637 INFO Excel 縮圖 1496 / 1500
+2026-12-07 14:09:49,825 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
 
 === 609（1150 筆）===
   [可疑] 品牌未轉成英文: 298 筆（26%）
@@ -92,20 +77,21 @@ Call log:
          Minuty-M | MINUTY-M | None | None | 49.0/43.0
          Piper-Heidsieck | PIPER-HEIDSIECK | 750.0 | None | 950.0/855.0
 
-=== hk（222 筆）===
-  [可疑] 沒有圖片: 9 筆（4%）
-         Kweichow Moutai | 貴州茅台 53度醬香型白酒 500毫升丨Flying Fairy Kwei Chow Moutai Chiew | 500.0 | 53.0 | 2050.0/None
-         Hendrick's | Hendrick's 亨利爵士氈酒 1公升 | Hendrick's Gin 1L | 1000.0 | 44.0 | 425.0/None
-  [可疑] 品牌全大寫: 6 筆（3%）
+=== hk（1388 筆）===
+  [錯誤] 品牌是單位或數字: 1 筆（0%）
+         vol | 53度酒仙 支雲酒 500毫升 丨53%vol 500mL Jiuxian Zhiyun | 500.0 | 53.0 | 910.0/None
+  [可疑] 品牌未轉成英文: 91 筆（7%）
+         芝華士 | 芝華士 12年調和蘇格蘭威士忌 1公升 x 2丨Chivas Regal 12 Year Old Blende | 1000.0 | None | 740.0/None
+         芝華士 | 芝華士 18年調和蘇格蘭威士忌 1公升 x 2丨Chivas Regal 18 Year Old Blende | 1000.0 | None | 1980.0/None
+  [可疑] 沒有容量: 16 筆（1%）
+         布赫拉迪 | 布赫拉迪 奧特摩 15.1威士忌 | Bruichladdich OCTOMORE 15. | None | None | 1350.0/1215.0
+         布赫拉迪 | 布赫拉迪21年單一麥芽威士忌 | Bruichladdich 21 Aged Years | None | None | 2168.0/1626.0
+  [可疑] 品牌全大寫: 6 筆（0%）
          JING | JING 參茸勁酒 500毫升丨Shen Rong Jing Jiu 500ml | 500.0 | 38.0 | 288.0/245.0
          JING | JING 參茸勁酒 100毫升*6丨Shen Rong Jing Jiu 100ml*6 | 100.0 | 38.0 | 348.0/None
-  [可疑] 沒有容量: 2 筆（1%）
-         Duc de Fugue | Duc de Fugue 帝佛卡 X.O干邑白蘭地限量禮盒裝版 (700+50)毫升丨Duc de Fugue | None | 40.0 | 1280.0/None
-         The Balvenie | 百富25年珍稀融合單一麥芽威士忌丨Balvenie rare marriage 25 YO Single Ma | None | 30.0 | 6200.0/None
-  [可疑] 品牌長度異常: 1 筆（0%）
+  [可疑] 品牌長度異常: 3 筆（0%）
          Château Pichon-Longuevill | Château Pichon-Longueville Lalande 碧尚女爵酒莊紅葡萄酒 2017 750毫 | 750.0 | 13.0 | 1650.0/None
-  [可疑] 品牌未轉成英文: 1 筆（0%）
-         蘇酋長 | 蘇酋長 1996年單桶單一麥芽威士忌 700毫升丨Chieftain's Single Cask 1996 S | 700.0 | 52.400000000000006 | 5615.0/3089.0
+         Biondi-Santi Brunello di  | Biondi-Santi Brunello di Montalcino 碧安帝山迪布魯奈羅紅葡萄酒 2019  | 750.0 | None | 1880.0/1786.0
 
 === 9city（849 筆）===
   [可疑] 品牌未轉成英文: 35 筆（4%）
@@ -191,4 +177,4 @@ Call log:
   [可疑] 品名只有品牌: 1 筆（0%）
          多穗威士忌 | 多穗威士忌 | 700.0 | 40.0 | 1150.0/None
 
-嚴重問題合計：2 筆
+嚴重問題合計：3 筆
