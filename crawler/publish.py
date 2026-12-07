@@ -99,17 +99,26 @@ def merge_and_save(ran: list[str], mine_products: list[dict], mine_status: dict,
     from .clean import clean_all
     from .sites import SITES
     latest = _load(run.PRODUCTS_JSON, [])
+    # 只清理這次自己跑的網站；其他網站沿用 GitHub 上的（可能是較新版程式清理過的，舊版電腦不要去改動它）
+    mine_products, _ = clean_all(mine_products)
     merged = [p for p in latest if p["site"] not in ran] + mine_products
-    order = {sid: i for i, sid in enumerate(SITES)}
-    merged.sort(key=lambda p: order.get(p["site"], 99))
-    merged, _ = clean_all(merged)
     st = _load(run.SITES_JSON, {"sites": []})
-    by_id = {x["id"]: x for x in st.get("sites", [])}
+    by_id = {x["id"]: x for x in st.get("sites", []) if x.get("name")}
     by_id.update(mine_status)
+    # 網站清單：這版程式認得的 + GitHub 上已有的（較新版程式加的網站不要被舊電腦刪掉）
+    site_ids = list(SITES) + [sid for sid in by_id if sid not in SITES]
+    order = {sid: i for i, sid in enumerate(site_ids)}
+    merged.sort(key=lambda p: order.get(p["site"], 99))
     counts = {}
     for p in merged:
         counts[p["site"]] = counts.get(p["site"], 0) + 1
-    st["sites"] = [dict(by_id.get(sid, {"id": sid}), count=counts.get(sid, 0)) for sid in SITES]
+    def entry(sid):
+        e = dict(by_id.get(sid, {"id": sid}))
+        if sid in SITES:   # 名稱、網址等以程式裡的為準
+            _, name, home, currency, how = SITES[sid]
+            e.update(name=name, home=home, currency=currency, how=how)
+        return dict(e, count=counts.get(sid, 0))
+    st["sites"] = [entry(sid) for sid in site_ids]
     st["updated"] = datetime.now(run.TW).isoformat(timespec="seconds")
     os.makedirs(run.DATA_DIR, exist_ok=True)
     with open(run.PRODUCTS_JSON, "w", encoding="utf-8", newline="\n") as f:

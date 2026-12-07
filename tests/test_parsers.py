@@ -256,3 +256,11 @@ def test_clean_uses_site_brand_field():
              list_price=10000.0, promo_price=None, currency="TWD", stock=None, image=None, url="u",
              extra={"brand_field": "Albert Bichot"})
     assert clean_product(p)["brand"] == "Albert Bichot"
+
+
+def test_clean_all_drops_identical_looking_rows():
+    from crawler.clean import clean_all
+    base = dict(site="changi", brand="Hennessy", name="HENNESSY XO 1L 40%", volume_ml=1000.0, abv=40.0,
+                list_price=419.0, promo_price=None, currency="SGD", stock="有貨", image=None, extra={})
+    out, _ = clean_all([dict(base, url="https://a/1"), dict(base, url="https://a/2"), dict(base, url="https://a/3", list_price=399.0)])
+    assert [p["url"] for p in out] == ["https://a/1", "https://a/3"]

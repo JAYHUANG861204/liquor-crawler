@@ -68,6 +68,9 @@ def clean_product(p: dict) -> dict | None:
     # 圖片網址只到資料夾（例如 …/chateaux/）其實沒有圖，當作沒有圖片
     if p.get("image") and re.search(r"/$", p["image"].split("?")[0]):
         p["image"] = None
+    # 網頁是 https，http 圖片會被瀏覽器擋或自動改成 https：直接改好
+    if (p.get("image") or "").startswith("http://"):
+        p["image"] = "https://" + p["image"][7:]
     # 商品沒圖時網站拿自己的 logo 當 og:image（iCheers 的 Logo_OG.png）
     if p.get("image") and re.search(r"logo[^/]*$", p["image"].split("?")[0], re.I):
         p["image"] = None
@@ -151,9 +154,12 @@ def clean_all(products: list[dict]) -> tuple[list[dict], int]:
     for p in products:
         c = clean_product(p)
         key = (c["site"], c.get("url") or c["name"]) if c else None
-        if c is None or key in seen:
+        # 網頁上看起來一模一樣的兩列（同站、同品名、同容量、同價格、同庫存，只是網址不同）只留一列
+        look = (c["site"], c["name"].lower(), c.get("volume_ml"), c.get("list_price"), c.get("promo_price"), c.get("stock")) if c else None
+        if c is None or key in seen or look in seen:
             dropped += 1
             continue
         seen.add(key)
+        seen.add(look)
         out.append(c)
     return out, dropped
