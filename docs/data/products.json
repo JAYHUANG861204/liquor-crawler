@@ -23675,19 +23675,6 @@
 {
 "site": "hk",
 "brand": "Yang He",
-"name": "洋河 藍色經典 夢之藍M9 52度白酒 500毫升",
-"volume_ml": 500.0,
-"abv": null,
-"list_price": 2178.0,
-"promo_price": 1633.0,
-"currency": "HKD",
-"stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6260003041df0a5e6f062725.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p15757749"
-},
-{
-"site": "hk",
-"brand": "Yang He",
 "name": "洋河 藍色經典 海之藍42度白酒 480毫升",
 "volume_ml": 480.0,
 "abv": null,
@@ -23697,6 +23684,19 @@
 "stock": null,
 "image": "https://pic.cdfmembers.com/cd/shenqiProduct/62ac016b41df0a5e6f068c90.jpg/webp400",
 "url": "https://www.dutyzero.com.hk/item/p15771085"
+},
+{
+"site": "hk",
+"brand": "Yang He",
+"name": "洋河 藍色經典 夢之藍M9 52度白酒 500毫升",
+"volume_ml": 500.0,
+"abv": null,
+"list_price": 2178.0,
+"promo_price": 1633.0,
+"currency": "HKD",
+"stock": null,
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6260003041df0a5e6f062725.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p15757749"
 },
 {
 "site": "hk",
@@ -23960,19 +23960,6 @@
 },
 {
 "site": "hk",
-"brand": "Faustino",
-"name": "Faustino福斯蒂諾一世75周年紅葡萄酒 750毫升 | Faustino I 75 Aniversario 750ml",
-"volume_ml": 750.0,
-"abv": null,
-"list_price": 272.0,
-"promo_price": 177.0,
-"currency": "HKD",
-"stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/63903f5d41df0a5e6f07d013.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p15869817"
-},
-{
-"site": "hk",
 "brand": "Penfolds",
 "name": "奔富Bin 28 設拉子红葡萄酒 750毫升 | Penfolds Bin 28 Shiraz Red Wine 750ml",
 "volume_ml": 750.0,
@@ -23999,6 +23986,19 @@
 },
 {
 "site": "hk",
+"brand": "Faustino",
+"name": "Faustino福斯蒂諾一世75周年紅葡萄酒 750毫升 | Faustino I 75 Aniversario 750ml",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 272.0,
+"promo_price": 177.0,
+"currency": "HKD",
+"stock": null,
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/63903f5d41df0a5e6f07d013.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p15869817"
+},
+{
+"site": "hk",
 "brand": "Marqués de Murrieta",
 "name": "Marqués de Murrieta 穆里埃塔侯爵 紅葡萄酒 750毫升 | Marqués de Murrieta Castillo Ygay Gran Reserva Rioja Doca Red Wine 750ml",
 "volume_ml": 750.0,
@@ -24009,19 +24009,6 @@
 "stock": null,
 "image": "https://pic.cdfmembers.com/cd/shenqiProduct/68c8eb56861d3b4f0871e3d9.jpg/webp400",
 "url": "https://www.dutyzero.com.hk/item/p15878767"
-},
-{
-"site": "hk",
-"brand": "Faustino",
-"name": "Faustino 福斯蒂諾一世特級珍藏紅葡萄酒 750毫升 | Faustino I Gran Reserva 750ml",
-"volume_ml": 750.0,
-"abv": null,
-"list_price": 295.0,
-"promo_price": null,
-"currency": "HKD",
-"stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/68ad19ac41df0a5e6f103231.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p15772403"
 },
 {
 "site": "hk",
@@ -24061,6 +24048,19 @@
 "stock": null,
 "image": "https://pic.cdfmembers.com/cd/shenqiProduct/694387d81c39e040e61ce621.png/webp400",
 "url": "https://www.dutyzero.com.hk/item/p15870322"
+},
+{
+"site": "hk",
+"brand": "Penfolds",
+"name": "Penfolds 奔富 RWT 798 巴羅薩谷設拉子紅葡萄酒 750毫升 | Penfolds RWT Bin 798 Barossa Valley Shiraz 750ml",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 970.0,
+"promo_price": 873.0,
+"currency": "HKD",
+"stock": null,
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6aa23364829b8148ee2b09c8.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p16125977"
 },
 {
 "site": "hk",
@@ -24480,6 +24480,19 @@
 },
 {
 "site": "hk",
+"brand": "Faustino",
+"name": "Faustino 福斯蒂諾一世特級珍藏紅葡萄酒 750毫升 | Faustino I Gran Reserva 750ml",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 295.0,
+"promo_price": null,
+"currency": "HKD",
+"stock": null,
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/68ad19ac41df0a5e6f103231.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p15772403"
+},
+{
+"site": "hk",
 "brand": "Chevalier de Lascombes",
 "name": "Chevalier de Lascombes 力士金騎士副牌 紅葡萄酒 750毫升 | Chevalier de Lascombes Red Wine 750ml",
 "volume_ml": 750.0,
@@ -24857,19 +24870,6 @@
 },
 {
 "site": "hk",
-"brand": "The Dalmore",
-"name": "The Dalmore 大摩18年蘇格蘭威士忌 700毫升 | The Dalmore 18 Years Single Malt Whisky 700ml",
-"volume_ml": 700.0,
-"abv": null,
-"list_price": 3830.0,
-"promo_price": 1915.0,
-"currency": "HKD",
-"stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/645dbecb1c39e040e61461c2.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p15823668"
-},
-{
-"site": "hk",
 "brand": "Highland Park",
 "name": "Highland Park 高原騎士15年單一麥芽威士忌 700毫升 | Highland Park 15YO Single Malt Scotch Whisky 700ml",
 "volume_ml": 700.0,
@@ -24922,16 +24922,16 @@
 },
 {
 "site": "hk",
-"brand": "Highland Park",
-"name": "Highland Park 高原騎士 12年 單一麥芽威士忌 700毫升 | Highland Park 12 Years Old Single Malt Whisky 700ml",
+"brand": "The Dalmore",
+"name": "The Dalmore 大摩18年蘇格蘭威士忌 700毫升 | The Dalmore 18 Years Single Malt Whisky 700ml",
 "volume_ml": 700.0,
 "abv": null,
-"list_price": 618.0,
-"promo_price": 495.0,
+"list_price": 3830.0,
+"promo_price": 1915.0,
 "currency": "HKD",
 "stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6465b07f1c39e040e6146cc5.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p15823855"
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/645dbecb1c39e040e61461c2.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p15823668"
 },
 {
 "site": "hk",
@@ -24945,6 +24945,19 @@
 "stock": null,
 "image": "https://pic.cdfmembers.com/cd/shenqiProduct/6228452434f7df36c53d43c8.jpg/webp400",
 "url": "https://www.dutyzero.com.hk/item/p15743305"
+},
+{
+"site": "hk",
+"brand": "Highland Park",
+"name": "Highland Park 高原騎士 12年 單一麥芽威士忌 700毫升 | Highland Park 12 Years Old Single Malt Whisky 700ml",
+"volume_ml": 700.0,
+"abv": null,
+"list_price": 618.0,
+"promo_price": 495.0,
+"currency": "HKD",
+"stock": null,
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6465b07f1c39e040e6146cc5.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p15823855"
 },
 {
 "site": "hk",
@@ -24974,6 +24987,19 @@
 },
 {
 "site": "hk",
+"brand": "Bowmore",
+"name": "Bowmore 波摩 18年單一純麥威士忌 700毫升 | Bowmore 18 Years Single Malt Whisky700ml",
+"volume_ml": 700.0,
+"abv": null,
+"list_price": 1350.0,
+"promo_price": 1147.0,
+"currency": "HKD",
+"stock": null,
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6228456d3daff27124d579e1.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p15743837"
+},
+{
+"site": "hk",
 "brand": "Penderyn",
 "name": "Penderyn 威爾斯潘德林法拉第單一純麥威士忌 700毫升 |Faraday Single Malt Welsh Whisky 700ml",
 "volume_ml": 700.0,
@@ -24984,6 +25010,19 @@
 "stock": null,
 "image": "https://pic.cdfmembers.com/cd/shenqiProduct/622845e6de8ebe3386228547.jpg/webp400",
 "url": "https://www.dutyzero.com.hk/item/p15757677"
+},
+{
+"site": "hk",
+"brand": "Laphroaig",
+"name": "Laphroaig 拉佛格10年單一純麥威士忌700毫升 | Laphroaig 10 Year Old Whisky 750ml",
+"volume_ml": 700.0,
+"abv": null,
+"list_price": 580.0,
+"promo_price": null,
+"currency": "HKD",
+"stock": null,
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/651f80ef1c39e040e6155508.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p15832730"
 },
 {
 "site": "hk",
@@ -25026,42 +25065,42 @@
 },
 {
 "site": "hk",
-"brand": "Laphroaig",
-"name": "Laphroaig 拉佛格10年單一純麥威士忌700毫升 | Laphroaig 10 Year Old Whisky 750ml",
+"brand": "Smokey Joe",
+"name": "Smokey Joe 冒煙的喬 艾雷島調和蘇格蘭威士忌 700h毫升 | Smokey Joe Blended Malt Scotch Whisky 700ml",
 "volume_ml": 700.0,
 "abv": null,
-"list_price": 580.0,
+"list_price": 445.0,
+"promo_price": 312.0,
+"currency": "HKD",
+"stock": null,
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/652623778b4bea5d108e8178.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p15832341"
+},
+{
+"site": "hk",
+"brand": "Singleton",
+"name": "The Singleton 蘇格登 12年雪莉桶單一麥芽威士忌 700毫升 | The Singleton 12 Years Old Sherry Cask Whisky 700ml",
+"volume_ml": 700.0,
+"abv": null,
+"list_price": 540.0,
 "promo_price": null,
 "currency": "HKD",
 "stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/651f80ef1c39e040e6155508.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p15832730"
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6524d8238b4bea5d108e7f7f.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p15832346"
 },
 {
 "site": "hk",
-"brand": "Bowmore",
-"name": "Bowmore 波摩 18年單一純麥威士忌 700毫升 | Bowmore 18 Years Single Malt Whisky700ml",
+"brand": "Glencadam",
+"name": "Glencadam 格蘭卡登高地單一麥芽威士忌 700毫升 | Glencadam Origin 1825 Single Malt Whisky 700ml",
 "volume_ml": 700.0,
 "abv": null,
-"list_price": 1350.0,
-"promo_price": 1147.0,
+"list_price": 360.0,
+"promo_price": 216.0,
 "currency": "HKD",
 "stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6228456d3daff27124d579e1.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p15743837"
-},
-{
-"site": "hk",
-"brand": "Aberlour",
-"name": "Aberlour 亞伯樂16年單一麥芽威士忌 700毫升 | Aberlour 16 YO Single Malt Scotch Whisky 700ml",
-"volume_ml": 700.0,
-"abv": null,
-"list_price": 1090.0,
-"promo_price": 818.0,
-"currency": "HKD",
-"stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/649a91ba41df0a5e6f093eaf.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p15825890"
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6579ad0f1c39e040e615d6b6.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p15841132"
 },
 {
 "site": "hk",
@@ -26587,19 +26626,6 @@
 {
 "site": "hk",
 "brand": "Penfolds",
-"name": "Penfolds 奔富 RWT 798 巴羅薩谷設拉子紅葡萄酒 750毫升 | Penfolds RWT Bin 798 Barossa Valley Shiraz 750ml",
-"volume_ml": 750.0,
-"abv": null,
-"list_price": 970.0,
-"promo_price": 873.0,
-"currency": "HKD",
-"stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6aa23364829b8148ee2b09c8.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p16125977"
-},
-{
-"site": "hk",
-"brand": "Penfolds",
 "name": "Penfolds 奔富 Max 系列 設拉子紅葡萄酒 750毫升 l Penfolds Max's Shiraz South Australia 750ml",
 "volume_ml": 750.0,
 "abv": null,
@@ -26704,15 +26730,15 @@
 {
 "site": "hk",
 "brand": "Penfolds",
-"name": "Penfolds 奔富 Bin 389 赤霞珠設拉子紅葡萄酒 750毫升 | Penfolds Bin 389 Cabernet Shiraz 750ml",
+"name": "Penfolds 奔富 非凡混釀 802.B 赤霞珠紅葡萄酒 750毫升丨Penfolds Superblend 802.B Cabernet Shiraz 750ml",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 545.0,
-"promo_price": 490.0,
+"list_price": 5600.0,
+"promo_price": 4760.0,
 "currency": "HKD",
 "stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6ad988f7e559a506cf26d8e8.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p16126434"
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/68ae89781c39e040e61baeba.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p15901548"
 },
 {
 "site": "hk",
@@ -26730,19 +26756,6 @@
 {
 "site": "hk",
 "brand": "Penfolds",
-"name": "Penfolds 奔富 非凡混釀 802.B 赤霞珠紅葡萄酒 750毫升丨Penfolds Superblend 802.B Cabernet Shiraz 750ml",
-"volume_ml": 750.0,
-"abv": null,
-"list_price": 5600.0,
-"promo_price": 4760.0,
-"currency": "HKD",
-"stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/68ae89781c39e040e61baeba.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p15901548"
-},
-{
-"site": "hk",
-"brand": "Penfolds",
 "name": "Penfold 奔富 Rwt Bin 798 巴羅莎谷設拉子 750毫升丨Penfolds Rwt Bin 798 Barossa Valley Shiraz 750ml",
 "volume_ml": 750.0,
 "abv": null,
@@ -26752,6 +26765,19 @@
 "stock": null,
 "image": "https://pic.cdfmembers.com/cd/shenqiProduct/684b9886861d3b4f0870cac2.jpg/webp400",
 "url": "https://www.dutyzero.com.hk/item/p15841529"
+},
+{
+"site": "hk",
+"brand": "Penfolds",
+"name": "Penfolds 奔富 Bin 389 赤霞珠設拉子紅葡萄酒 750毫升 | Penfolds Bin 389 Cabernet Shiraz 750ml",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 545.0,
+"promo_price": 490.0,
+"currency": "HKD",
+"stock": null,
+"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6ad988f7e559a506cf26d8e8.jpg/webp400",
+"url": "https://www.dutyzero.com.hk/item/p16126434"
 },
 {
 "site": "hk",
@@ -27103,19 +27129,6 @@
 "stock": null,
 "image": "https://pic.cdfmembers.com/cd/shenqiprotocol/63c8ccb77223f30ba631f250.png/webp800",
 "url": "https://www.dutyzero.com.hk/item/p15757863"
-},
-{
-"site": "hk",
-"brand": "Singleton",
-"name": "The Singleton 蘇格登 12年雪莉桶單一麥芽威士忌 700毫升 | The Singleton 12 Years Old Sherry Cask Whisky 700ml",
-"volume_ml": 700.0,
-"abv": null,
-"list_price": 540.0,
-"promo_price": null,
-"currency": "HKD",
-"stock": null,
-"image": "https://pic.cdfmembers.com/cd/shenqiProduct/6524d8238b4bea5d108e7f7f.jpg/webp400",
-"url": "https://www.dutyzero.com.hk/item/p15832346"
 },
 {
 "site": "hk",
