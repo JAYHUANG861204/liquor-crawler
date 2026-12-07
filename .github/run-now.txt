@@ -1,3 +1,2 @@
-sites=chateaux
-chateaux_details=6000
-2026-12-06T12:34:45Z
+sites=hk
+2026-12-07T03:45:52Z

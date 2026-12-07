@@ -38,10 +38,54 @@ JS_LINKS = """(pat) => [...new Set([...document.querySelectorAll('a[href]')]
   .map(a => a.href.split('#')[0]).filter(h => new RegExp(pat).test(h)))]"""
 
 
+JS_MODE_ELEMS = r"""() => [...document.querySelectorAll('body *')]
+  .filter(e => e.children.length <= 3 && /機場|市區|提貨|取貨|提取|購買方式|Airport|City/i.test(e.innerText || ''))
+  .filter(e => (e.innerText || '').trim().length <= 40)
+  .slice(0, 25)
+  .map(e => ({tag: e.tagName, cls: String(e.className || '').slice(0, 80), text: (e.innerText || '').trim().replace(/\s+/g, ' '),
+              html: e.outerHTML.slice(0, 300)}))"""
+
+JS_STORAGE = r"""() => Object.fromEntries(Object.keys(localStorage).map(k => [k, String(localStorage.getItem(k)).slice(0, 200)]))"""
+
+
+def switch_to_airport(page) -> bool:
+    """DUTY ZERO 預設「市區購買」，改成「機場提貨」（價格與商品可能不同）。
+    先記下頁面上相關的按鈕文字（放進 debug_samples），再試著點「機場」那個選項。"""
+    from ..browser import SAMPLES
+    try:
+        before = page.evaluate(JS_MODE_ELEMS)
+        SAMPLES["dutyzero mode before"] = before
+        SAMPLES["dutyzero storage before"] = [page.evaluate(JS_STORAGE)]
+        SAMPLES["dutyzero cookies before"] = [{c["name"]: c["value"][:80]} for c in page.context.cookies()]
+        target = page.get_by_text(re.compile(r"機場(提貨|取貨|提取|自提)"), exact=False).first
+        if target.count() == 0:
+            target = page.get_by_text(re.compile(r"^\s*機場\s*$")).first
+        if target.count() == 0:
+            log.warning("hk 找不到「機場提貨」選項（相關元素見 debug_samples 的 dutyzero mode before）")
+            return False
+        target.click(timeout=5000)
+        page.wait_for_timeout(2000)
+        for label in ("確定", "確認", "OK", "是"):
+            btn = page.get_by_role("button", name=re.compile(label))
+            if btn.count():
+                btn.first.click(timeout=3000)
+                page.wait_for_timeout(1500)
+                break
+        SAMPLES["dutyzero mode after"] = page.evaluate(JS_MODE_ELEMS)
+        SAMPLES["dutyzero storage after"] = [page.evaluate(JS_STORAGE)]
+        SAMPLES["dutyzero cookies after"] = [{c["name"]: c["value"][:80]} for c in page.context.cookies()]
+        log.info("hk 已點選「機場提貨」")
+        return True
+    except Exception as e:  # noqa: BLE001
+        log.warning("hk 切換機場提貨失敗：%s", e)
+        return False
+
+
 def crawl(limit: int | None = None) -> list[Product]:
     cards: dict[str, dict] = {}
     with browser() as ctx:
         home = open_page(ctx, BASE, wait_ms=3000)
+        switch_to_airport(home)
         menu = home.evaluate(JS_MENU, MENU_TEXT.pattern)
         menu_urls = list(dict.fromkeys(u for _, u in menu if u.startswith("http")))
         log.info("hk 選單分類：%s", "、".join(f"{t}" for t, _ in menu[:12]) or "（沒找到）")
