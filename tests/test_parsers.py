@@ -318,3 +318,15 @@ def test_parse_abv_in_description():
     assert parse_abv("這款威士忌以 46% vol 裝瓶", strict=True) == 46.0
     assert parse_abv("酒精度數為 43%", strict=True) == 43.0
     assert parse_abv("100% 麥芽釀造，精選 12% 雪莉桶", strict=True) is None
+
+
+def test_dutyzero_api_product():
+    from crawler.sites.hkairport import api_product, _items
+    it = {"productId": "p15919844", "title": "Octomore 16.1 艾雷島單一麥芽威士忌 700毫升", "price": 1350,
+          "masterCategoryId": 3003, "stock": 8, "showSaleOut": False, "mainPic": "//pic.cdfmembers.com/a.png"}
+    desc = {"moduleList": [{"title": "商品參數", "propertyList": [{"key": "品牌", "value": "Octomore"},
+            {"key": "容量", "value": "700毫升"}, {"key": "酒精度", "value": "59.3"}]}]}
+    p = api_product(it, desc)
+    assert (p.abv, p.volume_ml, p.list_price, p.stock, p.brand) == (59.3, 700.0, 1350.0, "有貨", "Octomore")
+    assert p.url.endswith("/item/p15919844") and p.image == "https://pic.cdfmembers.com/a.png"
+    assert _items({"count": 1, "productList": [it]}) == [it]

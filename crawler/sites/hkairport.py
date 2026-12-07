@@ -6,10 +6,11 @@
 """
 from __future__ import annotations
 
+import json
 import re
 from urllib.parse import quote, unquote
 
-from ..common import Product, parse_volume, parse_abv, split_prices, to_num, log, NO_ABV
+from ..common import Product, parse_volume, parse_abv, split_prices, to_num, log, NO_ABV, clean
 from ..browser import (browser, open_page, scroll_and_more, extract_cards, extract_cards_by_price,
                        slow_scroll, stock_in, text_lines)
 from .. import brands
@@ -153,14 +154,142 @@ def visit_store(ctx, SAMPLES) -> None:
         log.warning("hk 機場店頁面試探失敗：%s", e)
 
 
+JS_FETCH = """async ([url, method, body, headers]) => {
+  const r = await fetch(url, {method, headers: Object.assign({'content-type': 'application/json'}, headers || {}),
+                              body: body ? JSON.stringify(body) : undefined, credentials: 'include'});
+  return await r.json();
+}"""
+NAME_KEYS = ("title", "productName", "productTitle", "name", "sTitle", "prodName")
+PIC_KEYS = ("mainPic", "pic", "picUrl", "mainPicUrl", "productPic", "imgUrl", "image")
+LIQUOR_CATEGORY = 3003   # 酒類
+
+
+def _first(d: dict, keys):
+    for k in keys:
+        v = d.get(k)
+        if isinstance(v, list):
+            v = v[0] if v else None
+        if v:
+            return v
+    return None
+
+
+def _items(obj):
+    """回應裡含 productId 的那串商品。"""
+    if isinstance(obj, dict):
+        for v in obj.values():
+            if isinstance(v, list) and v and isinstance(v[0], dict) and "productId" in v[0]:
+                return v
+        for v in obj.values():
+            found = _items(v)
+            if found:
+                return found
+    return []
+
+
+def api_product(it: dict, desc: dict | None) -> Product | None:
+    name = clean(str(_first(it, NAME_KEYS) or ""))
+    if not name:
+        return None
+    props = {}
+    for m in (desc or {}).get("moduleList") or []:
+        for kv in m.get("propertyList") or []:
+            props[str(kv.get("key"))] = str(kv.get("value") or "")
+    price = it.get("price") or (it.get("catalogInfo") or {}).get("price")
+    market = it.get("marketPrice") or it.get("originalPrice") or it.get("linePrice")
+    lp, pp = (market, price) if (market and price and price < market) else (price, None)
+    abv = None
+    if props.get("酒精度"):
+        m = re.search(r"\d{1,2}(?:\.\d+)?", props["酒精度"])
+        abv = float(m.group(0)) if m else None
+    abv = abv or parse_abv(name)
+    vol = parse_volume((props.get("容量") or "").replace("毫升", "ml").replace("升", "l")) or parse_volume(name)
+    brand_field = props.get("品牌") or None
+    img = _first(it, PIC_KEYS)
+    stock = it.get("stock")
+    p = Product(
+        site=SITE, brand=brands.normalize(brand_field, name), name=name, volume_ml=vol, abv=abv,
+        list_price=float(lp) if lp else None, promo_price=float(pp) if pp else None, currency="HKD",
+        stock=("缺貨" if it.get("showSaleOut") or stock == 0 else "有貨") if stock is not None else None,
+        image=("https:" + img if str(img).startswith("//") else img) or None,
+        url=PREORDER + "item/" + it["productId"],
+    )
+    if desc is not None and not abv:
+        p.extra[NO_ABV] = 1
+    return p
+
+
+def api_crawl(ctx, searches: dict, limit=None) -> list[Product]:
+    from ..browser import SAMPLES
+    from ..common import previous_products
+    pg = open_page(ctx, PREORDER, wait_ms=2000)
+    url = PREORDER + "api/nodesearch/sqsearch"
+    items: dict[str, dict] = {}
+    for pid, (body, headers) in searches.items():
+        page_no, total = 1, None
+        while True:
+            req = dict(body, pageIndex=page_no, PageIndex=page_no, pageSize=50)
+            data = pg.evaluate(JS_FETCH, [url, "POST", req, headers])
+            got = _items(data)
+            total = total or data.get("recordCount") or 0
+            if page_no == 1 and "dutyzero api item" not in SAMPLES and got:
+                SAMPLES["dutyzero api item"] = [json.dumps(got[0], ensure_ascii=False)[:2500]]
+            for it in got:
+                items.setdefault(it["productId"], it)
+            if page_no == 1:
+                part_seen = set()
+            part_seen.update(it["productId"] for it in got)
+            # 網站可能一頁最多只給 20～25 件：用實際拿到的件數判斷翻完了沒
+            if not got or len(part_seen) >= total or page_no > 80:
+                break
+            page_no += 1
+            pg.wait_for_timeout(600)
+        log.info("hk 分類 %s：網站說有 %s 件，累計 %d 件", pid, total, len(items))
+    liquor = [it for it in items.values() if it.get("masterCategoryId") in (None, LIQUOR_CATEGORY)]
+    log.info("hk 商品列表共 %d 件，其中酒類 %d 件", len(items), len(liquor))
+    prev = {p.get("url"): p for p in previous_products(SITE)}
+    out = []
+    for i, it in enumerate(liquor[: limit or None]):
+        u = PREORDER + "item/" + it["productId"]
+        pv = prev.get(u) or {}
+        desc = None
+        if not (pv.get("abv") or (pv.get("extra") or {}).get(NO_ABV)) or not pv.get("volume_ml"):
+            try:
+                desc = pg.evaluate(JS_FETCH, [PREORDER + "api/prod/sqproductdescextra?productid=" + it["productId"]
+                                              + "&getRichText=true", "GET", None, None])
+                pg.wait_for_timeout(300)
+            except Exception as e:  # noqa: BLE001
+                log.warning("hk 商品參數失敗 %s: %s", it["productId"], e)
+        p = api_product(it, desc)
+        if not p:
+            continue
+        if desc is None:      # 沿用上次的酒精濃度、容量
+            p.abv = p.abv or pv.get("abv")
+            p.volume_ml = p.volume_ml or pv.get("volume_ml")
+            if not p.abv and (pv.get("extra") or {}).get(NO_ABV):
+                p.extra[NO_ABV] = 1
+        out.append(p)
+    pg.close()
+    log.info("hk 用商品列表取得 %d 件（有酒精濃度 %d 件）", len(out), sum(1 for p in out if p.abv))
+    return out
+
+
 def crawl(limit: int | None = None) -> list[Product]:
     cards: dict[str, dict] = {}
     with browser() as ctx:
         from ..browser import SAMPLES
         xhr = SAMPLES.setdefault("dutyzero xhr", [])
 
+        searches: dict = {}    # 分類頁背後的商品列表查詢：{partId: (請求內容, 標頭)}
+
         def on_resp(r):   # 記下網站背後的資料網址（找有沒有一次列出全部商品的 API）
             try:
+                if "/api/nodesearch/sqsearch" in r.url and "preorder." in r.url and r.request.post_data:
+                    body = json.loads(r.request.post_data)
+                    pid = body.get("partId")
+                    if pid and pid not in searches:
+                        searches[pid] = (body, {k: v for k, v in r.request.headers.items()
+                                                if k.lower() not in ("cookie", "content-length", "host")})
                 ct = r.headers.get("content-type") or ""
                 if r.request.resource_type in ("xhr", "fetch") and "json" in ct and len(xhr) < 40 \
                         and "preorder." in r.url and re.search(r"product|search|categ|item|activity|list", r.url, re.I) \
@@ -266,6 +395,15 @@ def crawl(limit: int | None = None) -> list[Product]:
                 SAMPLES.setdefault("dutyzero item", []).append({"url": c["url"], "text": txt[:1500]})
         log.info("hk 打開 %d 個商品頁，取得酒精濃度 %d 筆", details,
                  sum(1 for c in cards.values() if (c.get("detail") or {}).get("abv")))
+        # 用網站自己的商品列表查詢，把每個分類的全部商品翻完（分類頁畫面只放一部分）
+        api_products = []
+        if airport and searches:
+            try:
+                api_products = api_crawl(ctx, searches, limit)
+            except Exception as e:  # noqa: BLE001
+                log.warning("hk 商品列表查詢失敗，改用頁面抓到的：%s", e)
+        if len(api_products) > len(cards):
+            return api_products
     log.info("hk 開了 %d 頁（分類 %d、品牌 %d），共 %d 件", len(seen),
              sum("/brand/" not in x for x in seen), sum("/brand/" in x for x in seen), len(cards))
     out = [parse_card(c) for c in cards.values()]
