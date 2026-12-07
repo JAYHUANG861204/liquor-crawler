@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 from urllib.parse import quote
 
-from ..common import Product, parse_volume, parse_abv, split_prices, log
+from ..common import Product, parse_volume, parse_abv, split_prices, log, mark_abv_checked, carry_abv
 from ..browser import pick_name as _pick_name, browser, open_page, scroll_and_more, extract_cards, prices_in, stock_in, text_lines
 from .. import brands
 
@@ -107,6 +107,7 @@ def add_details(products: list[Product], limit: int | None) -> None:
             log.warning("609 商品頁失敗 %s: %s", p.url, e)
             continue
         fetched[p.url] = date.today().isoformat()
+        p.extra["_checked"] = 1
         if info.get("abv"):
             p.abv = info["abv"]
             got += 1
@@ -114,9 +115,11 @@ def add_details(products: list[Product], limit: int | None) -> None:
             p.volume_ml = info["volume"]
         if i % 100 == 0:
             log.info("609 商品頁進度 %d / %d", i, len(todo))
-    for p in products:   # 這次沒輪到的：沿用上次商品頁的酒精濃度
-        if p.abv is None and prev.get(p.url, {}).get("abv"):
-            p.abv = prev[p.url]["abv"]
+    for p in products:
+        if p.extra.pop("_checked", None):
+            mark_abv_checked(p)
+        else:            # 這次沒輪到的：沿用上次商品頁的酒精濃度
+            carry_abv(p, prev.get(p.url, {}))
     save_state(SITE, state)
     log.info("609 打開 %d 個商品頁，取得酒精濃度 %d 筆；全部有酒精濃度 %d / %d 筆",
              len(todo), got, sum(1 for p in products if p.abv), len(products))

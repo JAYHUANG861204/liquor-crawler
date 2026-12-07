@@ -17,7 +17,7 @@ from bs4 import BeautifulSoup
 from datetime import date
 
 from ..common import (Product, session, get, parse_volume, to_num, clean, abs_url, log, sample,
-                      previous_products, load_state, save_state)
+                      previous_products, load_state, save_state, mark_abv_checked, carry_abv)
 from .. import brands
 
 SITE = "wine0222"
@@ -162,7 +162,9 @@ def crawl(limit: int | None = None) -> list[Product]:
             old = prev.get(p.url) or {}
             if not detail:                   # 沒輪到：沿用上次商品頁的資料
                 p.volume_ml = p.volume_ml or old.get("volume_ml")
-                p.abv = p.abv or old.get("abv")
+                carry_abv(p, old)
+            else:
+                mark_abv_checked(p)
                 if old.get("name") and not c.get("name"):
                     p.name = old["name"]
             out.append(p)

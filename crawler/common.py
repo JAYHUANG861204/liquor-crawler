@@ -135,6 +135,27 @@ def parse_abv(text: str, strict: bool = False) -> Optional[float]:
     return None
 
 
+NO_ABV = "no_abv"   # extra 標記：打開過商品頁，網站確實沒寫酒精濃度
+
+
+def mark_abv_checked(p) -> None:
+    """打開過商品頁後呼叫：沒有酒精濃度就標記（網頁上顯示「網站未標示」）。"""
+    if p is None:
+        return
+    if p.abv:
+        p.extra.pop(NO_ABV, None)
+    else:
+        p.extra[NO_ABV] = 1
+
+
+def carry_abv(p, old: dict) -> None:
+    """這次沒打開商品頁：沿用上次的酒精濃度或「網站未標示」標記。"""
+    if not p.abv and old.get("abv"):
+        p.abv = old["abv"]
+    if not p.abv and (old.get("extra") or {}).get(NO_ABV):
+        p.extra[NO_ABV] = 1
+
+
 def clean(text: Optional[str]) -> str:
     return re.sub(r"\s+", " ", text or "").strip()
 

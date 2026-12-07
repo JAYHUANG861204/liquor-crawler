@@ -290,3 +290,22 @@ def test_609_detail_table():
     from crawler.sites.s609 import detail_info
     html = '<table><tr><th>酒精濃度</th><th>產地</th><th>容量</th></tr><tr><td>48%</td><td>日本</td><td>500ml</td></tr></table>'
     assert detail_info(html) == {"abv": 48.0, "volume": 500.0}
+
+
+def test_abv_note_markers():
+    from crawler.common import Product, mark_abv_checked, carry_abv
+    p = Product(site="609", brand="", name="x", url="u")
+    mark_abv_checked(p)
+    assert p.extra == {"no_abv": 1}
+    q = Product(site="609", brand="", name="x", url="u")
+    carry_abv(q, {"extra": {"no_abv": 1}})
+    assert q.extra == {"no_abv": 1} and q.abv is None
+    r = Product(site="609", brand="", name="x", url="u")
+    carry_abv(r, {"abv": 43.0})
+    assert r.abv == 43.0 and not r.extra
+
+
+def test_changi_page_abv():
+    from crawler.sites.changi import page_abv
+    assert page_abv("Product details\nAlcohol percentage:40\nVolume: 1000ml") == 40.0
+    assert page_abv("Wine & Spirits") is None

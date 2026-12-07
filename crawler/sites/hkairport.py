@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 from urllib.parse import quote, unquote
 
-from ..common import Product, parse_volume, parse_abv, split_prices, to_num, log
+from ..common import Product, parse_volume, parse_abv, split_prices, to_num, log, NO_ABV
 from ..browser import (browser, open_page, scroll_and_more, extract_cards, extract_cards_by_price,
                        slow_scroll, stock_in, text_lines)
 from .. import brands
@@ -246,8 +246,8 @@ def crawl(limit: int | None = None) -> list[Product]:
             if not c.get("url") or "/item/" not in c["url"]:
                 continue
             pv = prev.get(c["url"]) or {}
-            if pv.get("abv"):     # 上次已經有酒精濃度：沿用，不用再開
-                c["detail"] = {"abv": pv["abv"], "volume": pv.get("volume_ml")}
+            if pv.get("abv") or (pv.get("extra") or {}).get(NO_ABV):   # 上次已確認：沿用，不用再開
+                c["detail"] = {"abv": pv.get("abv"), "volume": pv.get("volume_ml"), "checked": True}
             else:
                 todo.append(c)
         for c in todo[: (limit or MAX_DETAILS)]:
@@ -258,7 +258,7 @@ def crawl(limit: int | None = None) -> list[Product]:
             except Exception as e:  # noqa: BLE001
                 log.warning("hk 商品頁失敗 %s: %s", c["url"], e)
                 continue
-            c["detail"] = detail_info(txt)
+            c["detail"] = dict(detail_info(txt), checked=True)
             details += 1
             if details <= 2:
                 from ..browser import SAMPLES
@@ -297,7 +297,7 @@ def parse_card(c: dict) -> Product:
     idx = lines.index(name) if name in lines else len(lines)
     brand_line = next((ln for ln in reversed(lines[:idx]) if len(ln) <= 30), None)
     lp, pp = split_prices(prices(text))
-    return Product(
+    p = Product(
         site=SITE,
         brand=brands.normalize(brand_line, name),
         name=name,
@@ -310,3 +310,6 @@ def parse_card(c: dict) -> Product:
         image=c.get("img") or None,
         url=c["url"] or None,
     )
+    if (c.get("detail") or {}).get("checked") and not p.abv:
+        p.extra[NO_ABV] = 1
+    return p

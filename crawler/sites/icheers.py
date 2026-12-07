@@ -20,7 +20,7 @@ from datetime import date
 from bs4 import BeautifulSoup
 
 from ..common import (Product, session, get, parse_volume, parse_abv, to_num, clean, abs_url, log,
-                      previous_products, load_state, save_state, sample)
+                      previous_products, mark_abv_checked, load_state, save_state, sample)
 from .. import brands
 
 SITE = "icheers"
@@ -188,12 +188,14 @@ def parse_product(html: str, url: str) -> Product | None:
     desc = _meta(soup, "description")
     stock = "有貨" if re.search(r"有庫存|現貨", desc + flat[:3000]) else ("缺貨" if re.search(r"缺貨|售完|無庫存|補貨中", desc + flat[:3000]) else None)
     brand_hint = en or None
-    return Product(
+    p = Product(
         site=SITE, brand=brands.normalize(brand_hint, name), name=full_name,
         volume_ml=vol or parse_volume(name), abv=abv or parse_abv(name),
         list_price=lp, promo_price=pp, currency="TWD", stock=stock,
         image=abs_url(url, _meta(soup, "og:image")) or None, url=url,
     )
+    mark_abv_checked(p)
+    return p
 
 
 def _price_after(flat: str, label: str):

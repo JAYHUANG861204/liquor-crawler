@@ -43,6 +43,7 @@ main{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px) 48px}
 .chip[aria-pressed=true]{background:var(--band);color:#fff}
 .chip[aria-pressed=true] .st{color:#ffffffcc}
 .chip[aria-pressed=true] .st i{box-shadow:0 0 0 2px #ffffff55}
+.na.nt{font-size:12px;white-space:nowrap}
 .ok{color:var(--ok)}.warn{color:var(--warn)}
 @media(max-width:640px){
   .sites{scrollbar-width:none;margin:-18px calc(-1*max(4vw,16px)) 20px;border-radius:0;border-left:0;border-right:0}
@@ -150,6 +151,9 @@ const CUR={TWD:'NT$',SGD:'S$',HKD:'HK$',CNY:'¥',USD:'US$'};
 const PAGE=200;
 // 只用來排序的約略匯率（換算成台幣），不顯示在表格上
 const TWD={TWD:1,SGD:24,HKD:4.1,CNY:4.4,USD:32};
+// 酒精濃度空白時的說明：整個網站都沒寫（MY9、夏朵），或打開過商品頁確認沒寫（extra.no_abv）
+const NO_ABV_SITE=new Set(['my9','chateaux']);
+const abvCell=r=>r.abv!=null?esc(r.abv)+'%':(NO_ABV_SITE.has(r.site)||r.extra?.no_abv)?'<span class="na nt">網站未標示</span>':'<span class="na">—</span>';
 const LABEL={brand:'品牌',name:'品名',volume_ml:'容量',abv:'酒精濃度',list_price:'訂價',promo_price:'促銷價',stock:'庫存'};
 const sortVal=(r,k)=>{
   if(k==='list_price'||k==='promo_price'){const v=r[k];return v==null||!v?null:v*(TWD[r.currency]||1)}
@@ -205,7 +209,7 @@ const render=()=>{
     const hasP=r.promo_price!=null&&r.list_price!=null&&r.promo_price<r.list_price;
     const sc=r.stock?(/缺貨|少量|Few/i.test(r.stock)?'warn':'ok'):'';
     return `<tr><td class="img">${im}</td><td class="brand">${esc(r.brand)}</td><td class="name">${nm}<span class="site">${esc(SITES[r.site]?.name||r.site)}</span></td>
-    <td class="n">${r.volume_ml?esc(r.volume_ml)+' ml':'<span class="na">—</span>'}</td><td class="n">${r.abv!=null?esc(r.abv)+'%':'<span class="na">—</span>'}</td>
+    <td class="n">${r.volume_ml?esc(r.volume_ml)+' ml':'<span class="na">—</span>'}</td><td class="n">${abvCell(r)}</td>
     <td class="n ${hasP?'strike':''}">${money(r.list_price,r.currency)}</td><td class="n ${r.promo_price!=null?'promo':''}">${money(r.promo_price,r.currency)}</td>
     <td class="stock ${sc}">${r.stock?esc(r.stock):'<span class="na">—</span>'}</td></tr>`}).join('')
     :`<tr><td colspan="8" class="empty">${site&&!site.count?'這個網站目前沒有資料，原因見下方「各網站抓取狀態」。':'沒有符合條件的商品。'}</td></tr>`;
@@ -237,7 +241,7 @@ const lbShow=i=>{
   $('lbImg').innerHTML=`<img src="${esc(safeUrl(r.image))}" alt="${esc(r.name)}" referrerpolicy="no-referrer" onerror="if(!this.dataset.alt&&/wine0222\.com\/+upload\//.test(this.src)){this.dataset.alt=1;this.src=/\/upload\/t_/.test(this.src)?this.src.replace(/\/upload\/t_/,'/upload/'):this.src.replace(/\/upload\//,'/upload/t_')}">`+(r._demo?'<span class="lb-demo">示意圖</span>':'');
   const hasP=r.promo_price!=null&&r.list_price!=null&&r.promo_price<r.list_price;
   $('lbInfo').innerHTML=`<b>${esc(r.brand)}・${esc(SITES[r.site]?.name||r.site)}</b><h3>${esc(r.name)}</h3>${r._demo?'<p class="lb-note">網站上好幾個商品共用這張照片，酒標上的年份或容量可能和這個商品不同。</p>':''}
-    <div class="row">${r.volume_ml?`<span>${esc(r.volume_ml)} ml</span>`:''}${r.abv!=null?`<span>${esc(r.abv)}%</span>`:''}
+    <div class="row">${r.volume_ml?`<span>${esc(r.volume_ml)} ml</span>`:''}${r.abv!=null?`<span>${esc(r.abv)}%</span>`:(NO_ABV_SITE.has(r.site)||r.extra?.no_abv)?'<span>酒精濃度：網站未標示</span>':''}
     <span class="${hasP?'strike':''}">${money(r.list_price,r.currency)}</span>${r.promo_price!=null?`<span class="promo">${money(r.promo_price,r.currency)}</span>`:''}
     ${r.stock?`<span class="stock">${esc(r.stock)}</span>`:''}</div>
     ${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">到原網站看商品</a>`:''}`;

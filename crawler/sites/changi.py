@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import re
 
-from ..common import Product, parse_volume, parse_abv, split_prices
+from ..common import Product, parse_volume, parse_abv, split_prices, log, mark_abv_checked, carry_abv
 from ..browser import browser, open_page, scroll_and_more, extract_cards, prices_in, stock_in, text_lines
 from .. import brands
 
@@ -28,7 +28,74 @@ def crawl(limit: int | None = None) -> list[Product]:
     out = [parse_card(c) for c in cards]
     out = [p for p in out if p.name]
     fix_shared_images(out)
-    return out[:limit] if limit else out
+    out = out[:limit] if limit else out
+    add_abv(out, limit)
+    return out
+
+
+MAX_DETAILS = 300   # 每次最多打開的商品頁（列表沒有酒精濃度的才開；已確認的沿用）
+ABV_RE = re.compile(r"Alcohol\s*(?:percentage|content|%|by volume)?\s*[:：]?\s*(\d{1,2}(?:\.\d+)?)\s*%?", re.I)
+
+
+def page_abv(text: str):
+    """商品頁「Product details」裡的「Alcohol percentage:40」。"""
+    m = ABV_RE.search(text or "")
+    if m and 3 <= float(m.group(1)) <= 75:
+        return float(m.group(1))
+    return None
+
+
+def add_abv(products, limit=None) -> None:
+    from ..common import previous_products, session, get
+    from ..browser import SAMPLES
+    prev = {p.get("url", "").split("?")[0]: p for p in previous_products(SITE)}
+    todo = []
+    for p in products:
+        if p.abv:
+            continue
+        old = prev.get((p.url or "").split("?")[0]) or {}
+        carry_abv(p, old)
+        if not p.abv and not p.extra.get("no_abv") and p.url:
+            todo.append(p)
+    todo = todo[: (limit or MAX_DETAILS)]
+    if not todo:
+        return
+    s = session()
+    got = 0
+    use_browser = False
+    ctx_mgr = None
+    page = None
+    for i, p in enumerate(todo):
+        text = ""
+        if not use_browser:
+            try:
+                text = get(s, p.url, retries=1).text
+            except Exception as e:  # noqa: BLE001
+                log.info("changi 商品頁用 requests 失敗（%s），改用瀏覽器", e)
+            if i == 0 and not re.search(r"Alcohol", text, re.I):
+                use_browser = True     # 網頁要跑 JavaScript 才有內容
+        if use_browser:
+            try:
+                if page is None:
+                    ctx_mgr = browser()
+                    ctx = ctx_mgr.__enter__()
+                    page = ctx.new_page()
+                page.goto(p.url, wait_until="domcontentloaded", timeout=45000)
+                page.wait_for_timeout(2500)
+                text = page.evaluate("() => document.body.innerText")
+            except Exception as e:  # noqa: BLE001
+                log.warning("changi 商品頁失敗 %s: %s", p.url, e)
+                continue
+        if i < 2:
+            m = re.search(r"Alcohol", text, re.I)
+            SAMPLES.setdefault("changi item", []).append({"url": p.url, "browser": use_browser,
+                                                          "near": text[max(0, m.start() - 200): m.end() + 200] if m else text[:300]})
+        p.abv = page_abv(text)
+        mark_abv_checked(p)
+        got += bool(p.abv)
+    if ctx_mgr:
+        ctx_mgr.__exit__(None, None, None)
+    log.info("changi 打開 %d 個商品頁，取得酒精濃度 %d 筆", len(todo), got)
 
 
 def _slug_words(url: str) -> set[str]:

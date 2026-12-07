@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 from datetime import date
 
 from ..common import (Product, session, get, parse_volume, parse_abv, to_num, clean, abs_url, log,
-                      previous_products, load_state, save_state)
+                      previous_products, load_state, save_state, mark_abv_checked)
 from .. import brands
 
 SITE = "9city"
@@ -156,6 +156,7 @@ def crawl(limit: int | None = None) -> list[Product]:
                 continue
             fetched[pid] = today
             if p:
+                mark_abv_checked(p)
                 fresh[pid] = p
         save_state(SITE, state)
         out = list(fresh.values())
