@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:47:09+08:00",
+ "updated": "2026-12-07T16:38:43+08:00",
  "sites": [
   {
    "id": "609",
@@ -7,11 +7,11 @@
    "home": "https://www.609.com.tw/",
    "currency": "TWD",
    "how": "瀏覽器抓分類頁",
-   "last_success": "2026-12-07T12:03:51+08:00",
+   "last_success": "2026-12-07T13:50:25+08:00",
    "count": 1152,
    "status": "ok",
-   "message": "1202 筆，3514 秒",
-   "last_run": "2026-12-07T12:03:51+08:00"
+   "message": "1202 筆，3878 秒",
+   "last_run": "2026-12-07T13:50:25+08:00"
   },
   {
    "id": "changi",
@@ -19,11 +19,11 @@
    "home": "https://www.ishopchangi.com/",
    "currency": "SGD",
    "how": "瀏覽器抓分類頁，按 LOAD MORE",
-   "last_success": "2026-12-06T12:52:14+08:00",
-   "count": 1113,
+   "last_success": "2026-12-07T13:50:25+08:00",
+   "count": 1011,
    "status": "ok",
-   "message": "1121 筆，124 秒",
-   "last_run": "2026-12-06T12:52:14+08:00"
+   "message": "1018 筆，122 秒",
+   "last_run": "2026-12-07T13:50:25+08:00"
   },
   {
    "id": "hk",
@@ -31,11 +31,11 @@
    "home": "https://www.dutyzero.com.hk/",
    "currency": "HKD",
    "how": "瀏覽器抓分類頁（香港機場免稅店網店）",
-   "last_success": "2026-12-07T12:03:51+08:00",
-   "count": 214,
+   "last_success": "2026-12-07T13:50:25+08:00",
+   "count": 26,
    "status": "ok",
-   "message": "215 筆，2505 秒",
-   "last_run": "2026-12-07T12:03:51+08:00"
+   "message": "26 筆，145 秒",
+   "last_run": "2026-12-07T13:50:25+08:00"
   },
   {
    "id": "9city",
@@ -55,11 +55,11 @@
    "home": "https://www.my9.com.tw/",
    "currency": "TWD",
    "how": "Shopify JSON",
-   "last_success": "2026-12-07T12:03:51+08:00",
-   "count": 2466,
+   "last_success": "2026-12-07T13:50:25+08:00",
+   "count": 2462,
    "status": "ok",
-   "message": "2497 筆，25 秒",
-   "last_run": "2026-12-07T12:03:51+08:00"
+   "message": "2493 筆，24 秒",
+   "last_run": "2026-12-07T13:50:25+08:00"
   },
   {
    "id": "icheers",
@@ -79,11 +79,11 @@
    "home": "https://www.chateaux.com.tw/",
    "currency": "TWD",
    "how": "列表頁全部更新（價格、庫存）＋商品頁每天輪流 2000 個",
-   "last_success": "2026-12-06T20:35:21+08:00",
-   "count": 11661,
+   "last_success": "2026-12-07T13:50:25+08:00",
+   "count": 11653,
    "status": "ok",
-   "message": "11685 筆，8052 秒",
-   "last_run": "2026-12-06T20:35:21+08:00"
+   "message": "11677 筆，2744 秒",
+   "last_run": "2026-12-07T13:50:25+08:00"
   },
   {
    "id": "wine0222",
@@ -91,11 +91,11 @@
    "home": "https://www.wine0222.com/",
    "currency": "TWD",
    "how": "品牌頁＋商品頁（價格僅供參考）",
-   "last_success": "2026-12-06T12:52:14+08:00",
-   "count": 2912,
+   "last_success": "2026-12-07T13:50:25+08:00",
+   "count": 2914,
    "status": "ok",
-   "message": "2915 筆，2936 秒",
-   "last_run": "2026-12-06T12:52:14+08:00"
+   "message": "2915 筆，2986 秒",
+   "last_run": "2026-12-07T13:50:25+08:00"
   }
  ]
 }
