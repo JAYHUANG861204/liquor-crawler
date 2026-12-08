@@ -76,6 +76,7 @@ def clean_product(p: dict) -> dict | None:
         p["image"] = None
     name = re.sub(r"[\u200b-\u200f\u2060\ufeff]", "", p.get("name") or "")   # 看不見的零寬字元
     name = re.sub(r"\s+", " ", name).strip()
+    name = re.sub(r"^(?:(?:view|see)\s+)+(?=\S)", "", name, flags=re.I)   # 網站按鈕文字「view see」跑進品名
     # 去掉開頭的標點和「(箱購優惠)」這類促銷前綴
     name = re.sub(r"^[.．·•\-–\s]+", "", name)
     name = re.sub(r"^[（(【\[](箱購|限時|限量|特價|優惠|預購|新品)[^)）】\]]{0,8}[)）】\]]\s*", "", name)

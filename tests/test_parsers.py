@@ -341,3 +341,10 @@ def test_clean_drops_glassware():
     keep = dict(base, site="icheers", abv=46.0, volume_ml=700.0,
                 name="Kilchoman Machir Bay 齊侯門 馬齊爾灣 威士忌禮盒 附二入聞香杯")
     assert clean_product(keep) is not None
+
+
+def test_clean_strips_view_see_prefix():
+    from crawler.clean import clean_product
+    p = dict(site="wine0222", brand="", name="view see 東方命 市說新語系列 Inchgower 2016 7YO", volume_ml=700.0, abv=None,
+             list_price=3000.0, promo_price=None, currency="TWD", stock=None, image=None, url="https://x/v", extra={})
+    assert clean_product(p)["name"] == "東方命 市說新語系列 Inchgower 2016 7YO"

@@ -191,6 +191,8 @@ def parse(c: dict, detail: str) -> Product | None:
     text = c["text"]
     name = c.get("name") or re.split(r"優惠價|\$", text)[0].strip()
     name = re.sub(r"\s*(詢問商品|加入詢價|歡迎詢價).*$", "", name).strip()
+    # 商品卡上的「view」「see」按鈕文字（2026/12 網站改版後出現）
+    name = re.sub(r"^(?:(?:view|see|more)\s+)+", "", name, flags=re.I).strip()
     if not name or BAD_NAME.search(name):
         return None
     price, qty, case_note = None, None, ""
