@@ -105,7 +105,7 @@ def main(argv=None) -> int:
                         uniq.append(p)
                 if uniq:
                     by_site[sid] = uniq
-                    st.update(status="ok", last_success=now, count=len(uniq), message=f"{len(uniq)} 筆，{time.time()-t0:.0f} 秒")
+                    st.update(status="ok", last_success=now, count=len(uniq), message=f"{len(uniq)} 筆，{time.time()-t0:.0f} 秒" + (f"；{mod.NOTE}" if getattr(mod, "NOTE", "") else ""))
                 else:
                     st.update(status="empty", message="這次沒抓到商品，沿用上次資料" if by_site.get(sid) else "沒抓到商品")
             except BaseException as e:  # noqa: BLE001  連瀏覽器當掉也接住

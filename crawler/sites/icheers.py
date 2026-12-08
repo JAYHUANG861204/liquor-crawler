@@ -28,6 +28,7 @@ BASE = "https://www.icheers.tw"
 # 烈酒在前：比價表其他網站以烈酒為主
 SITEMAPS = ["sitemap_Spirits01.xml", "sitemap_Wine01.xml", "sitemap_Wine02.xml", "sitemap_Wine03.xml",
             "sitemap_Sake01.xml"]
+NOTE = ""   # 給狀態列看的說明（網站地圖共幾個、這次開幾個）
 MAX_PER_RUN = 2500   # 自己電腦跑：約 1.5 秒一頁，2500 頁約 1 小時；全部商品幾天內輪完
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 DETAIL_RE = re.compile(r"/iCheers/m?(Wine|Spirits|Sake|Beer)/WineDetail/wine_detail/(\d+)", re.I)
@@ -95,6 +96,9 @@ def crawl(limit: int | None = None) -> list[Product]:
     state = load_state(SITE)
     todo = pick(urls, state, limit or MAX_PER_RUN)
     log.info("iCheers 共 %d 個商品，這次抓 %d 個（已抓過 %d 個）", len(urls), len(todo), len(state.get("fetched", {})))
+    global NOTE
+    done = len({u[0] for u in urls} & set(state.get("fetched", {})))
+    NOTE = f"網站地圖共 {len(urls)} 個商品，這次開 {len(todo)} 個，之前已開過 {done} 個"
     fresh: dict[str, Product] = {}
     gone: set[str] = set()
     today = date.today().isoformat()

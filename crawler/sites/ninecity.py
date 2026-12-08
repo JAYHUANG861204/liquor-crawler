@@ -30,6 +30,7 @@ START = [
 PRODUCT_RE = re.compile(r"(/product/P\d+|product\.php\?pid_for_show=\d+)")
 CATEGORY_RE = re.compile(r"category\.php\?[^\"'#]*arem=\d+[^\"'#]*")
 MAX_CATEGORY_PAGES = 60
+NOTE = ""   # 給狀態列看的說明
 MAX_PRODUCTS = 2500   # 每次打開的商品頁上限（每頁約 1～2 秒，2500 頁約 1 小時）；其他的沿用上次資料，輪流更新
 
 
@@ -143,6 +144,8 @@ def crawl(limit: int | None = None) -> list[Product]:
         order = sorted(links, key=lambda pid: (pid in fetched, pid not in on_shelf, fetched.get(pid, ""), pid))
         todo = order[: (limit or MAX_PRODUCTS)]
         log.info("9city 共 %d 個商品，這次打開 %d 個（已開過 %d 個）", len(links), len(todo), len(fetched))
+        global NOTE
+        NOTE = f"網站地圖＋分類頁共 {len(links)} 個商品，這次開 {len(todo)} 個，之前已開過 {len(set(links) & set(fetched))} 個"
         today = date.today().isoformat()
         fresh: dict[str, Product] = {}
         for i, pid in enumerate(todo, 1):
