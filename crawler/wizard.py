@@ -40,12 +40,17 @@ def pause():
 
 def choose_sites() -> str | None:
     """回傳 --sites 參數值（逗號分隔），None 表示取消。"""
+    from .sites import LOCAL_ONLY
     ids = list(SITES)
     print()
     for i, sid in enumerate(ids, 1):
-        print(f"  {i}. {SITES[sid][1]}（{sid}）")
-    print("  A. 全部網站")
-    v = ask("輸入編號，多個用逗號分隔（例如 1,3,5），或 A", "A").upper()
+        where = "← 只能在這台電腦跑" if sid in LOCAL_ONLY else "（GitHub 每天會自動更新，通常不用在這裡跑）"
+        print(f"  {i}. {SITES[sid][1]}（{sid}）{where}")
+    print("  L. 只跑要在這台電腦跑的網站（建議）：" + "、".join(SITES[s][1] for s in ids if s in LOCAL_ONLY))
+    print("  A. 全部網站（比較久）")
+    v = ask("輸入編號，多個用逗號分隔（例如 1,3,5），或 L、A", "L").upper()
+    if v == "L":
+        return "local"
     if v == "A":
         return "all"
     picked = []
@@ -61,6 +66,8 @@ def choose_sites() -> str | None:
 def sites_label(val: str) -> str:
     if val == "all":
         return "全部網站"
+    if val == "local":
+        return "要在這台電腦跑的網站"
     return "、".join(SITES[s][1] for s in val.split(",") if s in SITES)
 
 

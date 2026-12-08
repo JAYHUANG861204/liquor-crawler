@@ -52,19 +52,33 @@ def session() -> requests.Session:
 
 
 def get(s: requests.Session, url: str, *, retries: int = 3, **kw) -> requests.Response:
-    """GET，失敗自動重試，每次請求之間隨機停一下，避免對網站造成負擔。"""
+    """GET，失敗自動重試，每次請求之間隨機停一下，避免對網站造成負擔。
+    網站回 429（太多請求）或 503：照網站說的時間（Retry-After）或 30、60、120… 秒後再試，最多 5 次。"""
     last = None
-    for i in range(retries):
+    busy = 0
+    i = 0
+    while i < retries or (busy and busy <= 5):
         try:
             time.sleep(random.uniform(0.8, 1.8))
             r = s.get(url, timeout=30, **kw)
+            if r.status_code in (429, 503) and busy < 5:
+                busy += 1
+                wait = r.headers.get("Retry-After")
+                wait = int(wait) if wait and wait.isdigit() else 30 * 2 ** (busy - 1)
+                wait = min(wait, 300)
+                log.warning("網站說請求太多（%s），等 %d 秒再試（第 %d 次）：%s", r.status_code, wait, busy, url)
+                time.sleep(wait)
+                continue
             r.raise_for_status()
             return r
         except Exception as e:  # noqa: BLE001
             last = e
-            log.warning("GET 失敗 (%s/%s) %s: %s", i + 1, retries, url, e)
-            time.sleep(2 * (i + 1))
-    raise last  # type: ignore[misc]
+            i += 1
+            log.warning("GET 失敗 (%s/%s) %s: %s", i, retries, url, e)
+            if i >= retries:
+                break
+            time.sleep(2 * i)
+    raise last if last else RuntimeError(f"一直被網站拒絕（請求太多）：{url}")
 
 
 # ---------- 文字解析 ----------
