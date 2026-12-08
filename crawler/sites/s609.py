@@ -109,6 +109,7 @@ def crawl_api(limit: int | None = None) -> dict[str, dict]:
                 from ..browser import SAMPLES
                 SAMPLES.setdefault("609 part", []).append({"brand": b, "html": html[:3000]})
             for c in parse_part_html(html):
+                c["brand"] = b          # 網站自己的品牌分類
                 cards.setdefault(c["url"], c)
         except Exception as e:  # noqa: BLE001
             log.warning("609 品牌 %s 失敗：%s", b, e)
@@ -240,7 +241,8 @@ def parse_card(c: dict) -> Product:
     lp, pp = split_prices(prices_in(text))
     return Product(
         site=SITE,
-        brand=brands.normalize(None, name),
+        brand=brands.normalize(c.get("brand"), name) if c.get("brand") else brands.normalize(None, name),
+        extra={"brand_field": c["brand"]} if c.get("brand") else {},
         name=name,
         volume_ml=parse_volume(name),
         abv=parse_abv(text),
