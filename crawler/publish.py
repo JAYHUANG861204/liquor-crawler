@@ -11,6 +11,7 @@
 from __future__ import annotations
 
 import json
+from collections import Counter
 import os
 import subprocess
 import sys
@@ -101,8 +102,23 @@ def merge_and_save(ran: list[str], mine_products: list[dict], mine_status: dict,
     latest = _load(run.PRODUCTS_JSON, [])
     # 只清理這次自己跑的網站；其他網站沿用 GitHub 上的（可能是較新版程式清理過的，舊版電腦不要去改動它）
     mine_products, _ = clean_all(mine_products)
-    merged = [p for p in latest if p["site"] not in ran] + mine_products
     st = _load(run.SITES_JSON, {"sites": []})
+    # 這次筆數比 GitHub 上少一半以上（被擋、網站暫時異常、舊版程式）：先保留 GitHub 上的資料，不要蓋掉
+    ran = list(ran)
+    old_cnt = Counter(p["site"] for p in latest)
+    new_cnt = Counter(p["site"] for p in mine_products)
+    for sid in list(ran):
+        if old_cnt[sid] >= 50 and new_cnt[sid] < old_cnt[sid] * 0.5:
+            print(f"{sid} 這次只抓到 {new_cnt[sid]} 筆（網頁上現有 {old_cnt[sid]} 筆），少太多，先保留網頁上的資料", flush=True)
+            ran.remove(sid)
+            mine_products = [p for p in mine_products if p["site"] != sid]
+            msg = f"這次只抓到 {new_cnt[sid]} 筆（原本 {old_cnt[sid]} 筆），已保留原本資料"
+            if sid in mine_status:
+                mine_status[sid] = dict(mine_status[sid], status="error", message=msg)
+                old = next((x for x in st.get("sites", []) if x.get("id") == sid), {})
+                if old.get("last_success"):
+                    mine_status[sid]["last_success"] = old["last_success"]
+    merged = [p for p in latest if p["site"] not in ran] + mine_products
     by_id = {x["id"]: x for x in st.get("sites", []) if x.get("name")}
     by_id.update(mine_status)
     # 網站清單：這版程式認得的 + GitHub 上已有的（較新版程式加的網站不要被舊電腦刪掉）
