@@ -17,7 +17,7 @@ PRODUCTS = os.path.join(ROOT, "docs", "data", "products.json")
 
 CJK = re.compile(r"[㐀-鿿]")
 UNIT_WORD = re.compile(r"^(\d+\s*)?(ml|cl|l|lt|ltr|abv|vol|yo|yrs?|years?|x|毫升|公升)$", re.I)
-PROMO_WORD = re.compile(r"折|滿|贈|送|活動|優惠|特價|限時|sale|off|gift ?wrap|exclusive|new|buy \d|get \d|\+\d|price|hk\$|s\$|nt\$|\$", re.I)
+PROMO_WORD = re.compile(r"折|滿\s*\d|滿額|贈|送|活動|優惠|特價|限時|sale|off|gift ?wrap|exclusive|new|buy \d|get \d|\+\d|price|hk\$|s\$|nt\$|\$", re.I)
 GENERIC_NAME = re.compile(r"^(img|image|pic|photo|product|商品|圖片)[-_ ]?\w*$", re.I)
 # 每瓶合理的價格範圍（換成台幣）；超出就列出來人工看
 TWD = {"TWD": 1, "SGD": 24, "HKD": 4.1, "CNY": 4.4}

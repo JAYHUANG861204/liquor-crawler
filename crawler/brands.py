@@ -93,7 +93,7 @@ _EN_MULTI_L = sorted(EN_MULTI, key=len, reverse=True)
 CJK = re.compile(r"[\u3400-\u9fff]")
 UNITS = re.compile(r"^(ml|cl|l|abv|vol|yo|years?|x)$", re.I)
 # 英文描述字，不能單獨當品牌（品名「極 CRAFT 琴酒」的 CRAFT 不是品牌）
-GENERIC_EN = re.compile(r"^(craft|gin|whisky|whiskey|vodka|rum|single|malt|reserve|select|selection|limited|edition|"
+GENERIC_EN = re.compile(r"^(vol|abv|alc|ml|craft|gin|whisky|whiskey|vodka|rum|single|malt|reserve|select|selection|limited|edition|"
                         r"special|original|classic|premium|blend|blended|cask|sherry|port|gift|box|set|new|old|"
                         r"red|white|rose|rosé|brut|dry|extra|grand|cru|vintage|xo|vsop|vs|no|batch|small|years?|old|aged|"
                         r"gran|reserva|riserva|tawny|ruby|late|harvest|blanc|noir|rouge|cabernet|sauvignon|merlot|chardonnay|pinot|"
@@ -134,6 +134,7 @@ def _chinese_head(name: str) -> str:
     """全中文品名：取酒類名稱、數字、英文之前的那段，再去掉「系列、限定」這類描述字，最多 6 個字。"""
     # 品名開頭的國家／產區（「英國 愛丁堡 經典 琴酒」「南非 愛瑪樂」）不是品牌，先拿掉
     name = re.sub(r"^(?:%s)(?:高地|低地)?\s+" % _PLACES, "", (name or "").strip())
+    name = re.sub(r"^\d{2}(?:\.\d)?\s*度\s*", "", name)     # 「53度酒仙」的度數不是品牌
     head = re.split(r"[A-Za-z\d\s（(／/\-]|琴酒|威士忌|白蘭地|干邑|葡萄酒|紅酒|白酒|粉紅酒|香檳|氣泡酒|清酒|伏特加|"
                     r"蘭姆酒|龍舌蘭|利口酒|啤酒|梅酒|柚子酒|果實酒|水果酒|奶酒|高粱|甜酒|雪莉酒|波特酒|"
                     r"白稍南|白蘇維濃|長相思|夏多內|霞多麗|卡本內|梅洛|黑皮諾|希哈|麗絲玲|格那希|田帕尼優|山吉歐維榭|"
@@ -205,7 +206,7 @@ def _normalize(brand: str | None, name: str = "") -> str:
         if en:
             return _fix_case(EN_FIX.get(en.upper(), en))
         return brand.strip()
-    name = (name or "").strip()
+    name = re.sub(r"^\d{2}(?:\.\d)?\s*度\s*", "", (name or "").strip())   # 「53度酒仙」的度數不是品牌
     if name and not CJK.match(name[0]):
         en = _english_brand(name)
         if en:

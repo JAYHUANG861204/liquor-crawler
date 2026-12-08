@@ -57765,7 +57765,7 @@
 },
 {
 "site": "hk",
-"brand": "vol",
+"brand": "酒仙",
 "name": "53度酒仙 支雲酒 500毫升 丨53%vol 500mL Jiuxian Zhiyun",
 "volume_ml": 500.0,
 "abv": 53.0,
@@ -157986,7 +157986,7 @@
 "name": "iCheers開瓶驚喜包 65折 Orkney 單桶原酒蘇格蘭威士忌組",
 "volume_ml": 700.0,
 "abv": null,
-"list_price": 65.0,
+"list_price": null,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -159077,22 +159077,6 @@
 },
 {
 "site": "icheers",
-"brand": "贈品",
-"name": "贈品 李奧社長精選盲盒",
-"volume_ml": 700.0,
-"abv": null,
-"list_price": null,
-"promo_price": null,
-"currency": "TWD",
-"stock": "有貨",
-"image": null,
-"url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/56249",
-"extra": {
-"no_abv": 1
-}
-},
-{
-"site": "icheers",
 "brand": "Domaine des Cinq Autels",
 "name": "Domaine des Cinq Autels Le Songe 4 Ans Calvados 五聖壇莊園 夢境 4年蘋果白蘭地",
 "volume_ml": 700.0,
@@ -159418,22 +159402,6 @@
 "stock": "有貨",
 "image": null,
 "url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/56406"
-},
-{
-"site": "icheers",
-"brand": "贈品",
-"name": "贈品 酒訊雜誌精選盲盒",
-"volume_ml": 700.0,
-"abv": null,
-"list_price": null,
-"promo_price": null,
-"currency": "TWD",
-"stock": "有貨",
-"image": null,
-"url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/56407",
-"extra": {
-"no_abv": 1
-}
 },
 {
 "site": "icheers",
@@ -162503,22 +162471,6 @@
 "stock": null,
 "image": "https://www.icheers.tw/fileserver/upload/e0a44ad2-e00c-4c4e-9edd-87a9b3e39dc5.jpg",
 "url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/7667",
-"extra": {
-"no_abv": 1
-}
-},
-{
-"site": "icheers",
-"brand": "Picnic canvas bag",
-"name": "贈品 Picnic canvas bag 贈品 野餐帆布袋",
-"volume_ml": 700.0,
-"abv": null,
-"list_price": null,
-"promo_price": null,
-"currency": "TWD",
-"stock": null,
-"image": "https://www.icheers.tw/fileserver/upload/6a8a928a-b19c-466f-9876-1d84d9d78bff.jpg",
-"url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/7979",
 "extra": {
 "no_abv": 1
 }
@@ -179997,70 +179949,6 @@
 "stock": "有貨",
 "image": "https://www.icheers.tw/fileserver/upload/5cdd204f-1098-4741-bdc4-4265cd3c3bc5.jpg",
 "url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/28809"
-},
-{
-"site": "icheers",
-"brand": "Glenglassaugh Revival",
-"name": "原廠贈品 Glenglassaugh Revival 小酒 原廠贈品 格蘭格拉索 光榮 小酒",
-"volume_ml": 700.0,
-"abv": null,
-"list_price": null,
-"promo_price": null,
-"currency": "TWD",
-"stock": null,
-"image": null,
-"url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/28811",
-"extra": {
-"no_abv": 1
-}
-},
-{
-"site": "icheers",
-"brand": "Old Pulteney",
-"name": "原廠贈品 富特尼12年小酒",
-"volume_ml": 700.0,
-"abv": null,
-"list_price": null,
-"promo_price": null,
-"currency": "TWD",
-"stock": null,
-"image": null,
-"url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/28812",
-"extra": {
-"no_abv": 1
-}
-},
-{
-"site": "icheers",
-"brand": "Glendronach",
-"name": "原廠贈品 格蘭多納8年小酒",
-"volume_ml": 700.0,
-"abv": null,
-"list_price": null,
-"promo_price": null,
-"currency": "TWD",
-"stock": null,
-"image": null,
-"url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/28813",
-"extra": {
-"no_abv": 1
-}
-},
-{
-"site": "icheers",
-"brand": "原廠贈品",
-"name": "原廠贈品 詩貝犇10年小酒",
-"volume_ml": 700.0,
-"abv": null,
-"list_price": null,
-"promo_price": null,
-"currency": "TWD",
-"stock": null,
-"image": null,
-"url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/28814",
-"extra": {
-"no_abv": 1
-}
 },
 {
 "site": "icheers",

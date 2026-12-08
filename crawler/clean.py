@@ -93,6 +93,8 @@ def clean_product(p: dict) -> dict | None:
         return None
     if EQUIPMENT.search(name) and not p.get("abv"):
         return None
+    if re.match(r"(原廠)?贈品", name):          # 贈品（不能單獨購買）
+        return None
     if DRINK_NOT_ALCOHOL.search(name) or (p.get("extra") or {}).get("type") == "無酒精":
         return None
     p["name"] = name
@@ -136,6 +138,10 @@ def clean_product(p: dict) -> dict | None:
             pp = None                   # 打 2.5 折以下幾乎不可能，是抓到別的數字
     if lp is None and pp is not None:
         lp, pp = pp, None
+    # 台幣價格以容量來看低得不合理（750ml 不到 113 元）：多半把「65折」「12瓶」讀成價格，清掉
+    vol = p.get("volume_ml") or 0
+    if p.get("currency") == "TWD" and lp and vol >= 250 and (pp or lp) < vol * 0.15 and not re.search(r"\d+\s*(瓶|入)", name):
+        lp, pp = None, None
     p["list_price"], p["promo_price"] = lp, pp
 
     # 庫存
