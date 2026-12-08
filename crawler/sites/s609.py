@@ -31,7 +31,42 @@ JS_LINKS = """(pat) => [...new Set([...document.querySelectorAll('a[href]')]
   .map(a => a.href.split('#')[0]).filter(h => new RegExp(pat).test(h)))]"""
 
 
+def diagnose() -> list[Product]:
+    """記錄商品清單頁背後呼叫的資料網址與回應（找一次列出全部商品的方法），回傳上次的資料不變。"""
+    import os
+    from ..browser import SAMPLES
+    from ..common import previous_products
+    rec = SAMPLES.setdefault("609 diag", [])
+
+    def on_resp(r):
+        try:
+            if "609.com.tw" in r.url and r.request.resource_type in ("xhr", "fetch", "document") and len(rec) < 40:
+                rec.append({"url": r.url[:250], "type": r.request.resource_type, "method": r.request.method,
+                            "post": (r.request.post_data or "")[:300], "status": r.status,
+                            "ct": r.headers.get("content-type", ""), "body": r.text()[:1500]})
+        except Exception:  # noqa: BLE001
+            pass
+    with browser() as ctx:
+        ctx.on("response", on_resp)
+        for u in [f"{BASE}/ProductList/{quote('麥卡倫')}", f"{BASE}/Country/11", f"{BASE}/ProductList/1101"]:
+            try:
+                page = open_page(ctx, u, wait_ms=3000)
+                n = page.evaluate("() => document.querySelectorAll('a[href*=\"/Product/\"]').length")
+                forms = page.evaluate("""() => [...document.querySelectorAll('form')].map(f => ({action: f.action, method: f.method,
+                    fields: [...f.elements].map(e => [e.name, e.type, e.value, e.tagName === 'SELECT' ? e.options.length : null])}))""")
+                pager = page.evaluate("""() => [...document.querySelectorAll('a[href]')].map(a => a.href)
+                    .filter(h => /page|Page|p=|PageIndex/.test(h)).slice(0, 15)""")
+                SAMPLES.setdefault("609 pages", []).append({"url": u, "product_links": n, "forms": forms, "pager": pager})
+                page.close()
+            except Exception as e:  # noqa: BLE001
+                log.warning("609 診斷失敗 %s: %s", u, e)
+    return [Product(**{k: v for k, v in o.items() if k in Product.__dataclass_fields__}) for o in previous_products(SITE)]
+
+
 def crawl(limit: int | None = None) -> list[Product]:
+    import os
+    if "609" in (os.environ.get("DIAG") or "").split(","):
+        return diagnose()
     cards: dict[str, dict] = {}
     queue, seen = urls(), set()
     from ..browser import SAMPLES

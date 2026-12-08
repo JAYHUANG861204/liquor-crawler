@@ -55,6 +55,8 @@ jobs:
           [ -n "$SITES" ] && ARGS="$ARGS --sites $SITES"
           # 也可以寫一行 chateaux_details=7000：這次夏朵多開幾個商品頁（一次補齊圖片、價格）
           if [ "$EVENT" = "push" ]; then export CHATEAUX_DETAILS=$(grep -oP '^chateaux_details=\K[0-9]+' .github/run-now.txt || true); fi
+          # 試探用：寫一行 diag=609 只做該網站的診斷（記錄網站背後的資料網址），不更新資料
+          if [ "$EVENT" = "push" ]; then export DIAG=$(grep -oP '^diag=\K[\w,]+' .github/run-now.txt || true); fi
           [ -n "$LIMIT" ] && ARGS="$ARGS --limit $LIMIT"
           python -m crawler.run $ARGS 2>&1 | tee crawl-output.log
           rc=${PIPESTATUS[0]}
