@@ -1,50 +1,18 @@
-2026-12-07 14:17:08,906 INFO ==== DUTY ZERO 香港 開始 ====
-2026-12-07 14:17:22,828 INFO hk 關掉提示視窗：確定
-2026-12-07 14:17:24,346 INFO hk 關掉提示視窗：我知道了
-2026-12-07 14:17:25,870 INFO hk 關掉提示視窗：我知道了
-2026-12-07 14:17:27,387 INFO hk 已切換成「機場提貨」
-2026-12-07 14:17:31,346 INFO hk 目前在機場預購網站（機場提貨）
-2026-12-07 14:17:31,348 INFO hk 選單分類：威士忌、中國酒、葡萄酒、干邑、氈酒/其他酒類、威士忌、中國酒、葡萄酒、干邑、氈酒/其他酒類
-2026-12-07 14:19:20,758 INFO hk r.dutyzero.com.hk/showactivity/威士忌-21029：19 件
-2026-12-07 14:19:38,346 INFO hk r.dutyzero.com.hk/showactivity/中國酒-21032：128 件
-2026-12-07 14:20:04,953 INFO hk r.dutyzero.com.hk/showactivity/葡萄酒-21037：457 件
-2026-12-07 14:20:21,692 INFO hk er.dutyzero.com.hk/showactivity/干邑-21034：115 件
-2026-12-07 14:20:37,401 INFO hk tyzero.com.hk/showactivity/氈酒-其他酒類-21045：140 件
-2026-12-07 14:20:50,707 INFO hk utyzero.com.hk/showactivity/香檳-氣泡酒-21039：66 件
-2026-12-07 14:21:02,583 INFO hk order.dutyzero.com.hk/showactivity/32533：0 件
-2026-12-07 14:21:14,616 INFO hk order.dutyzero.com.hk/showactivity/59586：26 件
-2026-12-07 14:21:26,676 INFO hk order.dutyzero.com.hk/showactivity/59588：25 件
-2026-12-07 14:21:38,278 INFO hk order.dutyzero.com.hk/showactivity/59669：15 件
-2026-12-07 14:21:49,978 INFO hk order.dutyzero.com.hk/showactivity/57653：24 件
-2026-12-07 14:22:02,211 INFO hk .dutyzero.com.hk/showactivity/美酒優惠-59586：26 件
-2026-12-07 14:22:14,279 INFO hk utyzero.com.hk/showactivity/葡萄酒-香檳-59588：25 件
-2026-12-07 14:22:25,841 INFO hk .dutyzero.com.hk/showactivity/3倍積分-59669：15 件
-2026-12-07 14:51:27,482 INFO hk 打開 400 個商品頁，取得酒精濃度 696 筆
-2026-12-07 14:51:46,079 INFO hk 分類 384310：網站說有 489 件，累計 487 件
-2026-12-07 14:51:48,855 INFO hk 分類 384316：網站說有 123 件，累計 610 件
-2026-12-07 14:52:02,137 INFO hk 分類 384386：網站說有 461 件，累計 1067 件
-2026-12-07 14:52:04,917 INFO hk 分類 384350：網站說有 115 件，累計 1182 件
-2026-12-07 14:52:08,764 INFO hk 分類 384541：網站說有 140 件，累計 1321 件
-2026-12-07 14:52:10,495 INFO hk 分類 384430：網站說有 66 件，累計 1387 件
-2026-12-07 14:52:13,534 INFO hk 分類 1193403：網站說有 122 件，累計 1387 件
-2026-12-07 14:52:20,087 INFO hk 分類 1193421：網站說有 240 件，累計 1387 件
-2026-12-07 14:52:21,428 INFO hk 分類 1146215：網站說有 39 件，累計 1387 件
-2026-12-07 14:52:21,429 INFO hk 商品列表共 1387 件，其中酒類 1387 件
-2026-12-07 15:02:49,585 INFO hk 用商品列表取得 1387 件（有酒精濃度 1196 件）
-2026-12-07 15:02:49,657 INFO ==== DUTY ZERO 香港 結束：ok 1387 筆，2741 秒 ====
-2026-12-07 15:02:50,556 INFO 清理完成：保留 22589 筆，剔除 0 筆（無效品名、促銷公告、非酒類、重複）
-2026-12-07 15:02:50,874 INFO 共 22589 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
-2026-12-07 15:02:51,154 INFO 品質檢查 609：1150 筆，嚴重問題 無
-2026-12-07 15:02:51,155 INFO 品質檢查 changi：1247 筆，嚴重問題 無
-2026-12-07 15:02:51,155 INFO 品質檢查 hk：1387 筆，嚴重問題 {'品牌是單位或數字': 1}
-2026-12-07 15:02:51,155 INFO 品質檢查 9city：849 筆，嚴重問題 無
-2026-12-07 15:02:51,155 INFO 品質檢查 my9：2462 筆，嚴重問題 無
-2026-12-07 15:02:51,155 INFO 品質檢查 icheers：932 筆，嚴重問題 無
-2026-12-07 15:02:51,155 INFO 品質檢查 chateaux：11648 筆，嚴重問題 無
-2026-12-07 15:02:51,155 INFO 品質檢查 wine0222：2914 筆，嚴重問題 {'品牌是促銷文字': 1, '以容量來看價格太低': 1}
-2026-12-07 15:02:51,422 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
-2026-12-07 15:05:54,858 INFO Excel 縮圖 1496 / 1500
-2026-12-07 15:06:09,509 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
+2026-12-08 00:21:00,364 INFO ==== 酒條通 609 開始 ====
+2026-12-08 00:21:32,555 INFO ==== 酒條通 609 結束：ok 1150 筆，32 秒 ====
+2026-12-08 00:21:34,098 INFO 清理完成：保留 25746 筆，剔除 0 筆（無效品名、促銷公告、非酒類、重複）
+2026-12-08 00:21:34,432 INFO 共 25746 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
+2026-12-08 00:21:34,821 INFO 品質檢查 609：1150 筆，嚴重問題 無
+2026-12-08 00:21:34,821 INFO 品質檢查 changi：1108 筆，嚴重問題 無
+2026-12-08 00:21:34,821 INFO 品質檢查 hk：1387 筆，嚴重問題 {'品牌是單位或數字': 1}
+2026-12-08 00:21:34,821 INFO 品質檢查 9city：1703 筆，嚴重問題 無
+2026-12-08 00:21:34,821 INFO 品質檢查 my9：2462 筆，嚴重問題 無
+2026-12-08 00:21:34,821 INFO 品質檢查 icheers：3375 筆，嚴重問題 {'品牌是促銷文字': 1}
+2026-12-08 00:21:34,821 INFO 品質檢查 chateaux：11648 筆，嚴重問題 無
+2026-12-08 00:21:34,821 INFO 品質檢查 wine0222：2913 筆，嚴重問題 無
+2026-12-08 00:21:35,148 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
+2026-12-08 00:24:14,428 INFO Excel 縮圖 1497 / 1500
+2026-12-08 00:24:38,050 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
 
 === 609（1150 筆）===
   [可疑] 品牌未轉成英文: 298 筆（26%）
@@ -62,19 +30,12 @@
   [可疑] 品牌全大寫: 1 筆（0%）
          JD&S | JD&S大豐收Greign20年單一穀物威士忌700ml | 700.0 | 40.0 | 874.0/699.0
 
-=== changi（1247 筆）===
-  [可疑] 沒有容量: 683 筆（55%）
-         Hibiki | Hibiki Harmony Japanese Whisky | None | 43.0 | 236.0/168.0
-         Okunomatsu | Okunomatsu Black George Junmai Daiginjyo Sake | None | 15.0 | 85.0/65.0
-  [可疑] 沒有圖片: 22 筆（2%）
-         Ferdinand'S | Ferdinand's Saar Dry Gin - Magnum | None | None | 320.0/275.0
-         Maison Louis Latour | Louis Latour Macon Lugny Les Genievres | None | None | 56.0/52.0
-  [可疑] 品牌含數字: 8 筆（1%）
-         Club 66 | Club 66 Tempranillo Spain Red Wine | None | None | 106.28/None
-         Selection 23 | Selection 23 Shiraz Australia Red Wine | None | None | 73.79/27.1
-  [可疑] 品名只有品牌: 4 筆（0%）
-         Minuty-M | MINUTY-M | None | None | 49.0/43.0
-         Piper-Heidsieck | PIPER-HEIDSIECK | 750.0 | None | 950.0/855.0
+=== changi（1108 筆）===
+  [可疑] 沒有容量: 5 筆（0%）
+         Ca Del Bosco Srl | CUVE'E PRESTIGE EXTRA BRUT EDIZIONE 44 | None | None | 50.0/None
+         The Dalmore | The Dalmore Portfolio Series No.1 Bordeaux Wine Cask Fi | None | None | 839.0/None
+  [可疑] 品牌含數字: 1 筆（0%）
+         23rd Street Distillery | TWENTY THIRD STREET MULBERRY GIN 700ML | 700.0 | None | 48.0/None
 
 === hk（1387 筆）===
   [錯誤] 品牌是單位或數字: 1 筆（0%）
@@ -91,19 +52,22 @@
   [可疑] 品牌長度異常: 1 筆（0%）
          Château Pichon-Longuevill | Château Pichon-Longueville Lalande 碧尚女爵酒莊紅葡萄酒 2017 750毫 | 750.0 | 13.0 | 1650.0/None
 
-=== 9city（849 筆）===
-  [可疑] 品牌未轉成英文: 35 筆（4%）
+=== 9city（1703 筆）===
+  [可疑] 品牌未轉成英文: 128 筆（8%）
          波米歐立．樂高 | 波米歐立．樂高 Bormioli Rocco Premium Decanter 1930ml | 1930.0 | None | 1500.0/1310.0
          巴素．海頓 | 巴素．海頓 Basil Hayden's 8年 波本威士忌 1L | 1000.0 | 40.0 | 1480.0/1177.0
-  [可疑] 品牌全大寫: 17 筆（2%）
-         DITA | DITA 法國 荔枝 香甜酒 | 700.0 | 21.0 | 650.0/580.0
-         OMAR | OMAR 波本桶 單一麥芽 | 700.0 | 46.0 | 1100.0/898.0
-  [可疑] 沒有容量: 6 筆（1%）
+  [可疑] 沒有容量: 25 筆（1%）
          波夏 | 波夏 Port Charlotte 2001/2008 7年 艾雷大麥 PC7 | None | 61.0 | 43860.0/36497.0
          High West | 西高廠 High West 仲冬夜之夢 黑麥威士忌 | None | 49.3 | 4780.0/4377.0
+  [可疑] 品牌全大寫: 19 筆（1%）
+         DITA | DITA 法國 荔枝 香甜酒 | 700.0 | 21.0 | 650.0/580.0
+         OMAR | OMAR 波本桶 單一麥芽 | 700.0 | 46.0 | 1100.0/898.0
+  [可疑] 品牌長度異常: 4 筆（0%）
+         頂 | 法國 頂B級 特洛堡 聖愛美濃 特級葡萄酒 | 750.0 | 13.5 | 3450.0/2980.0
+         頂 | 法國 頂A級 歐頌堡副牌 聖愛美濃 特級 紅葡萄酒 | 750.0 | 14.5 | 1580.0/1450.0
   [可疑] 沒有價格: 2 筆（0%）
-         Hennessy | 軒尼詩 Hennessy XO 羊年春節限定版 | 700.0 | 40.0 | None/None
-         Rémy Martin | 人頭馬 Rémy Martin VSOP 喜羊羊節慶限定禮盒 | 700.0 | 40.0 | None/None
+         Johnnie Walker | 約翰走路 Johnnie Walker 金牌珍藏 禮盒 2027 | 700.0 | 40.0 | None/None
+         Château Pavie | 帕維堡 Château Pavie 一等特B級 波爾多紅酒 | 750.0 | None | None/None
 
 === my9（2462 筆）===
   [可疑] 品牌未轉成英文: 187 筆（8%）
@@ -125,14 +89,23 @@
          Tequila Rose | 龍舌蘭玫瑰草莓奶酒 / Tequila Rose Strawberry Cream | None | None | 650.0/620.0
          Fruko Schulz | 火焰艾碧斯 / Fruko Schulz Absinth Red | None | None | 1100.0/1030.0
 
-=== icheers（932 筆）===
-  [可疑] 沒有價格: 655 筆（70%）
-         Mikkeller | Mikkeller Spirits Black Bourbon Cask 米凱樂 烈酒系列 黑 波本威士忌桶 | 700.0 | 43.0 | None/None
-         Mikkeller | Mikkeller Spirits Black Calvados Cask 米凱樂 烈酒系列 黑 蘋果白蘭地桶 | 700.0 | 43.0 | None/None
-  [可疑] 沒有圖片: 7 筆（1%）
-         Dewar's | Dewar s Aged 12 Years 1st fill Bourbon Cask Blended Sco | 700.0 | 40.0 | 700.0/590.0
-         Royal Salute | Chivas Regal Royal Salute Aged 21 Years Blended Scotch  | 700.0 | 40.0 | None/None
-  [可疑] 品牌未轉成英文: 1 筆（0%）
+=== icheers（3375 筆）===
+  [錯誤] 品牌是促銷文字: 1 筆（0%）
+         原廠贈品 | 原廠贈品 詩貝犇10年小酒 | 700.0 | None | None/None
+  [可疑] 沒有價格: 2051 筆（61%）
+         Glen Grant | Glen Grant Aged 10 Years Single Malt Scotch Whisky Gift | 700.0 | 40.0 | None/None
+         Mariinsk | Mariinsk Beluga Noble Vodka 馬林斯克酒廠 鱘龍魚經典俄羅斯伏特加 | 700.0 | 40.0 | None/None
+  [可疑] 沒有圖片: 89 筆（3%）
+         Glengoyne | Glengoyne贈品 Glengoyne 18年小酒 | 700.0 | 43.0 | None/None
+         Glengoyne | Glengoyne贈品 Glengoyne 21年小酒 | 700.0 | 43.0 | None/None
+  [可疑] 品牌長度異常: 9 筆（0%）
+         S | S B S Single Barrel Selection Panama 2006 Bourbon Cask  | 700.0 | 61.2 | 3300.0/None
+         S | S B S Single Barrel Selection Guyana PM Single Origin R | 700.0 | 57.0 | 1320.0/None
+  [可疑] 品牌全大寫: 7 筆（0%）
+         DITA | DITA Lychee Liqueur DITA 荔枝香甜酒 | 700.0 | 21.0 | None/None
+         WA-SHU | WA SHU Passion Fruit Whisky Single Flavour Cocktail WA  | 700.0 | 26.9 | None/None
+  [可疑] 品牌未轉成英文: 2 筆（0%）
+         原廠贈品 | 原廠贈品 詩貝犇10年小酒 | 700.0 | None | None/None
          内宮前酒造場 | 内宮前酒造場 伊勢神 琴酒 內宮前酒造 伊勢神 工藝琴酒 | 700.0 | 47.0 | None/None
 
 === chateaux（11648 筆）===
@@ -149,30 +122,25 @@
          The Balvenie | 30 Year Single Malt 百富單一麥 (舊版) | 700.0 | None | None/None
          The Macallan | 15 Double Cask Years Old 麥卡倫雙桶15年 | 700.0 | None | None/None
 
-=== wine0222（2914 筆）===
-  [錯誤] 品牌是促銷文字: 1 筆（0%）
-         滿月白葡萄汽泡酒 | 泰國 滿月白葡萄汽泡酒 275ml（24瓶優惠 $1,440） | 275.0 | 2.0 | 60/None
-  [錯誤] 以容量來看價格太低: 1 筆（0%）
-         金門皇家酒廠 | 金門皇家酒廠 白酒之王 2027春節限定三年陳高 | 600.0 | 56.0 | 43.0/None
-  [可疑] 品牌未轉成英文: 125 筆（4%）
-         大牛哥 | 大牛哥 精選卡密尼紅葡萄酒 750ml（12瓶優惠 $3,000） | 750.0 | 13.0 | 250/None
-         滿月白葡萄汽泡酒 | 泰國 滿月白葡萄汽泡酒 275ml（24瓶優惠 $1,440） | 275.0 | 2.0 | 60/None
-  [可疑] 沒有價格: 119 筆（4%）
+=== wine0222（2913 筆）===
+  [可疑] 沒有價格: 115 筆（4%）
          Niigata Kameda Distillery | 龜田蒸溜所 十二星座《Capricorn｜摩羯座》 | 700.0 | 40.0 | None/None
          Hibiki | 響 Hibiki 日本威士忌花開富貴禮盒 | 700.0 | 43.0 | None/None
-  [可疑] 沒有容量: 32 筆（1%）
+  [可疑] 品牌未轉成英文: 47 筆（2%）
+         多穗威士忌 | 多穗威士忌 | 700.0 | 40.0 | 1150.0/None
+         醉神 | 醉神調和威士忌(暖男) | 700.0 | 40.0 | 3188.0/None
+  [可疑] 沒有容量: 31 筆（1%）
          Suntory | 角瓶 巨角 調和威士忌禮盒 | None | 40.0 | 1288.0/None
-         Kirin | view see 富士山麓Signature Blend限量威士忌禮盒 | None | None | 1545.0/None
-  [可疑] 品牌全大寫: 10 筆（0%）
-         HINE | view see 御鹿 VSOP干邑白蘭地 | 700.0 | 40.0 | 2400.0/None
+         Astron Bear | 天文熊 Pacquiao Legend Edition『DESTINY』 | None | None | 360000.0/None
+  [可疑] 品牌全大寫: 7 筆（0%）
+         HINE | 御鹿 VSOP干邑白蘭地 | 700.0 | 40.0 | 2400.0/None
          SOUR3 | SOUR3沙瓦 蘋果風味 350ML(24入) | 350.0 | 3.0 | 1180.0/None
   [可疑] 品牌含數字: 3 筆（0%）
-         Barton 1792 Distillery | view see 1792里奇蒙典藏波本威士忌 | 750.0 | 46.85 | 789.0/None
+         Barton 1792 Distillery | 1792里奇蒙典藏波本威士忌 | 750.0 | 46.85 | 789.0/None
          Kingston 62 | 金獅頓 62牙買加金蘭姆酒 | 750.0 | 40.0 | 480.0/None
-  [可疑] 品牌長度異常: 2 筆（0%）
-         D | 吉亞尼 格力亞朶酒莊 酒莊精選 D3 蜜思嘉甜白酒 750ml（6瓶優惠 $1,499） | 750.0 | 3.0 | 250/None
-         D | 吉亞尼 格力亞朶酒莊 酒莊精選 D3 甜紅葡萄酒 750ml（6瓶優惠 $1,700） | 750.0 | 3.0 | 283/None
   [可疑] 品名只有品牌: 1 筆（0%）
          多穗威士忌 | 多穗威士忌 | 700.0 | 40.0 | 1150.0/None
+  [可疑] 沒有圖片: 1 筆（0%）
+         view see | 八八坑道 經典迷你酒組 | 50.0 | None | 478.0/None
 
-嚴重問題合計：3 筆
+嚴重問題合計：2 筆
