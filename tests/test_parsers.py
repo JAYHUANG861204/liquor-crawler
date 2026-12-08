@@ -348,3 +348,12 @@ def test_clean_strips_view_see_prefix():
     p = dict(site="wine0222", brand="", name="view see 東方命 市說新語系列 Inchgower 2016 7YO", volume_ml=700.0, abv=None,
              list_price=3000.0, promo_price=None, currency="TWD", stock=None, image=None, url="https://x/v", extra={})
     assert clean_product(p)["name"] == "東方命 市說新語系列 Inchgower 2016 7YO"
+
+
+def test_609_part_html():
+    from crawler.sites.s609 import parse_part_html, parse_card
+    html = '''<div class="card mb-3"><div class="card-heading"><h6>麥卡倫12年雪莉單桶單一純麥威士忌700ml</h6></div>
+    <div class="card-body"><a href="/Product/11011674"><img src="/Images/a.jpg"></a><p>NT$：3,200</p></div></div>'''
+    c = parse_part_html(html)[0]
+    p = parse_card(c)
+    assert (p.url, p.name, p.volume_ml) == ("https://www.609.com.tw/Product/11011674", "麥卡倫12年雪莉單桶單一純麥威士忌700ml", 700.0)

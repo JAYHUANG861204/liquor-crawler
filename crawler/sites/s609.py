@@ -63,10 +63,79 @@ def diagnose() -> list[Product]:
     return [Product(**{k: v for k, v in o.items() if k in Product.__dataclass_fields__}) for o in previous_products(SITE)]
 
 
+def parse_part_html(html: str) -> list[dict]:
+    """/Parts/PartQuery/<品牌> 回傳的 HTML：每個 .card 是一件商品（品名在 h6，連結 /Product/編號）。"""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "html.parser")
+    out = []
+    for card in soup.select(".card"):
+        a = card.find("a", href=re.compile(r"/Product/\d+"))
+        if not a:
+            continue
+        img = card.find("img")
+        h = card.find(["h6", "h5", "h4"])
+        src = (img.get("data-src") or img.get("src")) if img else None
+        out.append({
+            "url": BASE + re.search(r"/Product/\d+", a["href"]).group(0),
+            "title": h.get_text(" ", strip=True) if h else "",
+            "text": card.get_text("\n", strip=True),
+            "img": (BASE + src if src and src.startswith("/") else src),
+        })
+    return out
+
+
+def crawl_api(limit: int | None = None) -> dict[str, dict]:
+    """用網站自己的清單：種類 → 國別 → 品牌 → 每個品牌的全部商品（不用瀏覽器、不會漏頁）。"""
+    import json as _json
+    from ..common import session, get
+    s = session()
+    s.headers["X-Requested-With"] = "XMLHttpRequest"
+
+    def lst(path, arg=""):
+        return _json.loads(get(s, f"{BASE}/Parts/{path}?id={quote(arg)}", retries=2).text)
+    kinds = [k for k in lst("GetKindList") if not re.search(r"礦泉水", k)]
+    brands_seen: list[str] = []
+    for k in kinds:
+        for c in lst("GetCountryList", k):
+            for b in lst("GetBrandList", c):
+                if b and b not in brands_seen:
+                    brands_seen.append(b)
+    log.info("609 網站清單：%d 種類、%d 個品牌", len(kinds), len(brands_seen))
+    cards: dict[str, dict] = {}
+    for i, b in enumerate(brands_seen, 1):
+        try:
+            html = get(s, f"{BASE}/Parts/PartQuery/{quote(b)}", retries=2).text
+            if i <= 2:
+                from ..browser import SAMPLES
+                SAMPLES.setdefault("609 part", []).append({"brand": b, "html": html[:3000]})
+            for c in parse_part_html(html):
+                cards.setdefault(c["url"], c)
+        except Exception as e:  # noqa: BLE001
+            log.warning("609 品牌 %s 失敗：%s", b, e)
+        if i % 100 == 0:
+            log.info("609 品牌進度 %d / %d，累計 %d 件", i, len(brands_seen), len(cards))
+        if limit and len(cards) >= limit:
+            break
+    log.info("609 用網站清單找到 %d 件", len(cards))
+    return cards
+
+
 def crawl(limit: int | None = None) -> list[Product]:
     import os
     if "609" in (os.environ.get("DIAG") or "").split(","):
         return diagnose()
+    try:
+        api_cards = crawl_api(limit)
+    except Exception as e:  # noqa: BLE001
+        log.warning("609 網站清單失敗，改用瀏覽器逛頁面：%s", e)
+        api_cards = {}
+    if len(api_cards) >= 300:
+        out = [parse_card(c) for c in api_cards.values()]
+        out = [p for p in out if p.name]
+        if limit:
+            out = out[:limit]
+        add_details(out, limit)
+        return out
     cards: dict[str, dict] = {}
     queue, seen = urls(), set()
     from ..browser import SAMPLES
