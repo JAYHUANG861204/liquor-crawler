@@ -1,28 +1,20 @@
-2026-12-09 13:34:12,252 INFO ==== iShopChangi 開始 ====
-2026-12-09 13:34:40,679 ERROR iShopChangi 失敗
-Traceback (most recent call last):
-  File "/home/runner/work/liquor-crawler/liquor-crawler/crawler/run.py", line 98, in main
-    items = [p.to_dict() for p in mod.crawl(limit=a.limit)]
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/liquor-crawler/liquor-crawler/crawler/sites/changi.py", line 27, in crawl
-    ensure_traveller(page)
-  File "/home/runner/work/liquor-crawler/liquor-crawler/crawler/sites/changi.py", line 69, in ensure_traveller
-    raise RuntimeError("網站一直是 Non-Traveller（含稅）模式，切不回 Traveller")
-RuntimeError: 網站一直是 Non-Traveller（含稅）模式，切不回 Traveller
-2026-12-09 13:34:40,680 INFO ==== iShopChangi 結束：error RuntimeError: 網站一直是 Non-Traveller（含稅）模式，切不回 Traveller（沿用上次資料） ====
-2026-12-09 13:34:41,722 INFO 清理完成：保留 31376 筆，剔除 0 筆（無效品名、促銷公告、非酒類、重複）
-2026-12-09 13:34:42,004 INFO 共 31376 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
-2026-12-09 13:34:42,253 INFO 品質檢查 609：2079 筆，嚴重問題 無
-2026-12-09 13:34:42,253 INFO 品質檢查 changi：1028 筆，嚴重問題 無
-2026-12-09 13:34:42,253 INFO 品質檢查 hk：1382 筆，嚴重問題 無
-2026-12-09 13:34:42,253 INFO 品質檢查 9city：1699 筆，嚴重問題 無
-2026-12-09 13:34:42,253 INFO 品質檢查 my9：2456 筆，嚴重問題 無
-2026-12-09 13:34:42,253 INFO 品質檢查 icheers：8185 筆，嚴重問題 無
-2026-12-09 13:34:42,253 INFO 品質檢查 chateaux：11634 筆，嚴重問題 無
-2026-12-09 13:34:42,253 INFO 品質檢查 wine0222：2913 筆，嚴重問題 無
-2026-12-09 13:34:42,523 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
-2026-12-09 13:38:19,429 INFO Excel 縮圖 1500 / 1500
-2026-12-09 13:38:33,794 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
+2026-12-09 13:44:12,098 INFO ==== iShopChangi 開始 ====
+2026-12-09 13:44:32,724 INFO changi 模式：Traveller（免稅）
+2026-12-09 13:53:29,486 INFO changi 打開 156 個商品頁，取得酒精濃度 87 筆
+2026-12-09 13:53:29,495 INFO ==== iShopChangi 結束：ok 1115 筆，557 秒 ====
+2026-12-09 13:53:31,431 INFO 清理完成：保留 31462 筆，剔除 1 筆（無效品名、促銷公告、非酒類、重複）
+2026-12-09 13:53:31,841 INFO 共 31462 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
+2026-12-09 13:53:32,325 INFO 品質檢查 609：2079 筆，嚴重問題 無
+2026-12-09 13:53:32,325 INFO 品質檢查 changi：1114 筆，嚴重問題 無
+2026-12-09 13:53:32,325 INFO 品質檢查 hk：1382 筆，嚴重問題 無
+2026-12-09 13:53:32,325 INFO 品質檢查 9city：1699 筆，嚴重問題 無
+2026-12-09 13:53:32,325 INFO 品質檢查 my9：2456 筆，嚴重問題 無
+2026-12-09 13:53:32,325 INFO 品質檢查 icheers：8185 筆，嚴重問題 無
+2026-12-09 13:53:32,325 INFO 品質檢查 chateaux：11634 筆，嚴重問題 無
+2026-12-09 13:53:32,325 INFO 品質檢查 wine0222：2913 筆，嚴重問題 無
+2026-12-09 13:53:32,712 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
+2026-12-09 13:56:01,787 INFO Excel 縮圖 1500 / 1500
+2026-12-09 13:56:30,016 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
 
 === 609（2079 筆）===
   [可疑] 品牌未轉成英文: 1155 筆（56%）
@@ -43,10 +35,10 @@ RuntimeError: 網站一直是 Non-Traveller（含稅）模式，切不回 Travel
   [可疑] 品牌含數字: 1 筆（0%）
          1664可倫堡 | 法國可倫堡1664白啤酒330ml | 330.0 | 5.0 | 1250.0/1000.0
 
-=== changi（1028 筆）===
-  [可疑] 沒有圖片: 12 筆（1%）
-         Johnnie Walker | [Bundle of 2] JOHNNIE WALKER DOUBLE BLACK 1000ML 40% | 1000.0 | 40.0 | 104.9/None
-         Frescobaldi | TENUTA FRESCOBALDI CASTIGLIONI, 750ML 13.5% | 750.0 | 13.5 | 30.0/None
+=== changi（1114 筆）===
+  [可疑] 沒有圖片: 9 筆（1%）
+         Hennessy | HENNESSY V.S.O.P 40% 1000ML | 1000.0 | 40.0 | 129.0/None
+         Royal Salute | ROYAL SALUTE 21 YEARS OLD THE SIGNATURE BLEND SCOTCH WH | 1000.0 | 40.0 | 301.6/277.0
   [可疑] 沒有容量: 5 筆（0%）
          Ca Del Bosco Srl | CUVE'E PRESTIGE EXTRA BRUT EDIZIONE 44 | None | None | 50.0/None
          The Dalmore | The Dalmore Portfolio Series V2 No.1 Bordeaux Wine Cask | None | 46.8 | 813.0/None

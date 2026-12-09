@@ -1,12 +1,53 @@
 {
  "changi mode": [
   {
-   "mode": "non",
-   "tried": [
-    "non",
-    "non"
-   ],
-   "url": "https://www.ishopchangi.com/en/category/wine-and-spirits?cmode=tr&cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE"
+   "mode": "traveller",
+   "tried": [],
+   "url": "https://www.ishopchangi.com/en/category/wine-and-spirits?cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE&cmode=tr"
+  }
+ ],
+ "ishopchangi.com": [
+  {
+   "url": "https://www.ishopchangi.com/en/product/hibiki-12-year-old-travel-exclusive-700ml-43--mp00888861",
+   "text": "Exclusive\n\nHIBIKI\n\nHIBIKI 12 YEAR OLD TRAVEL EXCLUSIVE 700ML 43%\n\nSelling Fast\n\nS$238.60",
+   "img": "https://changiairport.scene7.com/is/image/changiairport/mp00888862-1-hibiki-1780041620572",
+   "title": "product"
+  },
+  {
+   "url": "https://www.ishopchangi.com/en/product/penfolds-bin-407-cabernet-sauvignon-2024-750ml-14-5--mp00160757",
+   "text": "PENFOLDS\n\nPENFOLDS BIN 407 CABERNET SAUVIGNON 2024 750ML 14.5%\n\nS$109.00",
+   "img": "https://changiairport.scene7.com/is/image/changiairport/mp00160758-1-penfolds-1728265513733",
+   "title": "product"
+  },
+  {
+   "url": "https://www.ishopchangi.com/en/product/dom-perignon-vintage-2017-12-5--750ml-mp00867845",
+   "text": "DOM PERIGNON\n\nDOM PERIGNON VINTAGE 2017 12.5% 750ML\n\nSelling Fast\n\nS$262.00",
+   "img": "https://changiairport.scene7.com/is/image/changiairport/mp00867846-1-dom-perignon-1775805334971",
+   "title": "product"
+  },
+  {
+   "url": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964",
+   "text": "10% Off\n\nMARTELL\n\nMARTELL CORDON BLEU COGNAC 1000ML\n\nSelling Fast\n\nS$334.90\n\nS$301.41",
+   "img": "https://changiairport.scene7.com/is/image/changiairport/mp00083965-1-martell-1781487924052",
+   "title": "product"
+  },
+  {
+   "url": "https://www.ishopchangi.com/en/product/yamazaki-kogei-collection-700ml-43--mp00254681",
+   "text": "Changi First\n\nYAMAZAKI\n\nYAMAZAKI KOGEI COLLECTION 700ML 43%\n\nS$293.00",
+   "img": "https://changiairport.scene7.com/is/image/changiairport/mp00254684-1-yamazaki-1717647583989",
+   "title": "product"
+  }
+ ],
+ "changi item": [
+  {
+   "url": "https://www.ishopchangi.com/en/product/bottega-prosecco-docg-rive-dry-bot-750ml-mp00161129?p_collection=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE",
+   "browser": true,
+   "near": " integrated within a territory where winegrowing dates back to over a thousand years ago.\n\nA glitter label decorates this bottle, making it more elegant and enhancing the product’s value and quality.\nAlcohol percentage:\n11\nBOTTEGA PROSECCO DOCG RIVE DRY BOT 750ML\nPOETI PROS. DOCG RIVE DRY BOT. 11%CL75 is Ideal as aperitif.\nNeed Help?\nHow to Shop\nHelp Center\nHome Delivery\nHow to Return\nContact Us\nReport S"
+  },
+  {
+   "url": "https://www.ishopchangi.com/en/product/loch-lomond-original-single-malt-scotch-whisky-1000ml-mp00190796?p_collection=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE",
+   "browser": true,
+   "near": "home of our distillery. We have added ginger ale to this simple serve to highlight the soft smoke from our Loch Lomond Original.\n\n35ml Original Loch Lomond\n1 Wedge of fresh orange\nTop with Ginger Ale\nAlcohol percentage:\n40\nNeed Help?\nHow to Shop\nHelp Center\nHome Delivery\nHow to Return\nContact Us\nReport Site Vulnerability\nLet's Connect\nAssurance Standards\n\nBe the first to know\n\nSubscribe and get access to"
   }
  ]
 }
