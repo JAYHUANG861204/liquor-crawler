@@ -13,10 +13,10 @@ from ..browser import browser, open_page, scroll_and_more, extract_cards, prices
 from .. import brands
 
 SITE = "changi"
-# 一律用「Traveller」（出入境旅客免稅價，Shop Tax-Free Anytime, Anywhere）：cmode=tr
-# 不指定時網站有時會給 Non-Traveller（含稅、宅配）的商品和價格
+# 一律用「Traveller」（出入境旅客免稅價，Shop Tax-Free Anytime, Anywhere）
+# 注意：加 cmode=tr 反而會變成 Non-Traveller（含稅價，例如 Chivas 18 1L 從 S$135 變 S$185），不要加
 URL = ("https://www.ishopchangi.com/en/category/wine-and-spirits"
-       "?cmode=tr&cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE")
+       "?cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE")
 PRODUCT_RE = r"ishopchangi\.com/.*/product/.+-mp\d+"
 MAX_LOAD_MORE = 25  # 48 x 25 ≈ 1200 件
 
@@ -75,11 +75,11 @@ def ensure_traveller(page) -> None:
 
 
 def traveller_url(url: str | None) -> str | None:
-    """商品網址統一成 Traveller 版本（去掉 Non-Traveller 的 p_collection、加上 cmode=tr）。"""
+    """商品網址統一成 Traveller 版本（p_collection 換成 Traveller 的收貨方式）。"""
     if not url:
         return url
     base = url.split("?")[0]
-    return base + "?cmode=tr"
+    return base + "?p_collection=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE"
 
 
 MAX_DETAILS = 300   # 每次最多打開的商品頁（列表沒有酒精濃度的才開；已確認的沿用）
