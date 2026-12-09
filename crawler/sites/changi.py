@@ -44,19 +44,34 @@ JS_MODE = r"""() => [...document.querySelectorAll('button, label, a, [role=tab],
                           pressed: e.getAttribute('aria-pressed') || e.getAttribute('aria-checked') || e.getAttribute('aria-selected')}))"""
 
 
+JS_LINK_MODE = r"""() => { const a = [...document.querySelectorAll('a[href*="/product/"]')].map(x => x.href)
+  .find(h => /p_collection=/.test(h)); if (!a) return ''; return /NONTRAVELLER/i.test(a) ? 'non' : 'traveller'; }"""
+
+
 def ensure_traveller(page) -> None:
-    """頁面上有「Traveller / Non-Traveller」切換：確定選的是 Traveller（免稅），再開始抓。"""
+    """確定是 Traveller（免稅）模式。看商品連結裡的 p_collection：含 NONTRAVELLER 就是含稅宅配模式。
+    頁首的 Traveller 是一個切換開關（點一下就換到另一邊），所以只有在模式不對時才點。"""
     from ..browser import SAMPLES
     try:
-        before = page.evaluate(JS_MODE)
-        btn = page.get_by_text(re.compile(r"^\s*Traveller\s*$"), exact=False).first
-        if btn.count():
+        mode = page.evaluate(JS_LINK_MODE)
+        tried = []
+        for _ in range(2):
+            if mode != "non":
+                break
+            # 點「Traveller」那一邊（不是 Non-Traveller 按鈕）
+            btn = page.locator("div, span").filter(has_text=re.compile(r"^\s*Traveller\s*$")).first
             btn.click(timeout=5000)
-            page.wait_for_timeout(3000)
-        SAMPLES["changi mode"] = [{"before": before, "after": page.evaluate(JS_MODE), "url": page.url}]
-        log.info("changi 已選 Traveller（免稅）模式")
+            page.wait_for_timeout(4000)
+            mode = page.evaluate(JS_LINK_MODE)
+            tried.append(mode)
+        SAMPLES["changi mode"] = [{"mode": mode, "tried": tried, "url": page.url}]
+        if mode == "non":
+            raise RuntimeError("網站一直是 Non-Traveller（含稅）模式，切不回 Traveller")
+        log.info("changi 模式：%s", "Traveller（免稅）" if mode == "traveller" else "看不出來（網址已帶 Traveller 參數）")
+    except RuntimeError:
+        raise
     except Exception as e:  # noqa: BLE001
-        log.warning("changi 切換 Traveller 失敗：%s（網址已帶 cmode=tr）", e)
+        log.warning("changi 檢查 Traveller 模式失敗：%s", e)
 
 
 def traveller_url(url: str | None) -> str | None:
