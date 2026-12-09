@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:27:39+08:00",
+ "updated": "2026-12-09T21:38:35+08:00",
  "sites": [
   {
    "id": "609",
@@ -21,9 +21,9 @@
    "how": "瀏覽器抓分類頁，按 LOAD MORE",
    "last_success": "2026-12-09T16:34:26+08:00",
    "count": 1028,
-   "status": "ok",
-   "message": "1036 筆，945 秒",
-   "last_run": "2026-12-09T16:34:26+08:00"
+   "status": "error",
+   "message": "RuntimeError: 網站一直是 Non-Traveller（含稅）模式，切不回 Traveller（沿用上次資料）",
+   "last_run": "2026-12-09T21:34:12+08:00"
   },
   {
    "id": "hk",
