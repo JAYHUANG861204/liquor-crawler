@@ -25,8 +25,8 @@ from .. import brands
 
 SITE = "icheers"
 BASE = "https://www.icheers.tw"
-# 烈酒在前：比價表其他網站以烈酒為主
-SITEMAPS = ["sitemap_Spirits01.xml", "sitemap_Wine01.xml", "sitemap_Wine02.xml", "sitemap_Wine03.xml",
+# 葡萄酒優先（2026/12 使用者要求；烈酒、清酒已抓完一輪）
+SITEMAPS = ["sitemap_Wine01.xml", "sitemap_Wine02.xml", "sitemap_Wine03.xml", "sitemap_Spirits01.xml",
             "sitemap_Sake01.xml"]
 NOTE = ""   # 給狀態列看的說明（網站地圖共幾個、這次開幾個）
 MAX_PER_RUN = 2500   # 自己電腦跑：約 1.5 秒一頁，2500 頁約 1 小時；全部商品幾天內輪完
@@ -45,8 +45,8 @@ def sitemap_list(s) -> list[str]:
     except Exception as e:  # noqa: BLE001
         log.info("iCheers 讀不到總網站地圖（%s），用內建清單", e)
     names = list(dict.fromkeys(SITEMAPS + found))
-    # 烈酒在前
-    return sorted(names, key=lambda n: (0 if "Spirit" in n else 1, n))
+    # 葡萄酒在前，其次烈酒、清酒
+    return sorted(names, key=lambda n: (0 if "Wine" in n else 1 if "Spirit" in n else 2, n))
 
 
 def sitemap_urls(s) -> list[tuple[str, str, str, int]]:
@@ -75,7 +75,7 @@ def sitemap_urls(s) -> list[tuple[str, str, str, int]]:
 
 
 def pick(urls, state: dict, limit: int) -> list[tuple[str, str]]:
-    """決定這次要抓哪些：沒抓過的 → 有更新的 → 最久沒抓的；同等級烈酒優先。"""
+    """決定這次要抓哪些：沒抓過的 → 有更新的 → 最久沒抓的；同等級葡萄酒優先。"""
     fetched = state.get("fetched", {})
     def key(x):
         pid, _, lastmod, order = x
