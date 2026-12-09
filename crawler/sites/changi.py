@@ -13,8 +13,10 @@ from ..browser import browser, open_page, scroll_and_more, extract_cards, prices
 from .. import brands
 
 SITE = "changi"
+# 一律用「Traveller」（出入境旅客免稅價，Shop Tax-Free Anytime, Anywhere）：cmode=tr
+# 不指定時網站有時會給 Non-Traveller（含稅、宅配）的商品和價格
 URL = ("https://www.ishopchangi.com/en/category/wine-and-spirits"
-       "?cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE")
+       "?cmode=tr&cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE")
 PRODUCT_RE = r"ishopchangi\.com/.*/product/.+-mp\d+"
 MAX_LOAD_MORE = 25  # 48 x 25 ≈ 1200 件
 
@@ -22,15 +24,47 @@ MAX_LOAD_MORE = 25  # 48 x 25 ≈ 1200 件
 def crawl(limit: int | None = None) -> list[Product]:
     with browser() as ctx:
         page = open_page(ctx, URL, wait_ms=4000)
+        ensure_traveller(page)
         rounds = MAX_LOAD_MORE if not limit else max(1, limit // 48 + 1)
         scroll_and_more(page, max_rounds=rounds)
         cards = extract_cards(page, PRODUCT_RE)
     out = [parse_card(c) for c in cards]
     out = [p for p in out if p.name]
+    for p in out:
+        p.url = traveller_url(p.url)
     fix_shared_images(out)
     out = out[:limit] if limit else out
     add_abv(out, limit)
     return out
+
+
+JS_MODE = r"""() => [...document.querySelectorAll('button, label, a, [role=tab], [role=switch], [role=radio], span, div')]
+  .filter(e => /^(Non-)?Traveller$/i.test((e.innerText || '').trim()) && e.children.length <= 2)
+  .slice(0, 6).map(e => ({text: e.innerText.trim(), tag: e.tagName, cls: String(e.className || '').slice(0, 80),
+                          pressed: e.getAttribute('aria-pressed') || e.getAttribute('aria-checked') || e.getAttribute('aria-selected')}))"""
+
+
+def ensure_traveller(page) -> None:
+    """頁面上有「Traveller / Non-Traveller」切換：確定選的是 Traveller（免稅），再開始抓。"""
+    from ..browser import SAMPLES
+    try:
+        before = page.evaluate(JS_MODE)
+        btn = page.get_by_text(re.compile(r"^\s*Traveller\s*$"), exact=False).first
+        if btn.count():
+            btn.click(timeout=5000)
+            page.wait_for_timeout(3000)
+        SAMPLES["changi mode"] = [{"before": before, "after": page.evaluate(JS_MODE), "url": page.url}]
+        log.info("changi 已選 Traveller（免稅）模式")
+    except Exception as e:  # noqa: BLE001
+        log.warning("changi 切換 Traveller 失敗：%s（網址已帶 cmode=tr）", e)
+
+
+def traveller_url(url: str | None) -> str | None:
+    """商品網址統一成 Traveller 版本（去掉 Non-Traveller 的 p_collection、加上 cmode=tr）。"""
+    if not url:
+        return url
+    base = url.split("?")[0]
+    return base + "?cmode=tr"
 
 
 MAX_DETAILS = 300   # 每次最多打開的商品頁（列表沒有酒精濃度的才開；已確認的沿用）
