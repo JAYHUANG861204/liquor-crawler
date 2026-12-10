@@ -327,6 +327,9 @@ def crawl(limit: int | None = None) -> list[Product]:
         dismiss_dialogs(home)
         airport = "preorder." in home.url
         log.info("hk 目前在%s", "機場預購網站（機場提貨）" if airport else "一般網站（本地購買）：" + home.url)
+        if not airport:
+            # 只要機場提貨（免稅）價：進不了機場預購網站就這次不更新，保留上次資料
+            raise RuntimeError("進不了機場預購網站（preorder），為避免抓到本地購買價格，這次不更新")
         menu = home.evaluate(JS_MENU, MENU_TEXT.pattern)
         menu_urls = list(dict.fromkeys(u for _, u in menu if u.startswith("http")))
         log.info("hk 選單分類：%s", "、".join(f"{t}" for t, _ in menu[:12]) or "（沒找到）")
@@ -429,7 +432,8 @@ def crawl(limit: int | None = None) -> list[Product]:
     log.info("hk 開了 %d 頁（分類 %d、品牌 %d），共 %d 件", len(seen),
              sum("/brand/" not in x for x in seen), sum("/brand/" in x for x in seen), len(cards))
     out = [parse_card(c) for c in cards.values()]
-    return [p for p in out if p.name][: limit or None]
+    # 只留機場預購網站（機場提貨、免稅）的商品；本地購買網站的商品價格不同
+    return [p for p in out if p.name and "preorder." in (p.url or "")][: limit or None]
 
 
 def _key(text: str) -> str:
