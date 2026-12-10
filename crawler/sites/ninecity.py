@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import re
+import time
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
@@ -148,15 +149,25 @@ def crawl(limit: int | None = None) -> list[Product]:
         NOTE = f"網站地圖＋分類頁共 {len(links)} 個商品，這次開 {len(todo)} 個，之前已開過 {len(set(links) & set(fetched))} 個"
         today = date.today().isoformat()
         fresh: dict[str, Product] = {}
+        fails, paused = 0, False
         for i, pid in enumerate(todo, 1):
             url = links[pid]
+            if fails >= 10:
+                if paused:
+                    log.warning("9city 連續 %d 頁連不上，網站可能暫時擋了這台電腦，先停在這裡", fails)
+                    break
+                log.warning("9city 連續 %d 頁連不上，休息 5 分鐘再試", fails)
+                time.sleep(300)
+                paused, fails = True, 0
             if i % 50 == 0 or i == len(todo):
                 log.info("9city 商品頁進度：%d / %d（已取得 %d 筆）", i, len(todo), len(fresh))
             try:
                 p = parse_product(s.html(url), url)
             except Exception as e:  # noqa: BLE001
-                log.warning("9city 商品頁失敗 %s: %s", url, e)
+                fails += 1
+                log.warning("9city 商品頁失敗 %s: %s", url, str(e)[:120])
                 continue
+            fails, paused = 0, False
             fetched[pid] = today
             if p:
                 mark_abv_checked(p)

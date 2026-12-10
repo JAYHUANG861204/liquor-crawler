@@ -12,6 +12,7 @@ robots.txt 禁止的內部資料介面（data lookups 等）不使用。
 """
 from __future__ import annotations
 
+import random
 import re
 import time
 import xml.etree.ElementTree as ET
@@ -103,12 +104,21 @@ def crawl(limit: int | None = None) -> list[Product]:
     gone: set[str] = set()
     today = date.today().isoformat()
     t0 = time.time()
+    fails = 0          # 連續失敗次數：網站開始拒絕連線（被擋）時就停下來，不要一直打
+    paused = False
     for i, (pid, url) in enumerate(todo, 1):
         if i % 100 == 0:
             log.info("iCheers 進度 %d / %d（%.0f 秒）", i, len(todo), time.time() - t0)
+        if fails >= 10:
+            if paused:
+                log.warning("iCheers 連續 %d 頁連不上，網站可能暫時擋了這台電腦，先停在這裡（已抓的會保存，下次從沒抓的繼續）", fails)
+                break
+            log.warning("iCheers 連續 %d 頁連不上，休息 5 分鐘再試", fails)
+            time.sleep(300)
+            paused, fails = True, 0
         try:
             r = s.get(url, timeout=30)
-            time.sleep(0.8)
+            time.sleep(random.uniform(1.5, 3.0))    # 放慢一點，避免被擋
             if r.status_code == 404:
                 gone.add(pid)
                 state.setdefault("fetched", {})[pid] = today   # 記下來，網站地圖沒更新前不再重試
@@ -116,8 +126,12 @@ def crawl(limit: int | None = None) -> list[Product]:
             r.raise_for_status()
             p = parse_product(r.text, url)
         except Exception as e:  # noqa: BLE001
-            log.warning("iCheers 商品頁失敗 %s：%s", url, e)
+            fails += 1
+            log.warning("iCheers 商品頁失敗 %s：%s", url, str(e)[:120])
+            time.sleep(3)
             continue
+        fails = 0
+        paused = False
         state.setdefault("fetched", {})[pid] = today
         if p:
             fresh[pid] = p
