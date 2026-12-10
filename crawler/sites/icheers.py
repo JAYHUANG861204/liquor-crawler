@@ -75,18 +75,36 @@ def sitemap_urls(s) -> list[tuple[str, str, str, int]]:
     return out
 
 
-def pick(urls, state: dict, limit: int) -> list[tuple[str, str]]:
-    """決定這次要抓哪些：沒抓過的 → 有更新的 → 最久沒抓的；同等級葡萄酒優先。"""
+DEAD_DAYS = 90   # 下架／沒標價的商品：90 天內不再打開（網站地圖顯示有更新就提早重看）
+
+
+def pick(urls, state: dict, limit: int, today: str | None = None) -> list[tuple[str, str]]:
+    """決定這次要抓哪些：沒抓過的（網站地圖上最近更新的優先，比較可能還在賣）→ 有更新的 → 最久沒抓的；
+    同等級葡萄酒優先。下架、沒標價的商品跳過。"""
+    from datetime import date as _date, timedelta
     fetched = state.get("fetched", {})
+    dead = state.get("dead", {})
+    cutoff = ((_date.fromisoformat(today) if today else _date.today()) - timedelta(days=DEAD_DAYS)).isoformat()
+
+    def skip(pid, lastmod):
+        d = dead.get(pid)
+        return bool(d) and d > cutoff and not (lastmod and lastmod[:10] > d)
+
     def key(x):
         pid, _, lastmod, order = x
         last = fetched.get(pid)
         if last is None:
-            return (0, order, "", pid)
+            return (0, order, _neg(lastmod), pid)
         if lastmod and lastmod > last:
             return (1, order, last, pid)
         return (2, last, order, pid)
-    return [(pid, url) for pid, url, _, _ in sorted(urls, key=key)[:limit]]
+    cand = [x for x in urls if not skip(x[0], x[2])]
+    return [(pid, url) for pid, url, _, _ in sorted(cand, key=key)[:limit]]
+
+
+def _neg(lastmod: str) -> str:
+    """讓日期新的排前面（字串反轉排序）。"""
+    return "".join(chr(0x7f - ord(c)) for c in (lastmod or "0000"))
 
 
 def crawl(limit: int | None = None) -> list[Product]:
@@ -99,7 +117,8 @@ def crawl(limit: int | None = None) -> list[Product]:
     log.info("iCheers 共 %d 個商品，這次抓 %d 個（已抓過 %d 個）", len(urls), len(todo), len(state.get("fetched", {})))
     global NOTE
     done = len({u[0] for u in urls} & set(state.get("fetched", {})))
-    NOTE = f"網站地圖共 {len(urls)} 個商品，這次開 {len(todo)} 個，之前已開過 {done} 個"
+    dead_n = len(state.get("dead", {}))
+    NOTE = f"網站地圖共 {len(urls)} 個商品，這次開 {len(todo)} 個，之前已開過 {done} 個（其中下架或沒標價 {dead_n} 個，不放進網頁）"
     fresh: dict[str, Product] = {}
     gone: set[str] = set()
     today = date.today().isoformat()
@@ -122,6 +141,7 @@ def crawl(limit: int | None = None) -> list[Product]:
             if r.status_code == 404:
                 gone.add(pid)
                 state.setdefault("fetched", {})[pid] = today   # 記下來，網站地圖沒更新前不再重試
+                state.setdefault("dead", {})[pid] = today
                 continue
             r.raise_for_status()
             p = parse_product(r.text, url)
@@ -133,10 +153,12 @@ def crawl(limit: int | None = None) -> list[Product]:
         fails = 0
         paused = False
         state.setdefault("fetched", {})[pid] = today
-        if p:
+        if p and (p.list_price or p.promo_price):
             fresh[pid] = p
-        else:
+            state.setdefault("dead", {}).pop(pid, None)
+        else:                 # 下架或沒標價（買不到）：不放進網頁，90 天內不再打開
             gone.add(pid)
+            state.setdefault("dead", {})[pid] = today
     save_state(SITE, state)
     # 合併：這次抓到的 + 上次的（沒輪到的）；網站地圖已經沒有、或這次確認下架的拿掉
     alive = {pid for pid, *_ in urls} - gone
@@ -144,7 +166,11 @@ def crawl(limit: int | None = None) -> list[Product]:
     for old in previous_products(SITE):
         m = DETAIL_RE.search(old.get("url") or "")
         if m and m.group(2) in alive and m.group(2) not in fresh:
+            if not (old.get("list_price") or old.get("promo_price")):    # 以前抓到但沒標價的：拿掉
+                state.setdefault("dead", {}).setdefault(m.group(2), today)
+                continue
             out.append(Product(**{k: v for k, v in old.items() if k in Product.__dataclass_fields__}))
+    save_state(SITE, state)
     log.info("iCheers 這次新抓 %d 筆，合計 %d 筆", len(fresh), len(out))
     return out
 
@@ -203,6 +229,12 @@ def parse_product(html: str, url: str) -> Product | None:
         lp, pp = list_price, own
     else:
         lp, pp = (own or list_price), None
+    if not lp:
+        # 預購商品：頁面上沒有「定價／酒窩價」，價格只寫在網頁摘要「有庫存；預購優惠價$2,490」
+        desc = _meta(soup, "description") or _meta(soup, "og:description")
+        m = re.search(r"(?:預購優惠價|優惠價|酒窩價|特價|售價|預購價)\s*[:：]?\s*\$\s*([\d,]{2,9})", desc)
+        if m:
+            lp = to_num(m.group(1))
     vol = None
     m = re.search(r"(\d{2,4})\s*ml\b", flat, re.I)
     if m:

@@ -365,3 +365,22 @@ def test_brand_estate_name():
     assert brands.normalize(None, "Chateau Lanessan Chateau Lanessan 2003 拉尼頌堡") == "Château Lanessan"
     assert brands.normalize(None, "Chateau Margaux 2015 瑪歌堡") == "Château Margaux"
     assert not en_belongs("Malvasia Fina", "Chateau Lanessan 2003 拉尼頌堡")
+
+
+def test_icheers_pick_skips_dead_and_prefers_recent():
+    from crawler.sites.icheers import pick
+    urls = [("1", "u1", "2019-01-01", 0), ("2", "u2", "2026-11-01", 0), ("3", "u3", "2026-12-01", 0),
+            ("4", "u4", "2026-12-05", 0)]
+    state = {"fetched": {"4": "2026-11-20"}, "dead": {"3": "2026-12-02"}}
+    got = [pid for pid, _ in pick(urls, state, 10, today="2026-12-11")]
+    # 3 剛確認下架 → 跳過；沒抓過的 2（較新）排在 1 前面；4 網站有更新 → 接在後面
+    assert got == ["2", "1", "4"]
+
+
+def test_icheers_preorder_price_in_meta():
+    from crawler.sites.icheers import parse_product
+    html = '''<html><head><title>Domaine Claude Dugat Bourgogne Rouge 2014 克勞杜卡酒莊</title>
+    <meta name="description" content="有庫存；預購優惠價$2,490；Burghound 86-88 / 100分"></head>
+    <body><h1>克勞杜卡酒莊 布根地紅酒 2014</h1><div>750ml</div><div>總價$</div></body></html>'''
+    p = parse_product(html, "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/12874")
+    assert p.list_price == 2490.0
