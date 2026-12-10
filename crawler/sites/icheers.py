@@ -144,6 +144,14 @@ def _meta(soup, prop):
     return (t.get("content") or "").strip() if t else ""
 
 
+def en_belongs(en: str, title: str) -> bool:
+    """頁面上抓到的英文名要跟這瓶酒的標題對得上才算品牌。
+    葡萄酒頁的選單裡有「Malvasia Fina, …」「R. López de Heredia - Viña Tondonia, …」，以前被當成每瓶酒的品牌。"""
+    words = [w for w in re.findall(r"[A-Za-zÀ-ÿ]{3,}", en) if w.lower() not in ("the", "and", "des", "del")]
+    low = title.lower()
+    return bool(words) and any(w.lower() in low for w in words)
+
+
 def parse_product(html: str, url: str) -> Product | None:
     soup = BeautifulSoup(html, "html.parser")
     for t in soup(["script", "style", "noscript"]):
@@ -162,7 +170,7 @@ def parse_product(html: str, url: str) -> Product | None:
     # 英文名：「Johnnie Walker, "XR" Aged 21 Years …」逗號前是品牌
     en = ""
     m = re.search(r"\n\s*([A-Z][A-Za-zÀ-ÿ'’&.\- ]{2,60}),\s*[\"“A-Za-z0-9]", text)
-    if m:
+    if m and en_belongs(m.group(1).strip(), title + " " + name):
         en = m.group(1).strip()
     if en and en.lower() not in name.lower():
         full_name = f"{name} / {en}" if len(name) < 60 else name
@@ -192,8 +200,11 @@ def parse_product(html: str, url: str) -> Product | None:
     desc = _meta(soup, "description")
     stock = "有貨" if re.search(r"有庫存|現貨", desc + flat[:3000]) else ("缺貨" if re.search(r"缺貨|售完|無庫存|補貨中", desc + flat[:3000]) else None)
     brand_hint = en or None
+    brand = brands.normalize(brand_hint, name)
+    if "/Wine/" in url:            # 葡萄酒：品牌用酒莊
+        brand = brands.wine_producer(name, brand)
     p = Product(
-        site=SITE, brand=brands.normalize(brand_hint, name), name=full_name,
+        site=SITE, brand=brand, name=full_name,
         volume_ml=vol or parse_volume(name), abv=abv or parse_abv(name) or parse_abv(flat, strict=True),
         list_price=lp, promo_price=pp, currency="TWD", stock=stock,
         image=abs_url(url, _meta(soup, "og:image")) or None, url=url,

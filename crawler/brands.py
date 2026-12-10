@@ -24,7 +24,7 @@ ZH_EN = {
     "金賓": "Jim Beam", "尊美醇": "Jameson", "亡命之兔": "Dead Rabbit",
     "軒尼詩": "Hennessy", "馬爹利": "Martell", "人頭馬": "Rémy Martin", "拿破崙": "Courvoisier",
     "柑曼怡": "Grand Marnier", "君度": "Cointreau", "百利": "Baileys", "班尼迪克丁": "Benedictine",
-    "坦奎利": "Tanqueray", "高登": "Gordon's", "亨利爵士": "Hendrick's", "孟買藍鑽": "Bombay Sapphire",
+    "坦奎利": "Tanqueray", "高登琴酒": "Gordon's", "高登 琴酒": "Gordon's", "高登倫敦": "Gordon's", "亨利爵士": "Hendrick's", "孟買藍鑽": "Bombay Sapphire",
     "灰雁": "Grey Goose", "絕對": "Absolut", "皇冠": "Smirnoff", "思美洛": "Smirnoff",
     "北海巨妖": "Kraken", "摩根船長": "Captain Morgan", "百加得": "Bacardi",
     "唐胡立歐": "Don Julio", "豪帥": "Jose Cuervo", "克斯阿蘇爾": "Clase Azul",
@@ -173,7 +173,7 @@ for _b in list(ZH_EN.values()) + EN_MULTI + EXTRA_CANON:
     CANON.setdefault(_ckey(_b), _b)
 
 
-ALIAS = {"ocho8": "Ocho", "moetetchandon": "Moët & Chandon", "veuveclicquotponsardin": "Veuve Clicquot"}
+ALIAS = {"chateaucheval": "Château Cheval Blanc", "chateauleovillelas": "Château Léoville Las Cases", "chateaucos": "Château Cos d'Estournel", "ocho8": "Ocho", "moetetchandon": "Moët & Chandon", "veuveclicquotponsardin": "Veuve Clicquot"}
 
 
 def _canon(b: str) -> str:
@@ -237,5 +237,63 @@ def _normalize(brand: str | None, name: str = "") -> str:
     return re.split(r"\d|\s|（|\(", name)[0][:8] or name[:8]
 
 
+_ESTATE = re.compile(r"^(ch\.?|chateau|château|domaine|dom\.?|bodegas?|tenuta|castello|weingut|clos)$", re.I)
+
+
+def _estate(name: str) -> str:
+    """「Chateau Lanessan Chateau Lanessan 2003…」→「Château Lanessan」：酒莊字首後面的字，
+    遇到年份、中文、等級字或開始重複（「d Issan Blason d Issan」）就停，最多 4 個字。"""
+    words = (name or "").strip().split()
+    if not words or not _ESTATE.match(words[0]):
+        return ""
+    out = []
+    for w in words[1:]:
+        if re.search(r"\d|[\u3400-\u9fff(（]", w) or _ESTATE.match(w) or re.match(
+                r"^(Grand|Cru|Premier|1er|Blanc|Rouge|Brut|Reserve|Réserve|Vieilles|Cuvee|Cuvée|Second|Blason|Red|White|Wine|Rose|Rosé)$", w, re.I):
+            break
+        if out and w.lower() == out[0].lower():       # 名字開始重複
+            break
+        out.append(w)
+        if sum(1 for x in out if not re.match(r"^(d'?|d’|de|du|des|la|le|les|di|del)$", x, re.I)) >= 2:
+            break
+    if not out or all(re.match(r"^(d'?|de|du|des|la|le|les)$", w, re.I) for w in out):
+        return ""
+    nxt = words[len(out) + 1] if len(words) > len(out) + 1 else ""
+    if re.match(r"^(Haut|Saint|St\.?|Petit|Grand|Mont)$", out[-1], re.I) and re.match(r"^[A-ZÀ-Ý][\w'’\-]+$", nxt) \
+            and not _ESTATE.match(nxt):
+        out.append(nxt)          # 「Haut Brion」「Saint Pierre」是一個名字
+    rest = " ".join(out).strip("'’ ")
+    if sum(c.isupper() for c in rest) > sum(c.islower() for c in rest):   # CHATEAU NICOT → Château Nicot
+        rest = " ".join(w.capitalize() if not re.match(r"^(D'|DE|DU|LA|LE|LES)$", w) else w.lower().replace("d'", "d'")
+                        for w in rest.split())
+    return words[0] + " " + rest
+
+
+ZH_PRODUCER = re.compile(r"([\u3400-\u9fff·]{2,12}?(?:酒莊|酒堡|堡|酒廠|莊園|酒窖|香檳|商社|酒商))")
+
+
+def wine_producer(name: str, current: str = "") -> str:
+    """葡萄酒的酒莊：英文是「Château 瑪歌」這種完整酒莊名就用英文；
+    否則（英文只抓到第一個字，例如 Maison、Peter、Vina）改用中文酒莊名「麥可爵士酒莊」。"""
+    if current and _ESTATE.match(current.split()[0]) and len(current.split()) >= 2:
+        return current
+    first = (name or "").split()[0] if (name or "").split() else ""
+    if current and len(current.split()) >= 1 and current.split()[0].lower() != first.lower():
+        return current          # 「Champagne Bollinger …」→ Bollinger：英文品牌不是第一個字，表示已經挑過了
+    m = ZH_PRODUCER.search(name or "")
+    return m.group(1) if m else current
+
+
 def normalize(brand: str | None, name: str = "") -> str:
-    return _canon(_normalize(brand, name))
+    b = _normalize(brand, name)
+    if b and _ESTATE.match(b.strip()):        # 只剩「Chateau」「Domaine」：補上酒莊名
+        b = _estate(name) or b
+    if b and re.fullmatch(r"(les|la|le|l'|el|il|the)", b.strip(), re.I):   # 只剩冠詞：取開頭幾個字（Les Remparts de Ferriere）
+        ws = []
+        for w in (name or "").split():
+            if re.search(r"\d|[\u3400-\u9fff(（]", w) or len(ws) >= 4:
+                break
+            ws.append(w)
+        if len(ws) >= 2:
+            b = _fix_case(" ".join(ws))
+    return _canon(b)

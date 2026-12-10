@@ -39,10 +39,19 @@ STOCK_MAP = [
 ]
 
 
+# 只由類別、產區、等級、品種組成的字串不是品牌（樟宜商品卡的「Gift」「Spanish Wines」「Bordeaux Grand Cru」）
+GENERIC_WORDS = set("""gift gifts set sets wine wines spanish french italian australian chilean bordeaux bourgogne burgundy
+champagne chateau château domaine grand cru premier 1er diverse flavours flavors selection selections assorted mixed whisky whiskey spirits
+malvasia fina tempranillo cabernet sauvignon merlot pinot noir chardonnay riesling syrah shiraz red white rose rosé
+sparkling still dessert sweet dry fine rare old collection exclusive limited edition""".split())
+
+
 def bad_brand(b: str | None) -> bool:
     b = (b or "").strip()
+    words = re.findall(r"[A-Za-zÀ-ÿ0-9]+", b.lower())
     return (not b) or bool(UNIT_OR_NUM.match(b) and b not in ("1792",)) or (
-        bool(PROMO.search(b)) and not re.search(r"[A-Za-z]{4,}", b)) or len(b) > 30
+        bool(PROMO.search(b)) and not re.search(r"[A-Za-z]{4,}", b)) or len(b) > 30 or (
+        bool(words) and not re.search(r"[\u3400-\u9fff]", b) and all(w in GENERIC_WORDS for w in words))
 
 
 PRICE_NAME = re.compile(r"^(建議價|建議售價|會員價|售價|特價|優惠價|價格|定價|原價|NT\$|S\$|HK\$|\$)\s*[:：]?\s*(NT\$|\$)?\s*[\d,]", re.I)

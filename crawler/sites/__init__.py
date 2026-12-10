@@ -10,7 +10,7 @@ SITES = {
     "my9":    (my9,       "買酒網 MY9",       "https://www.my9.com.tw/",              "TWD", "Shopify JSON"),
     "icheers":  (icheers,  "iCheers 愛酒窩",  "https://www.icheers.tw/",              "TWD", "在自己電腦執行（網站擋 GitHub）；網站地圖＋商品頁，每次輪流抓 1000 個"),
     "chateaux": (chateaux, "夏朵 Chateaux",   "https://www.chateaux.com.tw/",         "TWD", "列表頁全部更新（價格、庫存）＋商品頁每天輪流 2000 個"),
-    "wine0222": (wine0222, "wine0222",        "https://www.wine0222.com/",            "TWD", "品牌頁＋商品頁（價格僅供參考）"),
+    "wine0222": (wine0222, "宸瀧",            "https://www.wine0222.com/",            "TWD", "品牌頁＋商品頁（價格僅供參考）"),
 }
 
 # 這些網站會擋 GitHub 的主機，只在自己電腦上跑（run_windows.bat）；

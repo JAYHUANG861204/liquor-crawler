@@ -357,3 +357,11 @@ def test_609_part_html():
     c = parse_part_html(html)[0]
     p = parse_card(c)
     assert (p.url, p.name, p.volume_ml) == ("https://www.609.com.tw/Product/11011674", "麥卡倫12年雪莉單桶單一純麥威士忌700ml", 700.0)
+
+
+def test_brand_estate_name():
+    from crawler import brands
+    from crawler.sites.icheers import en_belongs
+    assert brands.normalize(None, "Chateau Lanessan Chateau Lanessan 2003 拉尼頌堡") == "Château Lanessan"
+    assert brands.normalize(None, "Chateau Margaux 2015 瑪歌堡") == "Château Margaux"
+    assert not en_belongs("Malvasia Fina", "Chateau Lanessan 2003 拉尼頌堡")
