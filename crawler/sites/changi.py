@@ -21,7 +21,44 @@ PRODUCT_RE = r"ishopchangi\.com/.*/product/.+-mp\d+"
 MAX_LOAD_MORE = 25  # 48 x 25 ≈ 1200 件
 
 
+JS_PROBE = r"""() => ({
+  url: location.href,
+  toggles: [...document.querySelectorAll('button, div, span, a, label')]
+    .filter(e => /^(Non-)?Traveller$/i.test((e.innerText || '').trim()) && e.children.length <= 2).slice(0, 6)
+    .map(e => ({text: e.innerText.trim(), tag: e.tagName, cls: String(e.className || '').slice(0, 120),
+                parentCls: String(e.parentElement && e.parentElement.className || '').slice(0, 120)})),
+  cards: [...document.querySelectorAll('a[href*="/product/"]')].slice(0, 6)
+    .map(a => ({href: a.href.slice(0, 200), text: (a.closest('[class*=card], li, article, div') || a).innerText.replace(/\s+/g, ' ').slice(0, 160)})),
+  storage: Object.keys(localStorage).filter(k => /mode|travel|collect|cag/i.test(k))
+    .map(k => [k, String(localStorage.getItem(k)).slice(0, 200)])
+})"""
+
+
+def diagnose() -> list[Product]:
+    """記錄 Traveller / Non-Traveller 切換前後的商品價格與連結，判斷怎麼穩定切到 Traveller。資料不變。"""
+    from ..browser import SAMPLES
+    from ..common import previous_products
+    rec = SAMPLES.setdefault("changi diag", [])
+    with browser() as ctx:
+        for u in [URL, "https://www.ishopchangi.com/en/category/wine-and-spirits"]:
+            page = open_page(ctx, u, wait_ms=5000)
+            rec.append({"step": "open " + u[-40:], **page.evaluate(JS_PROBE)})
+            for label in ("Traveller", "Non-Traveller", "Traveller"):
+                try:
+                    el = page.locator("button, div, span").filter(has_text=re.compile(rf"^\s*{label}\s*$")).first
+                    el.click(timeout=5000)
+                    page.wait_for_timeout(4000)
+                    rec.append({"step": "click " + label, **page.evaluate(JS_PROBE)})
+                except Exception as e:  # noqa: BLE001
+                    rec.append({"step": "click " + label, "error": str(e)[:200]})
+            page.close()
+    return [Product(**{k: v for k, v in o.items() if k in Product.__dataclass_fields__}) for o in previous_products(SITE)]
+
+
 def crawl(limit: int | None = None) -> list[Product]:
+    import os
+    if "changi" in (os.environ.get("DIAG") or "").split(","):
+        return diagnose()
     with browser() as ctx:
         page = open_page(ctx, URL, wait_ms=4000)
         ensure_traveller(page)
