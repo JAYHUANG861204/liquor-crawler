@@ -1,12 +1,596 @@
 {
- "changi mode": [
+ "changi diag": [
   {
-   "mode": "non",
-   "tried": [
-    "non",
-    "non"
+   "step": "open =HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE",
+   "url": "https://www.ishopchangi.com/en/category/wine-and-spirits?cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE&cmode=tr",
+   "toggles": [
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "",
+     "parentCls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "BUTTON",
+     "cls": "w-48 relative font-lato font-bold rounded-t-2xl transition-all duration-50 bg-light-gray flex items-center justify-cente",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    }
    ],
-   "url": "https://www.ishopchangi.com/en/category/wine-and-spirits?cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE&cmode=tr"
+   "cards": [
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/hibiki-12-year-old-travel-exclusive-700ml-43--mp00888861#referer=carousel",
+     "text": "Exclusive HIBIKI HIBIKI 12 YEAR OLD TRAVEL EXCLUSIVE 700ML 43% Selling Fast S$238.60"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/penfolds-bin-407-cabernet-sauvignon-2024-750ml-14-5--mp00160757#referer=carousel",
+     "text": "PENFOLDS PENFOLDS BIN 407 CABERNET SAUVIGNON 2024 750ML 14.5% Selling Fast S$109.00"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/dom-perignon-vintage-2017-12-5--750ml-mp00867845#referer=carousel",
+     "text": "DOM PERIGNON DOM PERIGNON VINTAGE 2017 12.5% 750ML Selling Fast S$269.00"
+    }
+   ],
+   "storage": [
+    [
+     "CollectionTypeChanging",
+     "false"
+    ]
+   ]
+  },
+  {
+   "step": "click Traveller",
+   "url": "https://www.ishopchangi.com/en/category/wine-and-spirits?cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE&cmode=tr",
+   "toggles": [
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "",
+     "parentCls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "BUTTON",
+     "cls": "w-48 relative font-lato font-bold rounded-t-2xl transition-all duration-50 bg-light-gray flex items-center justify-cente",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    }
+   ],
+   "cards": [
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/hibiki-12-year-old-travel-exclusive-700ml-43--mp00888861#referer=carousel",
+     "text": "Exclusive HIBIKI HIBIKI 12 YEAR OLD TRAVEL EXCLUSIVE 700ML 43% Selling Fast S$238.60"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/penfolds-bin-407-cabernet-sauvignon-2024-750ml-14-5--mp00160757#referer=carousel",
+     "text": "PENFOLDS PENFOLDS BIN 407 CABERNET SAUVIGNON 2024 750ML 14.5% Selling Fast S$109.00"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/dom-perignon-vintage-2017-12-5--750ml-mp00867845#referer=carousel",
+     "text": "DOM PERIGNON DOM PERIGNON VINTAGE 2017 12.5% 750ML Selling Fast S$269.00"
+    }
+   ],
+   "storage": [
+    [
+     "CollectionTypeChanging",
+     "false"
+    ]
+   ]
+  },
+  {
+   "step": "click Non-Traveller",
+   "url": "https://www.ishopchangi.com/en/category/wine-and-spirits?cagCollectionPoint=HOMEDELIVERYNONTRAVELLER%2FODD,HOMEDELIVERYNONTRAVELLER%2FREGULAR,LANDSIDE&cmode=nt",
+   "toggles": [
+    {
+     "text": "Traveller",
+     "tag": "BUTTON",
+     "cls": "w-48 relative text-sm font-lato font-bold rounded-t-2xl transition-all duration-50 bg-light-gray z-10 text-14px md:text-",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "DIV",
+     "cls": "flex h-8 items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16 ",
+     "parentCls": "flex h-8 items-center justify-center relative"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "SPAN",
+     "cls": "",
+     "parentCls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16 "
+    },
+    {
+     "text": "Traveller",
+     "tag": "BUTTON",
+     "cls": "w-48 relative text-sm font-lato font-bold rounded-t-2xl transition-all duration-50 bg-light-gray z-10 text-14px md:text-",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "DIV",
+     "cls": "flex h-8 items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    }
+   ],
+   "cards": [
+    {
+     "href": "https://www.ishopchangi.com/en/product/nikka-from-the-barrel-coffret-cube-2-verres---pourer-mp00962795.html?p_collection=HOMEDELIVERYNONTRAVELLER,HOMEDELIVERYNONTRAVELLER%2FODD,HOMEDELIVERYNONTRAVELLE",
+     "text": "Nikka Exclusive on iShopChangi Exceptionally rich and balanced blend of fine malt and grain whiskies. Shop Now *While stocks last. T&Cs apply."
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/nikka-from-the-barrel-coffret-cube-2-verres---pourer-mp00962795.html?p_collection=HOMEDELIVERYNONTRAVELLER,HOMEDELIVERYNONTRAVELLER%2FODD,HOMEDELIVERYNONTRAVELLE",
+     "text": "Shop Now"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/jack-daniel-s-tennessee-blackberry-mp00961953?int_source=isc_wines-and-spiritscategorypage&int_medium=en-d-1280x320-2611-jackdaniel-ws_pos6#referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/nikka-from-the-barrel-coffret-cube-2-verres---pourer-mp00962795.html?p_collection=HOMEDELIVERYNONTRAVELLER,HOMEDELIVERYNONTRAVELLER%2FODD,HOMEDELIVERYNONTRAVELLE",
+     "text": "Nikka Exclusive on iShopChangi Exceptionally rich and balanced blend of fine malt and grain whiskies. Shop Now *While stocks last. T&Cs apply."
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/nikka-from-the-barrel-coffret-cube-2-verres---pourer-mp00962795.html?p_collection=HOMEDELIVERYNONTRAVELLER,HOMEDELIVERYNONTRAVELLER%2FODD,HOMEDELIVERYNONTRAVELLE",
+     "text": "Shop Now"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/jack-daniel-s-tennessee-blackberry-mp00961953?int_source=isc_wines-and-spiritscategorypage&int_medium=en-d-1280x320-2611-jackdaniel-ws_pos6#referer=herobanner",
+     "text": ""
+    }
+   ],
+   "storage": [
+    [
+     "CollectionTypeChanging",
+     "false"
+    ]
+   ]
+  },
+  {
+   "step": "click Traveller",
+   "url": "https://www.ishopchangi.com/en/category/wine-and-spirits?cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE&cmode=tr",
+   "toggles": [
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "",
+     "parentCls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "BUTTON",
+     "cls": "w-48 relative font-lato font-bold rounded-t-2xl transition-all duration-50 bg-light-gray flex items-center justify-cente",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    }
+   ],
+   "cards": [
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/hibiki-12-year-old-travel-exclusive-700ml-43--mp00888861#referer=carousel",
+     "text": "Exclusive HIBIKI HIBIKI 12 YEAR OLD TRAVEL EXCLUSIVE 700ML 43% Selling Fast S$238.60"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/penfolds-bin-407-cabernet-sauvignon-2024-750ml-14-5--mp00160757#referer=carousel",
+     "text": "PENFOLDS PENFOLDS BIN 407 CABERNET SAUVIGNON 2024 750ML 14.5% Selling Fast S$109.00"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/dom-perignon-vintage-2017-12-5--750ml-mp00867845#referer=carousel",
+     "text": "DOM PERIGNON DOM PERIGNON VINTAGE 2017 12.5% 750ML Selling Fast S$269.00"
+    }
+   ],
+   "storage": [
+    [
+     "CollectionTypeChanging",
+     "false"
+    ]
+   ]
+  },
+  {
+   "step": "open pchangi.com/en/category/wine-and-spirits",
+   "url": "https://www.ishopchangi.com/en/category/wine-and-spirits?cmode=tr&cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE",
+   "toggles": [
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "",
+     "parentCls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "BUTTON",
+     "cls": "w-48 relative font-lato font-bold rounded-t-2xl transition-all duration-50 bg-light-gray flex items-center justify-cente",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    }
+   ],
+   "cards": [
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/hibiki-12-year-old-travel-exclusive-700ml-43--mp00888861#referer=carousel",
+     "text": "Exclusive HIBIKI HIBIKI 12 YEAR OLD TRAVEL EXCLUSIVE 700ML 43% Selling Fast S$238.60"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/penfolds-bin-407-cabernet-sauvignon-2024-750ml-14-5--mp00160757#referer=carousel",
+     "text": "PENFOLDS PENFOLDS BIN 407 CABERNET SAUVIGNON 2024 750ML 14.5% Selling Fast S$109.00"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/dom-perignon-vintage-2017-12-5--750ml-mp00867845#referer=carousel",
+     "text": "DOM PERIGNON DOM PERIGNON VINTAGE 2017 12.5% 750ML Selling Fast S$269.00"
+    }
+   ],
+   "storage": [
+    [
+     "CollectionTypeChanging",
+     "false"
+    ]
+   ]
+  },
+  {
+   "step": "click Traveller",
+   "url": "https://www.ishopchangi.com/en/category/wine-and-spirits?cmode=tr&cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE",
+   "toggles": [
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "",
+     "parentCls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "BUTTON",
+     "cls": "w-48 relative font-lato font-bold rounded-t-2xl transition-all duration-50 bg-light-gray flex items-center justify-cente",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    }
+   ],
+   "cards": [
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/hibiki-12-year-old-travel-exclusive-700ml-43--mp00888861#referer=carousel",
+     "text": "Exclusive HIBIKI HIBIKI 12 YEAR OLD TRAVEL EXCLUSIVE 700ML 43% Selling Fast S$238.60"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/penfolds-bin-407-cabernet-sauvignon-2024-750ml-14-5--mp00160757#referer=carousel",
+     "text": "PENFOLDS PENFOLDS BIN 407 CABERNET SAUVIGNON 2024 750ML 14.5% Selling Fast S$109.00"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/dom-perignon-vintage-2017-12-5--750ml-mp00867845#referer=carousel",
+     "text": "DOM PERIGNON DOM PERIGNON VINTAGE 2017 12.5% 750ML Selling Fast S$269.00"
+    }
+   ],
+   "storage": [
+    [
+     "CollectionTypeChanging",
+     "false"
+    ]
+   ]
+  },
+  {
+   "step": "click Non-Traveller",
+   "url": "https://www.ishopchangi.com/en/category/wine-and-spirits?cmode=nt&cagCollectionPoint=HOMEDELIVERYNONTRAVELLER%2FODD,HOMEDELIVERYNONTRAVELLER%2FREGULAR,LANDSIDE",
+   "toggles": [
+    {
+     "text": "Traveller",
+     "tag": "BUTTON",
+     "cls": "w-48 relative text-sm font-lato font-bold rounded-t-2xl transition-all duration-50 bg-light-gray z-10 text-14px md:text-",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "DIV",
+     "cls": "flex h-8 items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16 ",
+     "parentCls": "flex h-8 items-center justify-center relative"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "SPAN",
+     "cls": "",
+     "parentCls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16 "
+    },
+    {
+     "text": "Traveller",
+     "tag": "BUTTON",
+     "cls": "w-48 relative text-sm font-lato font-bold rounded-t-2xl transition-all duration-50 bg-light-gray z-10 text-14px md:text-",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "DIV",
+     "cls": "flex h-8 items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    }
+   ],
+   "cards": [
+    {
+     "href": "https://www.ishopchangi.com/en/product/nikka-from-the-barrel-coffret-cube-2-verres---pourer-mp00962795.html?p_collection=HOMEDELIVERYNONTRAVELLER,HOMEDELIVERYNONTRAVELLER%2FODD,HOMEDELIVERYNONTRAVELLE",
+     "text": "Nikka Exclusive on iShopChangi Exceptionally rich and balanced blend of fine malt and grain whiskies. Shop Now *While stocks last. T&Cs apply."
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/nikka-from-the-barrel-coffret-cube-2-verres---pourer-mp00962795.html?p_collection=HOMEDELIVERYNONTRAVELLER,HOMEDELIVERYNONTRAVELLER%2FODD,HOMEDELIVERYNONTRAVELLE",
+     "text": "Shop Now"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/jack-daniel-s-tennessee-blackberry-mp00961953?int_source=isc_wines-and-spiritscategorypage&int_medium=en-d-1280x320-2611-jackdaniel-ws_pos6#referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/nikka-from-the-barrel-coffret-cube-2-verres---pourer-mp00962795.html?p_collection=HOMEDELIVERYNONTRAVELLER,HOMEDELIVERYNONTRAVELLER%2FODD,HOMEDELIVERYNONTRAVELLE",
+     "text": "Nikka Exclusive on iShopChangi Exceptionally rich and balanced blend of fine malt and grain whiskies. Shop Now *While stocks last. T&Cs apply."
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/nikka-from-the-barrel-coffret-cube-2-verres---pourer-mp00962795.html?p_collection=HOMEDELIVERYNONTRAVELLER,HOMEDELIVERYNONTRAVELLER%2FODD,HOMEDELIVERYNONTRAVELLE",
+     "text": "Shop Now"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/jack-daniel-s-tennessee-blackberry-mp00961953?int_source=isc_wines-and-spiritscategorypage&int_medium=en-d-1280x320-2611-jackdaniel-ws_pos6#referer=herobanner",
+     "text": ""
+    }
+   ],
+   "storage": [
+    [
+     "CollectionTypeChanging",
+     "false"
+    ]
+   ]
+  },
+  {
+   "step": "click Traveller",
+   "url": "https://www.ishopchangi.com/en/category/wine-and-spirits?cmode=tr&cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE",
+   "toggles": [
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "",
+     "parentCls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16"
+    },
+    {
+     "text": "Non-Traveller",
+     "tag": "BUTTON",
+     "cls": "w-48 relative font-lato font-bold rounded-t-2xl transition-all duration-50 bg-light-gray flex items-center justify-cente",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "DIV",
+     "cls": "flex items-center justify-center relative",
+     "parentCls": "relative gradient-border-bottom z-50 flex items-end"
+    },
+    {
+     "text": "Traveller",
+     "tag": "SPAN",
+     "cls": "absolute text-white font-lato leading-5 z-50 font-bold text-14px md:text-16",
+     "parentCls": "flex items-center justify-center relative"
+    }
+   ],
+   "cards": [
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/martell-cordon-bleu-cognac-1000ml-mp00083964.html?cmode=tr#int_source=isc_winesandspiritscategorypage&int_medium=herocarousel&referer=herobanner",
+     "text": ""
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/hibiki-12-year-old-travel-exclusive-700ml-43--mp00888861#referer=carousel",
+     "text": "Exclusive HIBIKI HIBIKI 12 YEAR OLD TRAVEL EXCLUSIVE 700ML 43% Selling Fast S$238.60"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/penfolds-bin-407-cabernet-sauvignon-2024-750ml-14-5--mp00160757#referer=carousel",
+     "text": "PENFOLDS PENFOLDS BIN 407 CABERNET SAUVIGNON 2024 750ML 14.5% Selling Fast S$109.00"
+    },
+    {
+     "href": "https://www.ishopchangi.com/en/product/dom-perignon-vintage-2017-12-5--750ml-mp00867845#referer=carousel",
+     "text": "DOM PERIGNON DOM PERIGNON VINTAGE 2017 12.5% 750ML Selling Fast S$269.00"
+    }
+   ],
+   "storage": [
+    [
+     "CollectionTypeChanging",
+     "false"
+    ]
+   ]
   }
  ]
 }

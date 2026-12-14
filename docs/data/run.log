@@ -1,28 +1,18 @@
-2026-12-14 17:29:46,118 INFO ==== iShopChangi 開始 ====
-2026-12-14 17:30:14,421 ERROR iShopChangi 失敗
-Traceback (most recent call last):
-  File "/home/runner/work/liquor-crawler/liquor-crawler/crawler/run.py", line 98, in main
-    items = [p.to_dict() for p in mod.crawl(limit=a.limit)]
-                                  ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/liquor-crawler/liquor-crawler/crawler/sites/changi.py", line 27, in crawl
-    ensure_traveller(page)
-  File "/home/runner/work/liquor-crawler/liquor-crawler/crawler/sites/changi.py", line 69, in ensure_traveller
-    raise RuntimeError("網站一直是 Non-Traveller（含稅）模式，切不回 Traveller")
-RuntimeError: 網站一直是 Non-Traveller（含稅）模式，切不回 Traveller
-2026-12-14 17:30:14,422 INFO ==== iShopChangi 結束：error RuntimeError: 網站一直是 Non-Traveller（含稅）模式，切不回 Traveller（沿用上次資料） ====
-2026-12-14 17:30:15,446 INFO 清理完成：保留 30450 筆，剔除 0 筆（無效品名、促銷公告、非酒類、重複）
-2026-12-14 17:30:15,876 INFO 共 30450 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
-2026-12-14 17:30:16,179 INFO 品質檢查 609：2080 筆，嚴重問題 無
-2026-12-14 17:30:16,179 INFO 品質檢查 changi：1117 筆，嚴重問題 無
-2026-12-14 17:30:16,179 INFO 品質檢查 hk：1377 筆，嚴重問題 無
-2026-12-14 17:30:16,179 INFO 品質檢查 9city：1699 筆，嚴重問題 無
-2026-12-14 17:30:16,179 INFO 品質檢查 my9：2451 筆，嚴重問題 無
-2026-12-14 17:30:16,179 INFO 品質檢查 icheers：7178 筆，嚴重問題 無
-2026-12-14 17:30:16,179 INFO 品質檢查 chateaux：11634 筆，嚴重問題 無
-2026-12-14 17:30:16,179 INFO 品質檢查 wine0222：2914 筆，嚴重問題 無
-2026-12-14 17:30:16,443 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
-2026-12-14 17:33:16,050 INFO Excel 縮圖 1500 / 1500
-2026-12-14 17:33:29,511 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
+2026-12-14 17:42:45,814 INFO ==== iShopChangi 開始 ====
+2026-12-14 17:43:55,453 INFO ==== iShopChangi 結束：ok 1117 筆，70 秒 ====
+2026-12-14 17:43:57,004 INFO 清理完成：保留 30450 筆，剔除 0 筆（無效品名、促銷公告、非酒類、重複）
+2026-12-14 17:43:57,303 INFO 共 30450 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
+2026-12-14 17:43:57,641 INFO 品質檢查 609：2080 筆，嚴重問題 無
+2026-12-14 17:43:57,641 INFO 品質檢查 changi：1117 筆，嚴重問題 無
+2026-12-14 17:43:57,641 INFO 品質檢查 hk：1377 筆，嚴重問題 無
+2026-12-14 17:43:57,641 INFO 品質檢查 9city：1699 筆，嚴重問題 無
+2026-12-14 17:43:57,641 INFO 品質檢查 my9：2451 筆，嚴重問題 無
+2026-12-14 17:43:57,641 INFO 品質檢查 icheers：7178 筆，嚴重問題 無
+2026-12-14 17:43:57,641 INFO 品質檢查 chateaux：11634 筆，嚴重問題 無
+2026-12-14 17:43:57,641 INFO 品質檢查 wine0222：2914 筆，嚴重問題 無
+2026-12-14 17:43:57,967 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
+2026-12-14 17:47:25,630 INFO Excel 縮圖 1500 / 1500
+2026-12-14 17:47:44,813 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
 
 === 609（2080 筆）===
   [可疑] 品牌未轉成英文: 1156 筆（56%）
