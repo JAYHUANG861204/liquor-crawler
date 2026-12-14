@@ -14,7 +14,7 @@ from .. import brands
 
 SITE = "changi"
 # 一律用「Traveller」（出入境旅客免稅價，Shop Tax-Free Anytime, Anywhere）
-# 注意：加 cmode=tr 反而會變成 Non-Traveller（含稅價，例如 Chivas 18 1L 從 S$135 變 S$185），不要加
+# 判斷模式看頁首分頁（見 JS_TAB_MODE），不要看商品連結：頁首廣告連結常帶 NONTRAVELLER
 URL = ("https://www.ishopchangi.com/en/category/wine-and-spirits"
        "?cagCollectionPoint=HOMEDELIVERYTRAVELLER,ARRIVAL,DEPARTURE")
 PRODUCT_RE = r"ishopchangi\.com/.*/product/.+-mp\d+"
@@ -70,6 +70,7 @@ def crawl(limit: int | None = None) -> list[Product]:
     for p in out:
         p.url = traveller_url(p.url)
     fix_shared_images(out)
+    check_prices(out)
     out = out[:limit] if limit else out
     add_abv(out, limit)
     return out
@@ -81,8 +82,32 @@ JS_MODE = r"""() => [...document.querySelectorAll('button, label, a, [role=tab],
                           pressed: e.getAttribute('aria-pressed') || e.getAttribute('aria-checked') || e.getAttribute('aria-selected')}))"""
 
 
+# 目前網站：選中的分頁是 DIV、沒選中的是 BUTTON；Traveller 時網址含 cmode=tr 與 HOMEDELIVERYTRAVELLER
+JS_TAB_MODE = r"""() => { const b = [...document.querySelectorAll('button')].map(x => (x.innerText || '').trim());
+  if (b.includes('Non-Traveller')) return 'traveller'; if (b.includes('Traveller')) return 'non';
+  const u = location.href; if (/HOMEDELIVERYNONTRAVELLER|cmode=nt/i.test(u)) return 'non';
+  if (/cmode=tr|HOMEDELIVERYTRAVELLER/i.test(u)) return 'traveller'; return ''; }"""
+
+
 JS_LINK_MODE = r"""() => { const a = [...document.querySelectorAll('a[href*="/product/"]')].map(x => x.href)
   .find(h => /p_collection=/.test(h)); if (!a) return ''; return /NONTRAVELLER/i.test(a) ? 'non' : 'traveller'; }"""
+
+
+def check_prices(out) -> None:
+    """跟上次（免稅）資料比價：同一商品價格普遍貴 20% 以上，代表抓到含稅價，不採用。"""
+    import statistics
+    from ..common import previous_products
+    old = {o.get("name"): (o.get("promo_price") or o.get("list_price")) for o in previous_products(SITE)}
+    r = []
+    for p in out:
+        a, b = old.get(p.name), (p.promo_price or p.list_price)
+        if a and b:
+            r.append(b / a)
+    if len(r) >= 30:
+        med = statistics.median(r)
+        log.info("changi 跟上次比價：%d 件，中位數比例 %.2f", len(r), med)
+        if med > 1.2:
+            raise RuntimeError(f"價格普遍比上次免稅價貴 {round((med-1)*100)}%，疑似抓到含稅價")
 
 
 def ensure_traveller(page) -> None:
@@ -90,16 +115,16 @@ def ensure_traveller(page) -> None:
     頁首的 Traveller 是一個切換開關（點一下就換到另一邊），所以只有在模式不對時才點。"""
     from ..browser import SAMPLES
     try:
-        mode = page.evaluate(JS_LINK_MODE)
+        mode = page.evaluate(JS_TAB_MODE)
         tried = []
         for _ in range(2):
             if mode != "non":
                 break
             # 點「Traveller」那一邊（不是 Non-Traveller 按鈕）
-            btn = page.locator("div, span").filter(has_text=re.compile(r"^\s*Traveller\s*$")).first
+            btn = page.locator("button").filter(has_text=re.compile(r"^\s*Traveller\s*$")).first
             btn.click(timeout=5000)
             page.wait_for_timeout(4000)
-            mode = page.evaluate(JS_LINK_MODE)
+            mode = page.evaluate(JS_TAB_MODE)
             tried.append(mode)
         SAMPLES["changi mode"] = [{"mode": mode, "tried": tried, "url": page.url}]
         if mode == "non":

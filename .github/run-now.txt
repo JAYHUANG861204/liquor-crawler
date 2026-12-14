@@ -1,3 +1,2 @@
 sites=changi
-diag=changi
-2026-12-14T17:42:05Z
+2026-12-14T17:52:20Z
