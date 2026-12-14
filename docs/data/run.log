@@ -1,21 +1,5 @@
-2026-12-14 11:34:52,165 INFO ==== 酒條通 609 開始 ====
-2026-12-14 11:36:45,768 INFO 609 網站清單：12 種類、526 個品牌
-2026-12-14 11:39:14,174 INFO 609 品牌進度 100 / 526，累計 504 件
-2026-12-14 11:41:44,843 INFO 609 品牌進度 200 / 526，累計 921 件
-2026-12-14 11:44:12,849 INFO 609 品牌進度 300 / 526，累計 1556 件
-2026-12-14 11:46:42,758 INFO 609 品牌進度 400 / 526，累計 1808 件
-2026-12-14 11:49:07,974 INFO 609 品牌進度 500 / 526，累計 2019 件
-2026-12-14 11:49:42,434 INFO 609 用網站清單找到 2218 件
-2026-12-14 11:52:35,324 INFO 609 商品頁進度 100 / 600
-2026-12-14 11:55:33,380 INFO 609 商品頁進度 200 / 600
-2026-12-14 11:58:36,158 INFO 609 商品頁進度 300 / 600
-2026-12-14 12:01:28,068 INFO 609 商品頁進度 400 / 600
-2026-12-14 12:04:22,854 INFO 609 商品頁進度 500 / 600
-2026-12-14 12:07:10,602 INFO 609 商品頁進度 600 / 600
-2026-12-14 12:07:10,605 INFO 609 打開 600 個商品頁，取得酒精濃度 546 筆；全部有酒精濃度 2164 / 2218 筆
-2026-12-14 12:07:10,618 INFO ==== 酒條通 609 結束：ok 2218 筆，1938 秒 ====
-2026-12-14 12:07:10,618 INFO ==== iShopChangi 開始 ====
-2026-12-14 12:07:39,204 ERROR iShopChangi 失敗
+2026-12-14 17:29:46,118 INFO ==== iShopChangi 開始 ====
+2026-12-14 17:30:14,421 ERROR iShopChangi 失敗
 Traceback (most recent call last):
   File "/home/runner/work/liquor-crawler/liquor-crawler/crawler/run.py", line 98, in main
     items = [p.to_dict() for p in mod.crawl(limit=a.limit)]
@@ -25,99 +9,20 @@ Traceback (most recent call last):
   File "/home/runner/work/liquor-crawler/liquor-crawler/crawler/sites/changi.py", line 69, in ensure_traveller
     raise RuntimeError("網站一直是 Non-Traveller（含稅）模式，切不回 Traveller")
 RuntimeError: 網站一直是 Non-Traveller（含稅）模式，切不回 Traveller
-2026-12-14 12:07:39,205 INFO ==== iShopChangi 結束：error RuntimeError: 網站一直是 Non-Traveller（含稅）模式，切不回 Traveller（沿用上次資料） ====
-2026-12-14 12:07:39,205 INFO ==== DUTY ZERO 香港 開始 ====
-2026-12-14 12:07:52,259 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-14 12:07:53,764 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-14 12:07:55,272 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-14 12:07:56,779 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-14 12:07:58,291 INFO hk 已切換成「機場提貨」
-2026-12-14 12:08:02,004 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-14 12:08:03,509 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-14 12:08:05,017 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-14 12:08:06,524 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-14 12:08:08,026 INFO hk 目前在機場預購網站（機場提貨）
-2026-12-14 12:08:08,028 INFO hk 選單分類：威士忌、中國酒、葡萄酒、干邑、氈酒/其他酒類、威士忌、中國酒、葡萄酒、干邑、氈酒/其他酒類
-2026-12-14 12:09:57,189 INFO hk r.dutyzero.com.hk/showactivity/威士忌-21029：19 件
-2026-12-14 12:11:46,650 INFO hk r.dutyzero.com.hk/showactivity/中國酒-21032：25 件
-2026-12-14 12:13:35,860 INFO hk r.dutyzero.com.hk/showactivity/葡萄酒-21037：20 件
-2026-12-14 12:15:25,075 INFO hk er.dutyzero.com.hk/showactivity/干邑-21034：20 件
-2026-12-14 12:17:14,354 INFO hk tyzero.com.hk/showactivity/氈酒-其他酒類-21045：20 件
-2026-12-14 12:19:03,544 INFO hk utyzero.com.hk/showactivity/香檳-氣泡酒-21039：20 件
-2026-12-14 12:20:54,721 INFO hk order.dutyzero.com.hk/showactivity/32533：0 件
-2026-12-14 12:22:44,405 INFO hk order.dutyzero.com.hk/showactivity/59586：26 件
-2026-12-14 12:24:33,601 INFO hk order.dutyzero.com.hk/showactivity/59588：25 件
-2026-12-14 12:26:22,719 INFO hk order.dutyzero.com.hk/showactivity/59669：15 件
-2026-12-14 12:28:12,091 INFO hk order.dutyzero.com.hk/showactivity/57653：24 件
-2026-12-14 12:30:01,285 INFO hk .dutyzero.com.hk/showactivity/美酒優惠-59586：26 件
-2026-12-14 12:31:58,329 INFO hk utyzero.com.hk/showactivity/葡萄酒-香檳-59588：25 件
-2026-12-14 12:33:47,189 INFO hk .dutyzero.com.hk/showactivity/3倍積分-59669：15 件
-2026-12-14 12:33:47,368 INFO hk 打開 0 個商品頁，取得酒精濃度 192 筆
-2026-12-14 12:34:04,088 INFO hk 分類 384310：網站說有 487 件，累計 485 件
-2026-12-14 12:34:06,632 INFO hk 分類 384316：網站說有 122 件，累計 607 件
-2026-12-14 12:34:17,881 INFO hk 分類 384386：網站說有 452 件，累計 1055 件
-2026-12-14 12:34:20,425 INFO hk 分類 384350：網站說有 114 件，累計 1169 件
-2026-12-14 12:34:22,986 INFO hk 分類 384541：網站說有 139 件，累計 1308 件
-2026-12-14 12:34:25,233 INFO hk 分類 384430：網站說有 70 件，累計 1377 件
-2026-12-14 12:34:27,899 INFO hk 分類 1193403：網站說有 115 件，累計 1377 件
-2026-12-14 12:34:33,709 INFO hk 分類 1193421：網站說有 223 件，累計 1377 件
-2026-12-14 12:34:34,911 INFO hk 分類 1146215：網站說有 36 件，累計 1377 件
-2026-12-14 12:34:34,912 INFO hk 商品列表共 1377 件，其中酒類 1377 件
-2026-12-14 12:34:39,700 INFO hk 用商品列表取得 1377 件（有酒精濃度 1186 件）
-2026-12-14 12:34:39,761 INFO ==== DUTY ZERO 香港 結束：ok 1377 筆，1621 秒 ====
-2026-12-14 12:34:39,761 INFO ==== 買酒網 MY9 開始 ====
-2026-12-14 12:34:58,709 INFO ==== 買酒網 MY9 結束：ok 2482 筆，19 秒 ====
-2026-12-14 12:34:58,709 INFO ==== 夏朵 Chateaux 開始 ====
-2026-12-14 12:36:06,155 INFO 夏朵 開了 36 個列表頁，找到 11778 個商品
-2026-12-14 12:36:06,319 INFO 夏朵 這次打開 2000 個商品頁（其餘沿用上次）
-2026-12-14 12:38:23,852 INFO 夏朵 商品頁進度 100 / 2000
-2026-12-14 12:40:44,450 INFO 夏朵 商品頁進度 200 / 2000
-2026-12-14 12:43:02,978 INFO 夏朵 商品頁進度 300 / 2000
-2026-12-14 12:45:25,429 INFO 夏朵 商品頁進度 400 / 2000
-2026-12-14 12:47:48,151 INFO 夏朵 商品頁進度 500 / 2000
-2026-12-14 12:50:03,917 INFO 夏朵 商品頁進度 600 / 2000
-2026-12-14 12:52:23,030 INFO 夏朵 商品頁進度 700 / 2000
-2026-12-14 12:54:40,986 INFO 夏朵 商品頁進度 800 / 2000
-2026-12-14 12:56:57,617 INFO 夏朵 商品頁進度 900 / 2000
-2026-12-14 12:59:22,167 INFO 夏朵 商品頁進度 1000 / 2000
-2026-12-14 13:01:43,288 INFO 夏朵 商品頁進度 1100 / 2000
-2026-12-14 13:04:05,460 INFO 夏朵 商品頁進度 1200 / 2000
-2026-12-14 13:06:20,935 INFO 夏朵 商品頁進度 1300 / 2000
-2026-12-14 13:08:40,418 INFO 夏朵 商品頁進度 1400 / 2000
-2026-12-14 13:10:57,710 INFO 夏朵 商品頁進度 1500 / 2000
-2026-12-14 13:13:13,476 INFO 夏朵 商品頁進度 1600 / 2000
-2026-12-14 13:15:28,681 INFO 夏朵 商品頁進度 1700 / 2000
-2026-12-14 13:17:42,926 INFO 夏朵 商品頁進度 1800 / 2000
-2026-12-14 13:19:58,804 INFO 夏朵 商品頁進度 1900 / 2000
-2026-12-14 13:22:18,289 INFO 夏朵 商品頁進度 2000 / 2000
-2026-12-14 13:22:19,703 INFO ==== 夏朵 Chateaux 結束：ok 11657 筆，2841 秒 ====
-2026-12-14 13:22:19,703 INFO ==== 宸瀧 開始 ====
-2026-12-14 13:22:23,805 INFO wine0222 找到 15 個酒類分類
-2026-12-14 13:24:17,547 INFO wine0222 找到 536 個品牌頁
-2026-12-14 13:43:18,570 INFO wine0222 找到 2915 個商品
-2026-12-14 13:43:18,737 INFO wine0222 這次打開 800 個商品頁（其餘沿用上次）
-2026-12-14 13:46:31,979 INFO wine0222 商品頁進度 100 / 800
-2026-12-14 13:49:45,093 INFO wine0222 商品頁進度 200 / 800
-2026-12-14 13:53:03,434 INFO wine0222 商品頁進度 300 / 800
-2026-12-14 13:56:14,229 INFO wine0222 商品頁進度 400 / 800
-2026-12-14 13:59:33,885 INFO wine0222 商品頁進度 500 / 800
-2026-12-14 14:02:52,011 INFO wine0222 商品頁進度 600 / 800
-2026-12-14 14:06:13,116 INFO wine0222 商品頁進度 700 / 800
-2026-12-14 14:09:26,946 INFO wine0222 商品頁進度 800 / 800
-2026-12-14 14:09:29,184 INFO ==== 宸瀧 結束：ok 2915 筆，2829 秒 ====
-2026-12-14 14:09:30,628 INFO 清理完成：保留 28040 筆，剔除 193 筆（無效品名、促銷公告、非酒類、重複）
-2026-12-14 14:09:30,953 INFO 共 28040 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
-2026-12-14 14:09:31,292 INFO 品質檢查 609：2080 筆，嚴重問題 無
-2026-12-14 14:09:31,292 INFO 品質檢查 changi：1117 筆，嚴重問題 無
-2026-12-14 14:09:31,292 INFO 品質檢查 hk：1377 筆，嚴重問題 無
-2026-12-14 14:09:31,292 INFO 品質檢查 9city：1699 筆，嚴重問題 無
-2026-12-14 14:09:31,292 INFO 品質檢查 my9：2451 筆，嚴重問題 無
-2026-12-14 14:09:31,293 INFO 品質檢查 icheers：4768 筆，嚴重問題 無
-2026-12-14 14:09:31,293 INFO 品質檢查 chateaux：11634 筆，嚴重問題 無
-2026-12-14 14:09:31,293 INFO 品質檢查 wine0222：2914 筆，嚴重問題 無
-2026-12-14 14:09:31,599 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
-2026-12-14 14:11:58,473 INFO Excel 縮圖 1500 / 1500
-2026-12-14 14:12:16,959 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
+2026-12-14 17:30:14,422 INFO ==== iShopChangi 結束：error RuntimeError: 網站一直是 Non-Traveller（含稅）模式，切不回 Traveller（沿用上次資料） ====
+2026-12-14 17:30:15,446 INFO 清理完成：保留 30450 筆，剔除 0 筆（無效品名、促銷公告、非酒類、重複）
+2026-12-14 17:30:15,876 INFO 共 30450 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
+2026-12-14 17:30:16,179 INFO 品質檢查 609：2080 筆，嚴重問題 無
+2026-12-14 17:30:16,179 INFO 品質檢查 changi：1117 筆，嚴重問題 無
+2026-12-14 17:30:16,179 INFO 品質檢查 hk：1377 筆，嚴重問題 無
+2026-12-14 17:30:16,179 INFO 品質檢查 9city：1699 筆，嚴重問題 無
+2026-12-14 17:30:16,179 INFO 品質檢查 my9：2451 筆，嚴重問題 無
+2026-12-14 17:30:16,179 INFO 品質檢查 icheers：7178 筆，嚴重問題 無
+2026-12-14 17:30:16,179 INFO 品質檢查 chateaux：11634 筆，嚴重問題 無
+2026-12-14 17:30:16,179 INFO 品質檢查 wine0222：2914 筆，嚴重問題 無
+2026-12-14 17:30:16,443 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
+2026-12-14 17:33:16,050 INFO Excel 縮圖 1500 / 1500
+2026-12-14 17:33:29,511 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
 
 === 609（2080 筆）===
   [可疑] 品牌未轉成英文: 1156 筆（56%）
@@ -204,16 +109,16 @@ RuntimeError: 網站一直是 Non-Traveller（含稅）模式，切不回 Travel
          Tequila Rose | 龍舌蘭玫瑰草莓奶酒 / Tequila Rose Strawberry Cream | None | None | 650.0/620.0
          Fruko Schulz | 火焰艾碧斯 / Fruko Schulz Absinth Red | None | None | 1100.0/1030.0
 
-=== icheers（4768 筆）===
-  [可疑] 品牌未轉成英文: 454 筆（10%）
-         杜卡斯堡 | Chateau Grand Puy Ducasse Chateau Grand Puy Ducasse 201 | 750.0 | None | 1860.0/1690.0
-         頂尖香檳 | Club Tresors de Champagne Champagne Charlier Fils Speci | 750.0 | None | 4100.0/3690.0
-  [可疑] 沒有圖片: 25 筆（1%）
-         Château Mouton Rothschild | Chateau Mouton Rothschild Chateau Mouton Rothschild 201 | 750.0 | None | 73557.0/66870.0
-         Château Mouton Rothschild | Chateau Mouton Rothschild Chateau Mouton Rothschild 200 | 750.0 | None | 16610.0/15100.0
-  [可疑] 品牌長度異常: 16 筆（0%）
-         Domaine de la Vougeraie V | Domaine de la Vougeraie Vougeot Clos du Prieure Monopol | 750.0 | None | 3540.0/3260.0
-         Domaine de la Vougeraie V | Domaine de la Vougeraie Vougeot Clos du Prieure Monopol | 750.0 | None | 3570.0/3280.0
+=== icheers（7178 筆）===
+  [可疑] 品牌未轉成英文: 1857 筆（26%）
+         托斯提酒莊 | Tosti Asti Secco Dry NV 托斯提酒莊 阿斯堤不甜氣泡酒 | 750.0 | None | 860.0/730.0
+         芙立尼酒莊 | Azienda Fuligni Brunello di Montalcino 2011 芙立尼酒莊 蒙塔奇諾  | 750.0 | None | 4050.0/3330.0
+  [可疑] 品牌長度異常: 29 筆（0%）
+         G | Champagne G Richomme Blanc de Blancs Vintage Brut 2012  | 750.0 | None | 2600.0/2420.0
+         Domaine des Miquettes Sai | Domaine des Miquettes Saint Joseph 2018 米蓋特酒莊 聖喬瑟夫紅酒 | 750.0 | None | 1750.0/1440.0
+  [可疑] 沒有圖片: 27 筆（0%）
+         帕堤亞酒莊 | Patriarche Pere et Fils Hospices de Beaune Mazis Chambe | 750.0 | None | 15700.0/14270.0
+         馬斯卡雷洛酒莊 | Giuseppe Mascarello Santo Stefano di Perno Dolcetto d A | 750.0 | None | 1600.0/1320.0
   [可疑] 品牌全大寫: 3 筆（0%）
          TERA | 蔵元林本店 TERA 純米酒 藏元林本店 TERA 純米酒 | 720.0 | 8.0 | 1650.0/1500.0
          T O A D | T O A D 合力酒廠 粉紅琴酒 Eye Candle 香氛蠟燭禮盒 台灣自酒 合力酒廠 粉紅琴酒 Eye  | 700.0 | 37.5 | 1680.0/1300.0
