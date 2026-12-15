@@ -384,3 +384,19 @@ def test_icheers_preorder_price_in_meta():
     <body><h1>克勞杜卡酒莊 布根地紅酒 2014</h1><div>750ml</div><div>總價$</div></body></html>'''
     p = parse_product(html, "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/12874")
     assert p.list_price == 2490.0
+
+
+def test_icheers_wine_only():
+    from crawler.sites import icheers
+    from crawler.clean import clean_all
+    w = "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/12874"
+    assert icheers.is_wine(w)
+    assert icheers.is_wine("https://www.icheers.tw/iCheers/mWine/WineDetail/wine_detail/1")
+    assert not icheers.is_wine("https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/12206")
+    assert not icheers.is_wine("https://www.icheers.tw/iCheers/Sake/WineDetail/wine_detail/3")
+    rows = [{"site": "icheers", "url": w, "name": "紅酒"},
+            {"site": "icheers", "url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/12206", "name": "威士忌"},
+            {"site": "my9", "url": "https://www.my9.com.tw/products/x", "name": "威士忌"}]
+    assert [r["name"] for r in icheers.wine_only(rows)] == ["紅酒", "威士忌"]      # 只動 iCheers
+    kept, _ = clean_all([dict(r, brand="X", list_price=1000) for r in rows])
+    assert not any(r["site"] == "icheers" and "Spirits" in r["url"] for r in kept)
