@@ -149,7 +149,10 @@ def crawl(limit: int | None = None) -> list[Product]:
         try:
             r = s.get(url, timeout=30)
             time.sleep(random.uniform(1.5, 3.0))    # 放慢一點，避免被擋
-            if r.status_code in (404, 500):   # 404 下架；500 是 iCheers 自己那頁壞掉（網站有回應，不算被擋）
+            if r.status_code >= 500:   # 網站有回應、只是那頁出錯：這次跳過，下次再試；不算被擋
+                log.info("iCheers 商品頁暫時出錯（%s），下次再試：%s", r.status_code, url)
+                continue
+            if r.status_code == 404:
                 gone.add(pid)
                 state.setdefault("fetched", {})[pid] = today   # 記下來，網站地圖沒更新前不再重試
                 state.setdefault("dead", {})[pid] = today
