@@ -13,7 +13,7 @@
 | 代號 | 網站 | 抓法 | 狀態 |
 |---|---|---|---|
 | `my9` | [買酒網 MY9](https://www.my9.com.tw/) | Shopify 公開 JSON | 穩定 |
-| `icheers` | [iCheers 愛酒窩](https://www.icheers.tw/) | 網站地圖＋商品頁，每次輪流抓 1000 個 | **自己電腦跑**（網站擋 GitHub） |
+| `icheers` | [iCheers 愛酒窩](https://www.icheers.tw/) | 只抓葡萄酒：葡萄酒網站地圖＋商品頁，每次輪流抓 2500 個 | **自己電腦跑**（網站擋 GitHub） |
 | `chateaux` | [夏朵 Chateaux](https://www.chateaux.com.tw/) | 列表頁每天全部更新價格庫存，商品頁每天輪流 1500 個 | 新增 |
 | `wine0222` | [wine0222](https://www.wine0222.com/) | 品牌頁＋商品頁（價格僅供參考、無庫存） | 新增 |
 | `9city` | [洋酒城 9city](https://www.9city.com.tw/) | 逐一抓商品頁 | **自己電腦跑**（網站擋 GitHub） |

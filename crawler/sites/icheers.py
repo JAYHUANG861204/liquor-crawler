@@ -6,8 +6,10 @@
 
 商品有好幾萬個，所以「每天輪流抓一部分」：
 - 每次最多抓 MAX_PER_RUN 個商品頁（約 1 秒一頁）
-- 優先順序：沒抓過的 → 網站地圖顯示有更新的 → 最久沒抓的；烈酒優先於葡萄酒
+- 優先順序：沒抓過的 → 網站地圖顯示有更新的 → 最久沒抓的
 - 沒輪到的商品沿用上次的資料
+- 只抓葡萄酒（2026/12 使用者要求）：只讀葡萄酒的網站地圖（sitemap_Wine*.xml），
+  網址也要是 iCheers 葡萄酒分類（/iCheers/Wine/WineDetail/…）；烈酒、清酒、啤酒都不抓、不放進網頁
 robots.txt 禁止的內部資料介面（data lookups 等）不使用。
 """
 from __future__ import annotations
@@ -26,13 +28,23 @@ from .. import brands
 
 SITE = "icheers"
 BASE = "https://www.icheers.tw"
-# 葡萄酒優先（2026/12 使用者要求；烈酒、清酒已抓完一輪）
-SITEMAPS = ["sitemap_Wine01.xml", "sitemap_Wine02.xml", "sitemap_Wine03.xml", "sitemap_Spirits01.xml",
-            "sitemap_Sake01.xml"]
+# 只抓葡萄酒（2026/12 使用者要求）
+SITEMAPS = ["sitemap_Wine01.xml", "sitemap_Wine02.xml", "sitemap_Wine03.xml"]
 NOTE = ""   # 給狀態列看的說明（網站地圖共幾個、這次開幾個）
 MAX_PER_RUN = 2500   # 自己電腦跑：約 1.5 秒一頁，2500 頁約 1 小時；全部商品幾天內輪完
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 DETAIL_RE = re.compile(r"/iCheers/m?(Wine|Spirits|Sake|Beer)/WineDetail/wine_detail/(\d+)", re.I)
+
+
+def is_wine(url: str | None) -> bool:
+    """iCheers 自己的分類：網址是 /iCheers/Wine/（或手機版 /iCheers/mWine/）的才是葡萄酒。"""
+    m = DETAIL_RE.search(url or "")
+    return bool(m) and m.group(1).lower() == "wine"
+
+
+def wine_only(products: list[dict]) -> list[dict]:
+    """拿掉 iCheers 的非葡萄酒（舊資料、或還沒更新程式的電腦上傳的）。其他網站不動。"""
+    return [p for p in products if p.get("site") != SITE or is_wine(p.get("url"))]
 
 
 def sitemap_list(s) -> list[str]:
@@ -45,9 +57,8 @@ def sitemap_list(s) -> list[str]:
                 found.append(re.search(r"sitemap_\w+\.xml", loc.text).group(0))
     except Exception as e:  # noqa: BLE001
         log.info("iCheers 讀不到總網站地圖（%s），用內建清單", e)
-    names = list(dict.fromkeys(SITEMAPS + found))
-    # 葡萄酒在前，其次烈酒、清酒
-    return sorted(names, key=lambda n: (0 if "Wine" in n else 1 if "Spirit" in n else 2, n))
+    # 只要葡萄酒的分地圖（烈酒 Spirits、清酒 Sake 等不抓）
+    return sorted(n for n in dict.fromkeys(SITEMAPS + found) if re.match(r"sitemap_Wine", n, re.I))
 
 
 def sitemap_urls(s) -> list[tuple[str, str, str, int]]:
@@ -64,7 +75,7 @@ def sitemap_urls(s) -> list[tuple[str, str, str, int]]:
         for u in root.findall("s:url", NS):
             loc = (u.findtext("s:loc", default="", namespaces=NS) or "").strip()
             m = DETAIL_RE.search(loc)
-            if not m or m.group(2) in seen:
+            if not m or not is_wine(loc) or m.group(2) in seen:
                 continue
             seen.add(m.group(2))
             # 用電腦版網址（m 開頭的是手機版，內容相同）
@@ -80,7 +91,7 @@ DEAD_DAYS = 90   # 下架／沒標價的商品：90 天內不再打開（網站�
 
 def pick(urls, state: dict, limit: int, today: str | None = None) -> list[tuple[str, str]]:
     """決定這次要抓哪些：沒抓過的（網站地圖上最近更新的優先，比較可能還在賣）→ 有更新的 → 最久沒抓的；
-    同等級葡萄酒優先。下架、沒標價的商品跳過。"""
+    下架、沒標價的商品跳過。"""
     from datetime import date as _date, timedelta
     fetched = state.get("fetched", {})
     dead = state.get("dead", {})
@@ -118,7 +129,7 @@ def crawl(limit: int | None = None) -> list[Product]:
     global NOTE
     done = len({u[0] for u in urls} & set(state.get("fetched", {})))
     dead_n = len(state.get("dead", {}))
-    NOTE = f"網站地圖共 {len(urls)} 個商品，這次開 {len(todo)} 個，之前已開過 {done} 個（其中下架或沒標價 {dead_n} 個，不放進網頁）"
+    NOTE = f"只抓葡萄酒；網站地圖共 {len(urls)} 個商品，這次開 {len(todo)} 個，之前已開過 {done} 個（其中下架或沒標價 {dead_n} 個，不放進網頁）"
     fresh: dict[str, Product] = {}
     gone: set[str] = set()
     today = date.today().isoformat()
@@ -165,7 +176,7 @@ def crawl(limit: int | None = None) -> list[Product]:
     out = list(fresh.values())
     for old in previous_products(SITE):
         m = DETAIL_RE.search(old.get("url") or "")
-        if m and m.group(2) in alive and m.group(2) not in fresh:
+        if m and is_wine(old.get("url")) and m.group(2) in alive and m.group(2) not in fresh:
             if not (old.get("list_price") or old.get("promo_price")):    # 以前抓到但沒標價的：拿掉
                 state.setdefault("dead", {}).setdefault(m.group(2), today)
                 continue

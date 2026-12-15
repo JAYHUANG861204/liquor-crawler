@@ -100,6 +100,9 @@ def merge_and_save(ran: list[str], mine_products: list[dict], mine_status: dict,
     from .clean import clean_all
     from .sites import SITES
     latest = _load(run.PRODUCTS_JSON, [])
+    # iCheers 只留葡萄酒：還沒更新程式的電腦若又上傳了烈酒、清酒，這裡也會拿掉
+    from .sites.icheers import wine_only
+    latest = wine_only(latest)
     # 只清理這次自己跑的網站；其他網站沿用 GitHub 上的（可能是較新版程式清理過的，舊版電腦不要去改動它）
     mine_products, _ = clean_all(mine_products)
     st = _load(run.SITES_JSON, {"sites": []})

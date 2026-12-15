@@ -161,12 +161,17 @@ def clean_product(p: dict) -> dict | None:
 
 
 def clean_all(products: list[dict]) -> tuple[list[dict], int]:
+    # iCheers 只留葡萄酒（2026/12 使用者要求）
+    from .sites.icheers import wine_only
+    n0 = len(products)
+    products = wine_only(products)
+    pre_dropped = n0 - len(products)
     # 同一網站同一個品名出現 30 次以上，幾乎一定是抓到網頁標題（例如公司名稱），整批剔除
     from collections import Counter
     rep = Counter((p.get("site"), (p.get("name") or "").strip()) for p in products)
     bad = {k for k, c in rep.items() if c >= 30}
     products = [p for p in products if (p.get("site"), (p.get("name") or "").strip()) not in bad]
-    out, dropped, seen = [], sum(c for k, c in rep.items() if k in bad), set()
+    out, dropped, seen = [], pre_dropped + sum(c for k, c in rep.items() if k in bad), set()
     for p in products:
         c = clean_product(p)
         key = (c["site"], c.get("url") or c["name"]) if c else None
