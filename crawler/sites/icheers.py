@@ -149,8 +149,15 @@ def crawl(limit: int | None = None) -> list[Product]:
         try:
             r = s.get(url, timeout=30)
             time.sleep(random.uniform(1.5, 3.0))    # 放慢一點，避免被擋
-            if r.status_code >= 500:   # 網站有回應、只是那頁出錯：這次跳過，下次再試；不算被擋
-                log.info("iCheers 商品頁暫時出錯（%s），下次再試：%s", r.status_code, url)
+            if r.status_code >= 500:   # 網站有回應、只是那頁出錯（不算被擋）：第一次先跳過，連續 2 次都壞就當買不到
+                err = state.setdefault("err", {})
+                err[pid] = err.get(pid, 0) + 1
+                if err[pid] >= 2:
+                    gone.add(pid)
+                    state.setdefault("fetched", {})[pid] = today
+                    state.setdefault("dead", {})[pid] = today
+                    err.pop(pid, None)
+                log.info("iCheers 商品頁出錯（%s，第 %d 次）：%s", r.status_code, err.get(pid, 2), url)
                 continue
             if r.status_code == 404:
                 gone.add(pid)
@@ -167,6 +174,7 @@ def crawl(limit: int | None = None) -> list[Product]:
         fails = 0
         paused = False
         state.setdefault("fetched", {})[pid] = today
+        state.get("err", {}).pop(pid, None)
         if p and (p.list_price or p.promo_price):
             fresh[pid] = p
             state.setdefault("dead", {}).pop(pid, None)
