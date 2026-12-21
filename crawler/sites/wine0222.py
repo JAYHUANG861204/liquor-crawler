@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import re
+import time
 from urllib.parse import urljoin, unquote
 
 from bs4 import BeautifulSoup
@@ -58,13 +59,28 @@ def _pages(s, first_url: str, max_pages: int = 30):
 def brand_pages(s) -> dict[str, str]:
     """{品牌頁網址: 品牌名稱}。結構：全部 → 酒類分類（products_cata）→ 品牌（products/分類_品牌）。"""
     cats, out = [], {}
-    for url, soup in _pages(s, f"{BASE}products_cata/all/1.htm", 5):
-        for a in soup.find_all("a", href=True):
-            href = urljoin(url, a["href"])
-            if "/products_cata/" in href and "/all/" not in href and not SKIP_CAT.search(unquote(href)):
-                key = re.sub(r"/\d+\.htm$", "/1.htm", href)
-                if key not in cats:
-                    cats.append(key)
+
+    def collect(start, max_pages):
+        for url, soup in _pages(s, start, max_pages):
+            if not soup.find_all("a", href=True):
+                log.warning("wine0222 頁面沒有連結（網站可能暫時異常）%s：%s", url,
+                            clean(soup.get_text(" "))[:150])
+            for a in soup.find_all("a", href=True):
+                href = urljoin(url, a["href"])
+                if "/products_cata/" in href and "/all/" not in href and not SKIP_CAT.search(unquote(href)):
+                    key = re.sub(r"/\d+\.htm$", "/1.htm", href)
+                    if key not in cats:
+                        cats.append(key)
+    # 分類頁 → 抓不到改看首頁選單 → 還是沒有就等 1 分鐘再試一次（2026/12/20 網站暫時異常，一次就放棄了）
+    for attempt in range(2):
+        collect(f"{BASE}products_cata/all/1.htm", 5)
+        if not cats:
+            collect(BASE, 1)
+        if cats:
+            break
+        if attempt == 0:
+            log.warning("wine0222 找不到酒類分類，1 分鐘後再試一次")
+            time.sleep(60)
     log.info("wine0222 找到 %d 個酒類分類", len(cats))
     for cat in cats:
         for url, soup in _pages(s, cat, 30):
