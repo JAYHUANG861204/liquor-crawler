@@ -66757,55 +66757,81 @@
 },
 {
 "site": "9city",
-"brand": "Tamdhu",
-"name": "坦杜 Tamdhu 12年 禮盒",
+"brand": "Kavalan",
+"name": "噶瑪蘭 Kavalan 層豐雪莉3桶 禮盒",
 "volume_ml": 700.0,
-"abv": 43.0,
-"list_price": 1248.0,
-"promo_price": null,
+"abv": 40.0,
+"list_price": 2500.0,
+"promo_price": 2138.0,
 "currency": "TWD",
 "stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611425pic_origin_5c980e428114_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P250909011425"
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012612032pic_origin_64edbd846052_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P261203012032"
 },
 {
 "site": "9city",
-"brand": "The Macallan",
-"name": "麥卡倫 The Macallan 12年 經典雪莉桶 黑盒舊版",
+"brand": "Kavalan",
+"name": "噶瑪蘭 Kavalan 經典獨奏 Vinho葡萄酒桶 原酒 禮盒",
 "volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 2850.0,
-"promo_price": 2447.0,
+"abv": 59.9,
+"list_price": 3700.0,
+"promo_price": 3308.0,
 "currency": "TWD",
 "stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012610916pic_origin_1604f4160060_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P241217010916"
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012612033pic_origin_9c3078352536_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P261203012033"
 },
 {
 "site": "9city",
-"brand": "The Macallan",
-"name": "麥卡倫 The Macallan 12年 經典雪莉桶 咖啡盒舊版",
+"brand": "Meukow VSOP",
+"name": "金豹 Meukow VSOP 玫瑰金",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 4200.0,
-"promo_price": 3859.0,
+"list_price": 1450.0,
+"promo_price": 1398.0,
 "currency": "TWD",
 "stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012612039pic_origin_85345b750302_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P261218012039"
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012612040pic_origin_7e946b556823_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P261222012040"
 },
 {
 "site": "9city",
-"brand": "The Observatory",
-"name": "天文台 The Observatory 20年 單一穀物",
+"brand": "Meukow VSOP",
+"name": "金豹 Meukow VSOP 耀眼金",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 880.0,
-"promo_price": 647.0,
+"list_price": 1450.0,
+"promo_price": 1398.0,
 "currency": "TWD",
 "stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012610148pic_origin_657ab6176268_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product.php?pid_for_show=10148"
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012612041pic_origin_8d7537373004_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P261222012041"
+},
+{
+"site": "9city",
+"brand": "Meukow VSOP",
+"name": "金豹 Meukow VSOP 喜氣紅",
+"volume_ml": 700.0,
+"abv": 40.0,
+"list_price": 1450.0,
+"promo_price": 1398.0,
+"currency": "TWD",
+"stock": null,
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012612042pic_origin_a549e3696086_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P261222012042"
+},
+{
+"site": "9city",
+"brand": "Three Scottish Brothers",
+"name": "三兄弟 Three Scottish Brothers 20年",
+"volume_ml": 700.0,
+"abv": 40.0,
+"list_price": 780.0,
+"promo_price": 687.0,
+"currency": "TWD",
+"stock": null,
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012612043pic_origin_d3a50d750581_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P261222012043"
 },
 {
 "site": "9city",
@@ -67073,7 +67099,7 @@
 "name": "英人 Beefeater 琴酒",
 "volume_ml": 750.0,
 "abv": 40.0,
-"list_price": 1480.0,
+"list_price": 798.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -69105,7 +69131,7 @@
 "name": "坦奎利 Tanqueray 藍袍琴酒",
 "volume_ml": 700.0,
 "abv": 41.3,
-"list_price": 1650.0,
+"list_price": 1950.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -69702,7 +69728,7 @@
 "brand": "Kavalan",
 "name": "噶瑪蘭 Kavalan 經典獨奏 波本桶 原酒",
 "volume_ml": 700.0,
-"abv": 59.4,
+"abv": 59.9,
 "list_price": 3000.0,
 "promo_price": 2788.0,
 "currency": "TWD",
@@ -69715,7 +69741,7 @@
 "brand": "Kavalan",
 "name": "噶瑪蘭 Kavalan 經典獨奏 波特桶 原酒",
 "volume_ml": 700.0,
-"abv": 59.4,
+"abv": 59.9,
 "list_price": 3500.0,
 "promo_price": 3248.0,
 "currency": "TWD",
@@ -69793,7 +69819,7 @@
 "brand": "Kavalan",
 "name": "噶瑪蘭 Kavalan 經典獨奏 Amontillado雪莉桶 原酒",
 "volume_ml": 700.0,
-"abv": 60.0,
+"abv": 59.9,
 "list_price": 8000.0,
 "promo_price": 7440.0,
 "currency": "TWD",
@@ -70168,7 +70194,7 @@
 "brand": "Kavalan",
 "name": "噶瑪蘭 Kavalan 經典獨奏 Oloroso雪莉桶 原酒",
 "volume_ml": 700.0,
-"abv": 58.6,
+"abv": 59.9,
 "list_price": 3500.0,
 "promo_price": 3248.0,
 "currency": "TWD",
@@ -71495,7 +71521,7 @@
 "name": "波摩 Bowmore 15年",
 "volume_ml": 700.0,
 "abv": 43.0,
-"list_price": 13404.0,
+"list_price": 3954.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -71820,7 +71846,7 @@
 "name": "百樂門 Benromach 40年 Oloroso雪莉桶 原酒 2021",
 "volume_ml": 700.0,
 "abv": 57.1,
-"list_price": 1800.0,
+"list_price": 2250.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -72016,7 +72042,7 @@
 "volume_ml": 700.0,
 "abv": 48.8,
 "list_price": 1910.0,
-"promo_price": 1700.0,
+"promo_price": 1657.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/4001269553pic_big_953147.jpg",
@@ -72027,7 +72053,7 @@
 "brand": "Kavalan",
 "name": "噶瑪蘭 Kavalan 經典獨奏 Vinho葡萄酒桶 原酒",
 "volume_ml": 700.0,
-"abv": 59.4,
+"abv": 59.9,
 "list_price": 3500.0,
 "promo_price": 3248.0,
 "currency": "TWD",
@@ -72086,19 +72112,6 @@
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/4001269637pic_origin_04fee1127081_ars_600_600.jpg",
 "url": "https://www.9city.com.tw/product/P230308009637"
-},
-{
-"site": "9city",
-"brand": "蘇格蘭高地",
-"name": "蘇格蘭高地 x 不二馬大叔「我不是胖虎」《虎嘯山林》30年 聯名限定版",
-"volume_ml": 750.0,
-"abv": 43.0,
-"list_price": 28000.0,
-"promo_price": 24997.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/4001269639pic_origin_a6a8f2463057_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P230321009639"
 },
 {
 "site": "9city",
@@ -72314,7 +72327,7 @@
 "name": "格蘭帝 Glen Scotia 25年 非冷凝過濾",
 "volume_ml": 700.0,
 "abv": 48.8,
-"list_price": 2237.0,
+"list_price": 1837.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -72541,6 +72554,19 @@
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610135pic_big_989360.jpg",
 "url": "https://www.9city.com.tw/product/P240104010135"
+},
+{
+"site": "9city",
+"brand": "The Observatory",
+"name": "天文台 The Observatory 20年 單一穀物",
+"volume_ml": 700.0,
+"abv": 40.0,
+"list_price": 880.0,
+"promo_price": 647.0,
+"currency": "TWD",
+"stock": null,
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012610148pic_origin_657ab6176268_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P240104010148"
 },
 {
 "site": "9city",
@@ -72952,7 +72978,7 @@
 "volume_ml": 700.0,
 "abv": 46.0,
 "list_price": 6640.0,
-"promo_price": 4400.0,
+"promo_price": 4337.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610574pic_big_632818.jpg",
@@ -73043,7 +73069,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1600.0,
-"promo_price": 1388.0,
+"promo_price": 1378.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610583pic_big_146394.jpg",
@@ -73160,7 +73186,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 4700.0,
-"promo_price": 3850.0,
+"promo_price": 4000.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610614pic_origin_57da20423510_ars_600_600.jpg",
@@ -73173,7 +73199,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1530.0,
-"promo_price": 1318.0,
+"promo_price": 1358.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610615pic_origin_98a655142516_ars_600_600.jpg",
@@ -73186,7 +73212,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1900.0,
-"promo_price": 1520.0,
+"promo_price": 1600.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610616pic_origin_b974c2691094_ars_600_600.jpg",
@@ -73199,7 +73225,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 5000.0,
-"promo_price": 3738.0,
+"promo_price": 3508.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610618pic_origin_22b150648762_ars_600_600.jpg",
@@ -73212,7 +73238,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1680.0,
-"promo_price": 1288.0,
+"promo_price": 1328.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610619pic_origin_1b39b5292624_ars_600_600.jpg",
@@ -73225,7 +73251,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1380.0,
-"promo_price": 1078.0,
+"promo_price": 1058.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610620pic_origin_363583571318_ars_600_600.jpg",
@@ -73420,7 +73446,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1380.0,
-"promo_price": 1250.0,
+"promo_price": 1258.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610855pic_big_571816.jpg",
@@ -73433,7 +73459,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 2680.0,
-"promo_price": 1918.0,
+"promo_price": 1908.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610856pic_big_682686.jpg",
@@ -73445,7 +73471,7 @@
 "name": "百齡罈 Ballantine's 30年",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1748.0,
+"list_price": 878.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -73472,7 +73498,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 6250.0,
-"promo_price": 5780.0,
+"promo_price": 5500.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610859pic_origin_c70a40856706_ars_600_600.jpg",
@@ -73485,7 +73511,7 @@
 "volume_ml": 1000.0,
 "abv": 40.0,
 "list_price": 1200.0,
-"promo_price": 920.0,
+"promo_price": 928.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610874pic_origin_09f4b6934067_ars_600_600.jpg",
@@ -73511,7 +73537,7 @@
 "volume_ml": 700.0,
 "abv": 41.5,
 "list_price": 2780.0,
-"promo_price": 2188.0,
+"promo_price": 1938.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610880pic_origin_a4f5aa547517_ars_600_600.jpg",
@@ -73589,7 +73615,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 3050.0,
-"promo_price": 2490.0,
+"promo_price": 2498.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610930pic_origin_a0e0b4849838_ars_600_600.jpg",
@@ -73615,7 +73641,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1300.0,
-"promo_price": 1018.0,
+"promo_price": 998.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610940pic_big_506494.jpeg",
@@ -73810,7 +73836,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1000.0,
-"promo_price": 939.0,
+"promo_price": 938.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611011pic_big_834343.jpg",
@@ -73849,7 +73875,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1680.0,
-"promo_price": 1258.0,
+"promo_price": 1208.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611025pic_big_969847.jpg",
@@ -73862,7 +73888,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 2490.0,
-"promo_price": 2138.0,
+"promo_price": 1998.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611026pic_big_838064.jpg",
@@ -73875,7 +73901,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 5640.0,
-"promo_price": 4840.0,
+"promo_price": 4700.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611027pic_big_769645.jpg",
@@ -73888,7 +73914,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 6580.0,
-"promo_price": 5750.0,
+"promo_price": 5700.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611028pic_big_363209.jpg",
@@ -74122,7 +74148,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 1200.0,
-"promo_price": 987.0,
+"promo_price": 957.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611087pic_big_836149.jpg",
@@ -74174,7 +74200,7 @@
 "volume_ml": 1000.0,
 "abv": 40.0,
 "list_price": 850.0,
-"promo_price": 739.0,
+"promo_price": 738.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611165pic_origin_28d3c7210541_ars_600_600.jpg",
@@ -74226,7 +74252,7 @@
 "volume_ml": 750.0,
 "abv": 40.0,
 "list_price": 4470.0,
-"promo_price": 3349.0,
+"promo_price": 3348.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611169pic_origin_43d12d379870_ars_600_600.jpg",
@@ -74362,7 +74388,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 4880.0,
-"promo_price": 4699.0,
+"promo_price": 4687.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611198pic_big_472600.jpg",
@@ -74388,7 +74414,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 1350.0,
-"promo_price": 1089.0,
+"promo_price": 1088.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611201pic_big_902908.jpg",
@@ -74401,7 +74427,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 2100.0,
-"promo_price": 1718.0,
+"promo_price": 1688.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611202pic_big_965272.jpg",
@@ -74413,8 +74439,8 @@
 "name": "格蘭哥尼 Glengoyne 12年 禮盒",
 "volume_ml": 700.0,
 "abv": 43.0,
-"list_price": 6850.0,
-"promo_price": null,
+"list_price": 1500.0,
+"promo_price": 1090.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611204pic_origin_d7e7ab616045_ars_600_600.jpg",
@@ -74440,7 +74466,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 2100.0,
-"promo_price": 1825.0,
+"promo_price": 1635.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611223pic_origin_7fdd57678883_ars_600_600.jpg",
@@ -74453,7 +74479,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 2680.0,
-"promo_price": 2535.0,
+"promo_price": 2205.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611225pic_origin_bf725c201723_ars_600_600.jpg",
@@ -74724,19 +74750,6 @@
 },
 {
 "site": "9city",
-"brand": "Glendronach",
-"name": "格蘭多納 The Glendronach 大師詠選系列 第一樂章 臻選PX",
-"volume_ml": 700.0,
-"abv": 50.8,
-"list_price": 2200.0,
-"promo_price": 1988.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611273pic_origin_6a4a71541766_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P250708011273"
-},
-{
-"site": "9city",
 "brand": "Hennessy",
 "name": "軒尼詩 Hennessy XO 干邑 精裝版",
 "volume_ml": 700.0,
@@ -74815,12 +74828,25 @@
 },
 {
 "site": "9city",
+"brand": "Royal Salute",
+"name": "皇家禮炮 Royal Salute 21年 馬球系列 第七代 巴西里約限定",
+"volume_ml": 700.0,
+"abv": 40.0,
+"list_price": 4900.0,
+"promo_price": 3850.0,
+"currency": "TWD",
+"stock": null,
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611283pic_origin_1f0fd1428662_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P250812011283"
+},
+{
+"site": "9city",
 "brand": "Martell",
 "name": "馬爹利 Martell VSOP 干邑",
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1500.0,
-"promo_price": 1088.0,
+"promo_price": 1178.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611285pic_origin_0e34cf756953_ars_600_600.jpg",
@@ -74884,8 +74910,8 @@
 "name": "格蘭哥尼 Glengoyne 15年 禮盒",
 "volume_ml": 700.0,
 "abv": 43.0,
-"list_price": 998.0,
-"promo_price": null,
+"list_price": 2200.0,
+"promo_price": 1690.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611375pic_origin_9b19c3153183_ars_600_600.jpg",
@@ -74910,7 +74936,7 @@
 "name": "皇家禮炮 Royal Salute 21年 大師調和",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1825.0,
+"list_price": 800.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -74923,7 +74949,7 @@
 "name": "皇家禮炮 Royal Salute 21年 王者之鑽",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1358.0,
+"list_price": 897.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -74962,7 +74988,7 @@
 "name": "皇家禮炮 Royal Salute 24年 干邑桶 亞洲限定版",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 5248.0,
+"list_price": null,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -75015,7 +75041,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 4160.0,
-"promo_price": 2939.0,
+"promo_price": 2938.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611412pic_big_717169.jpg",
@@ -75028,7 +75054,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 6230.0,
-"promo_price": 4439.0,
+"promo_price": 4438.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611413pic_big_921099.jpg",
@@ -75054,7 +75080,7 @@
 "volume_ml": 700.0,
 "abv": 42.8,
 "list_price": 1600.0,
-"promo_price": 1340.0,
+"promo_price": 1260.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611416pic_origin_68cdfa951955_ars_600_600.jpg",
@@ -75085,6 +75111,19 @@
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611423pic_big_232648.jpg",
 "url": "https://www.9city.com.tw/product/P250909011423"
+},
+{
+"site": "9city",
+"brand": "Tamdhu",
+"name": "坦杜 Tamdhu 12年 禮盒",
+"volume_ml": 700.0,
+"abv": 43.0,
+"list_price": 149900.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": null,
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611425pic_origin_5c980e428114_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P250909011425"
 },
 {
 "site": "9city",
@@ -75128,11 +75167,11 @@
 {
 "site": "9city",
 "brand": "Johnnie Walker",
-"name": "約翰走路 Johnnie Walker 黑牌 紅寶石",
+"name": "約翰走路 Johnnie Walker 黑牌 紅寶石 1L",
 "volume_ml": 1000.0,
 "abv": 40.0,
 "list_price": 900.0,
-"promo_price": 859.0,
+"promo_price": 850.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611483pic_origin_bfb41e895402_ars_600_600.jpg",
@@ -75419,7 +75458,7 @@
 "name": "布萊迪 Bruichladdich 初次填充蜜絲佳雪莉單桶 台灣獨享版 #3118",
 "volume_ml": 700.0,
 "abv": 60.8,
-"list_price": 776.0,
+"list_price": 2447.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -75432,7 +75471,7 @@
 "name": "布萊迪 Bruichladdich 初次填充波本單桶 台灣獨享版 #1243",
 "volume_ml": 700.0,
 "abv": 63.2,
-"list_price": 36497.0,
+"list_price": 67994.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -75445,7 +75484,7 @@
 "name": "布萊迪 Bruichladdich 二次填充希哈紅酒單桶 台灣獨享版 #0057",
 "volume_ml": 700.0,
 "abv": 61.7,
-"list_price": 22404.0,
+"list_price": 1678.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -75511,7 +75550,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 1050.0,
-"promo_price": 809.0,
+"promo_price": 808.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611545pic_origin_dd4c86203021_ars_600_600.jpg",
@@ -75520,24 +75559,11 @@
 {
 "site": "9city",
 "brand": "Johnnie Walker",
-"name": "約翰走路 Johnnie Walker 金牌珍藏 禮盒 2026",
-"volume_ml": 750.0,
-"abv": 40.0,
-"list_price": 1200.0,
-"promo_price": 930.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611549pic_origin_c5a805234532_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P251124011549"
-},
-{
-"site": "9city",
-"brand": "Johnnie Walker",
 "name": "約翰走路 Johnnie Walker 黑牌 12年 禮盒 2027",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 2167.0,
-"promo_price": null,
+"list_price": 720.0,
+"promo_price": 660.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611550pic_origin_a4bdb8904727_ars_600_600.jpg",
@@ -75558,19 +75584,6 @@
 },
 {
 "site": "9city",
-"brand": "Hennessy",
-"name": "軒尼詩 Hennessy VSOP 馬年限定版",
-"volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 1680.0,
-"promo_price": 1378.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611559pic_origin_1a499a713737_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P251126011559"
-},
-{
-"site": "9city",
 "brand": "Jura",
 "name": "吉拉 Jura 12年 雪莉桶 禮盒 2026",
 "volume_ml": 700.0,
@@ -75581,71 +75594,6 @@
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611562pic_origin_92a7ce939977_ars_600_600.jpg",
 "url": "https://www.9city.com.tw/product/P251126011562"
-},
-{
-"site": "9city",
-"brand": "Rémy Martin",
-"name": "人頭馬 Rémy Martin VSOP 邑馬當先馬年禮盒",
-"volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 1400.0,
-"promo_price": 1120.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611574pic_origin_dfea0d206392_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P251128011574"
-},
-{
-"site": "9city",
-"brand": "Deanston",
-"name": "汀士頓 Deanston 1785 傳承 禮盒 2026",
-"volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 1010.0,
-"promo_price": 838.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611583pic_origin_bae0d6149032_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P251128011583"
-},
-{
-"site": "9city",
-"brand": "Kavalan",
-"name": "噶瑪蘭 Kavalan 層豐雪莉3桶 威士忌禮盒",
-"volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 2500.0,
-"promo_price": 2138.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611586pic_origin_e4cb4b589163_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P251128011586"
-},
-{
-"site": "9city",
-"brand": "Kavalan",
-"name": "噶瑪蘭 Kavalan 山川首席 波特桶 威士忌禮盒",
-"volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 1700.0,
-"promo_price": 1398.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611587pic_origin_c1cef7949995_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P251128011587"
-},
-{
-"site": "9city",
-"brand": "Kavalan",
-"name": "噶瑪蘭 Kavalan 經典獨奏 Vinho葡萄酒 威士忌原酒禮盒",
-"volume_ml": 700.0,
-"abv": 59.4,
-"list_price": 3700.0,
-"promo_price": 3248.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611588pic_origin_39086f139120_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P251128011588"
 },
 {
 "site": "9city",
@@ -75679,8 +75627,8 @@
 "name": "布萊迪 Bruichladdich 12年 禮盒",
 "volume_ml": 700.0,
 "abv": 46.0,
-"list_price": 987.0,
-"promo_price": null,
+"list_price": 1670.0,
+"promo_price": 1170.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611593pic_origin_96eecb168777_ars_600_600.jpg",
@@ -75693,7 +75641,7 @@
 "volume_ml": 750.0,
 "abv": 40.0,
 "list_price": 5280.0,
-"promo_price": 3740.0,
+"promo_price": 3720.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611595pic_origin_630287530959_ars_600_600.jpg",
@@ -75718,7 +75666,7 @@
 "name": "皇家禮炮 Royal Salute 21年 新奢時尚系列 第四代 王者之冠 限定版",
 "volume_ml": null,
 "abv": 40.0,
-"list_price": 12400.0,
+"list_price": 796.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -75782,7 +75730,7 @@
 "brand": "Kavalan",
 "name": "噶瑪蘭 Kavalan 金車 45週年 紀念限量款",
 "volume_ml": 700.0,
-"abv": 54.0,
+"abv": 40.0,
 "list_price": 25000.0,
 "promo_price": 23400.0,
 "currency": "TWD",
@@ -75797,7 +75745,7 @@
 "volume_ml": 700.0,
 "abv": 46.0,
 "list_price": 1670.0,
-"promo_price": 1448.0,
+"promo_price": 1168.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611618pic_origin_9dd5eb386279_ars_600_600.jpg",
@@ -75835,7 +75783,7 @@
 "name": "布萊迪 Bruichladdich 30年",
 "volume_ml": 700.0,
 "abv": 43.2,
-"list_price": 1556.0,
+"list_price": 3530.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -76225,7 +76173,7 @@
 "name": "格蘭多納 The Glendronach 1992 30年 單桶原酒 #6095",
 "volume_ml": 700.0,
 "abv": 49.7,
-"list_price": 1850.0,
+"list_price": 146004.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -76351,19 +76299,6 @@
 },
 {
 "site": "9city",
-"brand": "Singleton",
-"name": "蘇格登 Singleton 格蘭奧德 12年 甜醺三桶",
-"volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 1200.0,
-"promo_price": 998.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611724pic_origin_8dba1e738024_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P260518011724"
-},
-{
-"site": "9city",
 "brand": "Maison Louis Latour",
 "name": "路易拉圖 Maison Louis Latour 夏隆內丘 蒙塔尼「葛朗石」一級園白酒",
 "volume_ml": 750.0,
@@ -76445,7 +76380,7 @@
 "name": "布納哈本 Bunnahabhain 限量典藏系列二部曲 15年 破浪 An Cuan Garbh No.1",
 "volume_ml": 700.0,
 "abv": 51.6,
-"list_price": 1348.0,
+"list_price": 21997.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -76580,16 +76515,16 @@
 },
 {
 "site": "9city",
-"brand": "Jura",
-"name": "吉拉 Jura 15年 雪莉桶 禮盒 2026",
+"brand": "The Balvenie",
+"name": "百富 The Balvenie 花時心藝 21年 限量設計款",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1600.0,
-"promo_price": 1278.0,
+"list_price": 8600.0,
+"promo_price": 5288.0,
 "currency": "TWD",
 "stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611853pic_origin_ea5b5d727087_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P260715011853"
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611850pic_origin_90a643902768_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P260715011850"
 },
 {
 "site": "9city",
@@ -76597,7 +76532,7 @@
 "name": "百齡罈 Ballantine's 30年 精裝版",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 3349.0,
+"list_price": 28500.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -76650,7 +76585,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 2000.0,
-"promo_price": 1738.0,
+"promo_price": 1698.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611861pic_origin_d30b8b981808_ars_600_600.jpg",
@@ -76658,11 +76593,24 @@
 },
 {
 "site": "9city",
+"brand": "Glendronach",
+"name": "格蘭多納 The Glendronach 14年 200週年 Boynsmill莊園 限定版",
+"volume_ml": 700.0,
+"abv": 46.8,
+"list_price": 2380.0,
+"promo_price": 2185.0,
+"currency": "TWD",
+"stock": null,
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611869pic_origin_aea683832163_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P260724011869"
+},
+{
+"site": "9city",
 "brand": "The Glenlivet",
 "name": "格蘭利威 Glenlivet 12年 普羅旺斯限定版",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1647.0,
+"list_price": 3655.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -76676,7 +76624,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 2250.0,
-"promo_price": 1860.0,
+"promo_price": 1850.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611871pic_origin_7dff86146714_ars_600_600.jpg",
@@ -76882,7 +76830,7 @@
 "brand": "Kavalan",
 "name": "噶瑪蘭 Kavalan 經典獨奏 Manzanilla雪莉桶 原酒",
 "volume_ml": 700.0,
-"abv": 59.4,
+"abv": 59.9,
 "list_price": 8000.0,
 "promo_price": 7440.0,
 "currency": "TWD",
@@ -77273,7 +77221,7 @@
 "name": "山崎 Yamazaki 西班牙橡木 續蘊桶藏",
 "volume_ml": 700.0,
 "abv": 48.0,
-"list_price": 189999.0,
+"list_price": 1080.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -77303,7 +77251,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1580.0,
-"promo_price": 1285.0,
+"promo_price": 1258.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611956pic_origin_81b57a987478_ars_600_600.jpg",
@@ -77368,7 +77316,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 2690.0,
-"promo_price": 2450.0,
+"promo_price": 2350.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611963pic_origin_2e0b71_ars_600_600.jpg",
@@ -77381,7 +77329,7 @@
 "volume_ml": 700.0,
 "abv": 50.8,
 "list_price": 3680.0,
-"promo_price": 3580.0,
+"promo_price": 3380.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611964pic_origin_797985_ars_600_600.jpg",
@@ -77496,16 +77444,13 @@
 "brand": "Kavalan",
 "name": "噶瑪蘭 Kavalan 經典獨奏 Fino雪莉桶原酒（崔始源聯名特選版）",
 "volume_ml": 700.0,
-"abv": null,
+"abv": 59.9,
 "list_price": 6600.0,
 "promo_price": 6280.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611975pic_origin_9c0512300108_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P261116011975",
-"extra": {
-"no_abv": 1
-}
+"url": "https://www.9city.com.tw/product/P261116011975"
 },
 {
 "site": "9city",
@@ -77552,8 +77497,8 @@
 "name": "格蘭菲迪 Glenfiddich 15年 過年禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1448.0,
-"promo_price": null,
+"list_price": 1450.0,
+"promo_price": 1148.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611984pic_origin_16e383473513_ars_600_600.jpg",
@@ -77565,8 +77510,8 @@
 "name": "格蘭菲迪 Glenfiddich 18年 過年禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 688.0,
-"promo_price": null,
+"list_price": 2980.0,
+"promo_price": 1837.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611985pic_origin_41443e761463_ars_600_600.jpg",
@@ -77578,8 +77523,8 @@
 "name": "百富 The Balvenie 花時心藝 12年 禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 926.0,
-"promo_price": null,
+"list_price": 1680.0,
+"promo_price": 1375.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611987pic_origin_70ed9a313956_ars_600_600.jpg",
@@ -77591,8 +77536,8 @@
 "name": "百富 The Balvenie 花時心藝 14年 禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 4647.0,
-"promo_price": null,
+"list_price": 2180.0,
+"promo_price": 1855.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611988pic_origin_3ab0ff415920_ars_600_600.jpg",
@@ -77604,8 +77549,8 @@
 "name": "約翰走路 Johnnie Walker 藍牌晶湛 羊年限定版",
 "volume_ml": 750.0,
 "abv": 40.0,
-"list_price": 2647.0,
-"promo_price": null,
+"list_price": 5800.0,
+"promo_price": 5280.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611989pic_origin_ac1304973977_ars_600_600.jpg",
@@ -77617,8 +77562,8 @@
 "name": "約翰走路 Johnnie Walker 金牌珍藏 禮盒 2027",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1250.0,
-"promo_price": null,
+"list_price": 1200.0,
+"promo_price": 950.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611990pic_origin_a1dd0f169541_ars_600_600.jpg",
@@ -77630,8 +77575,8 @@
 "name": "蘇格登 Singleton 格蘭奧德 16年 深焙 新春禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 5477.0,
-"promo_price": null,
+"list_price": 2450.0,
+"promo_price": 1880.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611991pic_origin_b7739d218663_ars_600_600.jpg",
@@ -77643,8 +77588,8 @@
 "name": "皇家禮炮 Royal Salute 21年 獅來運轉 年節限定版",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1860.0,
-"promo_price": null,
+"list_price": 3000.0,
+"promo_price": 2447.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611994pic_origin_9f79e5994568_ars_600_600.jpg",
@@ -77656,8 +77601,8 @@
 "name": "慕赫 Mortlach 12年 新春限定版 2027",
 "volume_ml": 700.0,
 "abv": 40.4,
-"list_price": 4848.0,
-"promo_price": null,
+"list_price": 1650.0,
+"promo_price": 1308.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611995pic_origin_dd7b09322557_ars_600_600.jpg",
@@ -77669,8 +77614,8 @@
 "name": "慕赫 Mortlach 16年 新春限定版 2027",
 "volume_ml": 700.0,
 "abv": 43.4,
-"list_price": 1598.0,
-"promo_price": null,
+"list_price": 3050.0,
+"promo_price": 2198.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611997pic_origin_1032bc179568_ars_600_600.jpg",
@@ -77682,8 +77627,8 @@
 "name": "馬爹利 Martell VSOP 羊年限定款",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 5780.0,
-"promo_price": null,
+"list_price": 1580.0,
+"promo_price": 1198.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611998pic_origin_3b557f441358_ars_600_600.jpg",
@@ -77695,7 +77640,7 @@
 "name": "布萊迪 Bruichladdich 13年 波本單桶 #1501",
 "volume_ml": 700.0,
 "abv": 58.4,
-"list_price": 1556.0,
+"list_price": 1677.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -77708,7 +77653,7 @@
 "name": "布萊迪 Bruichladdich 13年 蒙巴季亞克單桶 #4115",
 "volume_ml": 700.0,
 "abv": 64.3,
-"list_price": 5947.0,
+"list_price": 1547.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -77721,7 +77666,7 @@
 "name": "布萊迪 Bruichladdich 15年 希哈單桶 #0296",
 "volume_ml": 700.0,
 "abv": 62.1,
-"list_price": 49397.0,
+"list_price": 1637.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -77747,8 +77692,8 @@
 "name": "軒尼詩 Hennessy VSOP 羊年春節限定版",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 128000.0,
-"promo_price": null,
+"list_price": 1788.0,
+"promo_price": 1665.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612004pic_origin_bd7b74954116_ars_600_600.jpg",
@@ -77760,8 +77705,8 @@
 "name": "軒尼詩 Hennessy XO 羊年春節限定版",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1318.0,
-"promo_price": null,
+"list_price": 6800.0,
+"promo_price": 5695.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612005pic_origin_71957e243799_ars_600_600.jpg",
@@ -77773,8 +77718,8 @@
 "name": "軒尼詩 Hennessy 百樂廷 羊年春節限定版",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 3738.0,
-"promo_price": null,
+"list_price": 49800.0,
+"promo_price": 46800.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612006pic_origin_904fa7944335_ars_600_600.jpg",
@@ -77786,7 +77731,7 @@
 "name": "凱歌 Veuve Clicquot x Yinka Ilori 粉紅香檳 陽光圖騰 隨行保冷瓶",
 "volume_ml": 750.0,
 "abv": 13.0,
-"list_price": 6495.0,
+"list_price": 2850.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -77799,7 +77744,7 @@
 "name": "凱歌 Veuve Clicquot x Yinka Ilori 皇牌香檳 陽光圖騰 隨行香檳桶",
 "volume_ml": 750.0,
 "abv": 12.0,
-"list_price": 9800.0,
+"list_price": 2180.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -77812,8 +77757,8 @@
 "name": "吉拉 Jura 12年 雪莉桶 島嶼之光 禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 2167.0,
-"promo_price": null,
+"list_price": 1000.0,
+"promo_price": 958.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612011pic_origin_18acf6275179_ars_600_600.jpg",
@@ -77825,8 +77770,8 @@
 "name": "吉拉 Jura 15年 雪莉桶 島嶼之光 禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 4497.0,
-"promo_price": null,
+"list_price": 1600.0,
+"promo_price": 1398.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612012pic_origin_ae0156412094_ars_600_600.jpg",
@@ -77838,8 +77783,8 @@
 "name": "大摩 The Dalmore 18年 新春精裝版 2027",
 "volume_ml": 700.0,
 "abv": 43.0,
-"list_price": 2256.0,
-"promo_price": null,
+"list_price": 8860.0,
+"promo_price": 6570.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612013pic_origin_1fbf3e740061_ars_600_600.jpg",
@@ -77851,8 +77796,8 @@
 "name": "大摩 The Dalmore 亞歷山大 新春精裝版 2027",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1968.0,
-"promo_price": null,
+"list_price": 6950.0,
+"promo_price": 4848.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612014pic_origin_045adb965443_ars_600_600.jpg",
@@ -77864,8 +77809,8 @@
 "name": "格蘭多納 The Glendronach 12年 焰羊花序 槽盒",
 "volume_ml": 700.0,
 "abv": 43.0,
-"list_price": 877.0,
-"promo_price": null,
+"list_price": 1580.0,
+"promo_price": 1148.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612016pic_origin_cd92c6299582_ars_600_600.jpg",
@@ -77877,8 +77822,8 @@
 "name": "格蘭多納 The Glendronach 15年 焰羊花序 槽盒",
 "volume_ml": 700.0,
 "abv": 46.0,
-"list_price": 38497.0,
-"promo_price": null,
+"list_price": 2345.0,
+"promo_price": 1758.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612017pic_origin_69e816176383_ars_600_600.jpg",
@@ -77890,8 +77835,8 @@
 "name": "汀士頓 Deanston 1785 傳承 禮盒 2027",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 3740.0,
-"promo_price": null,
+"list_price": 1010.0,
+"promo_price": 838.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612020pic_origin_00c187588145_ars_600_600.jpg",
@@ -77903,8 +77848,8 @@
 "name": "汀士頓 Deanston 12年 禮盒 2027",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1386.0,
-"promo_price": null,
+"list_price": 1280.0,
+"promo_price": 998.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612021pic_origin_599f60978616_ars_600_600.jpg",
@@ -77916,8 +77861,8 @@
 "name": "詩貝 Spey 雪莉總裁 金色藝境 禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 31804.0,
-"promo_price": null,
+"list_price": 1180.0,
+"promo_price": 1098.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612023pic_origin_d846fe330854_ars_600_600.jpg",
@@ -77929,8 +77874,8 @@
 "name": "詩貝 Spey 12年 緋紅藝境 禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1226.0,
-"promo_price": null,
+"list_price": 1380.0,
+"promo_price": 1288.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612024pic_origin_467b66916417_ars_600_600.jpg",
@@ -77942,8 +77887,8 @@
 "name": "人頭馬 Rémy Martin 1738 喜羊羊節慶限定禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 198000.0,
-"promo_price": null,
+"list_price": 1700.0,
+"promo_price": 1360.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612026pic_origin_0f8537811687_ars_600_600.jpg",
@@ -77955,8 +77900,8 @@
 "name": "人頭馬 Rémy Martin VSOP 喜羊羊節慶限定禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": null,
-"promo_price": null,
+"list_price": 1400.0,
+"promo_price": 1090.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612027pic_origin_d38d0b237186_ars_600_600.jpg",
@@ -77968,8 +77913,8 @@
 "name": "人頭馬 Rémy Martin XO 喜羊羊節慶限定禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 3850.0,
-"promo_price": null,
+"list_price": 5200.0,
+"promo_price": 3590.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612028pic_origin_e2d17b517041_ars_600_600.jpg",
@@ -77977,25 +77922,12 @@
 },
 {
 "site": "9city",
-"brand": "Rémy Martin",
-"name": "人頭馬 Rémy Martin 1738 金蛇年新春禮盒",
-"volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 1700.0,
-"promo_price": 1340.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012612031pic_origin_0b5cb6759278_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P261202012031"
-},
-{
-"site": "9city",
 "brand": "Glen Grant",
 "name": "格蘭冠 Glen Grant 12年 禮盒",
 "volume_ml": 700.0,
 "abv": 43.0,
-"list_price": 998.0,
-"promo_price": null,
+"list_price": 1200.0,
+"promo_price": 1058.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612035pic_origin_051d56800488_ars_600_600.jpg",
@@ -78007,8 +77939,8 @@
 "name": "格蘭菲迪 Glenfiddich 21年",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 3859.0,
-"promo_price": null,
+"list_price": 5775.0,
+"promo_price": 3998.0,
 "currency": "TWD",
 "stock": "缺貨",
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612036pic_origin_a1517e884262_ars_600_600.jpg",
@@ -78020,8 +77952,8 @@
 "name": "格蘭傑 Glenmorangie 13年 台灣限定版 禮盒",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1828.0,
-"promo_price": null,
+"list_price": 1480.0,
+"promo_price": 1279.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612037pic_origin_8006ee202711_ars_600_600.jpg",
@@ -78034,7 +77966,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 950.0,
-"promo_price": 849.0,
+"promo_price": 848.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612038pic_big_320150.jpg",
@@ -79177,7 +79109,7 @@
 "name": "羅伯蒙岱維 Robert Mondavi 精選系列 卡本內蘇維濃 紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 615.0,
+"list_price": 800.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -79335,7 +79267,7 @@
 "name": "貝爾酒莊 Château Bel-Air 士族名莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": 13.5,
-"list_price": 1560.0,
+"list_price": 1160.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -79348,7 +79280,7 @@
 "name": "麥卡倫 The Macallan 25年 雪莉桶",
 "volume_ml": 700.0,
 "abv": 43.0,
-"list_price": 690.0,
+"list_price": 1930.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -80238,7 +80170,7 @@
 "name": "杜卡斯堡 Château Grand-Puy Ducasse 二軍 五級酒莊 序幕 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": 13.0,
-"list_price": 850.0,
+"list_price": 1088.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -80251,7 +80183,7 @@
 "name": "拉格蘭其堡 Château Lagrange 副牌 三級酒莊 Pagus de Lagrange 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1290.0,
+"list_price": 2250.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -80280,7 +80212,7 @@
 "name": "康特美酒莊 Château Cantemerle 二軍 五級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": 13.0,
-"list_price": 1530.0,
+"list_price": 528.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -80507,7 +80439,7 @@
 "name": "香檳王 Dom Pérignon 2009",
 "volume_ml": 750.0,
 "abv": 12.5,
-"list_price": 12700.0,
+"list_price": 9800.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -81182,7 +81114,7 @@
 "name": "布聶夫堡 Chateau Bourgneuf 法國 波美侯 紅葡萄酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 4208.0,
+"list_price": 3480.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -81873,7 +81805,7 @@
 "name": "奔富 Penfolds BIN389 卡貝納施赫 紅酒",
 "volume_ml": 750.0,
 "abv": 53.0,
-"list_price": 1177.0,
+"list_price": 1057.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82009,7 +81941,7 @@
 "name": "香檳王 Dom Pérignon 2008",
 "volume_ml": 750.0,
 "abv": 12.5,
-"list_price": 6495.0,
+"list_price": 1850.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82074,7 +82006,7 @@
 "name": "飛龍堡 Château Phélan Ségur 二軍 特等士族名莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": 13.0,
-"list_price": 3680.0,
+"list_price": 827.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82087,7 +82019,7 @@
 "name": "高斯愛士圖堡 Château Cos d'Estournel 二級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 2260.0,
+"list_price": 980.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82116,7 +82048,7 @@
 "name": "拉斯卡司堡 Château Léoville-Las Cases 二軍 二級酒莊 小獅堡",
 "volume_ml": 750.0,
 "abv": 13.5,
-"list_price": 960.0,
+"list_price": 1727.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82129,7 +82061,7 @@
 "name": "碧尚女爵酒莊 Château Pichon Longueville Comtesse de Lalande 二軍 二級酒莊 女爵精釀 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 438.0,
+"list_price": 1735.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82145,7 +82077,7 @@
 "name": "霍桑賈西堡 Château Rauzan-Gassies 副牌 二級酒莊 榆樹 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1645.0,
+"list_price": 410.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82161,7 +82093,7 @@
 "name": "馬樂斯可堡 Château Malescot Saint-Exupéry 三級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 2330.0,
+"list_price": 1600.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82177,7 +82109,7 @@
 "name": "G & C Lurton 菲麗莊園 Château Ferrière 三級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1180.0,
+"list_price": 1260.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82206,7 +82138,7 @@
 "name": "浪琴貝奇堡 Château Lynch-Bages 二軍 五級酒莊 回響 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1990.0,
+"list_price": 970.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82261,7 +82193,7 @@
 "name": "蘿絲佩芮堡 Château La Rose Perrière 路司卡-聖愛美濃 紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 2500.0,
+"list_price": 2260.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82472,7 +82404,7 @@
 "name": "索榭朵瑪雷堡 Château Sociando-Mallet 二軍 特等士族名莊「少女」波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1650.0,
+"list_price": 1450.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82666,7 +82598,7 @@
 "name": "香檳王 Dom Pérignon 2010",
 "volume_ml": 750.0,
 "abv": 12.5,
-"list_price": 1850.0,
+"list_price": 9250.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -82958,7 +82890,7 @@
 "name": "麥卡倫 The Macallan 30年 雙桶",
 "volume_ml": 700.0,
 "abv": 43.0,
-"list_price": 897.0,
+"list_price": 5454.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -83166,7 +83098,7 @@
 "name": "西倫堡 Château SIRAN 特等士族名莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1360.0,
+"list_price": 1307.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -83393,7 +83325,7 @@
 "name": "百德詩歌堡 Château Pédesclaux 二軍 五級酒莊 百德詩歌之花 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 410.0,
+"list_price": 1518.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -83438,7 +83370,7 @@
 "name": "蒙特蘿絲堡 Château Montrose 二軍 二級酒莊 女士 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1088.0,
+"list_price": 1670.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -83688,7 +83620,7 @@
 "name": "愛慕莊園 Château Amour 士族名莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": 13.5,
-"list_price": 2250.0,
+"list_price": 1645.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -83853,6 +83785,19 @@
 },
 {
 "site": "9city",
+"brand": "蘇格蘭高地",
+"name": "蘇格蘭高地 x 不二馬大叔「我不是胖虎」《虎嘯山林》30年 聯名限定版",
+"volume_ml": 750.0,
+"abv": 43.0,
+"list_price": 28000.0,
+"promo_price": 24997.0,
+"currency": "TWD",
+"stock": null,
+"image": "https://fs1.shop123.com.tw/400126/upload/product/4001269639pic_origin_a6a8f2463057_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P230321009639"
+},
+{
+"site": "9city",
 "brand": "The Dalmore",
 "name": "大摩 The Dalmore 四重奏 1L 平裝版",
 "volume_ml": 1000.0,
@@ -83896,7 +83841,7 @@
 "name": "格蘭菲迪 Glenfiddich 40年",
 "volume_ml": 700.0,
 "abv": 48.0,
-"list_price": 1226.0,
+"list_price": 2447.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -83951,7 +83896,7 @@
 "name": "麥卡倫 The Macallan 30年 雪莉桶",
 "volume_ml": 700.0,
 "abv": 43.0,
-"list_price": 1578.0,
+"list_price": 9800.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -83978,7 +83923,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1350.0,
-"promo_price": 1288.0,
+"promo_price": 1258.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/4001269949pic_origin_e4cf90669463_ars_600_600.jpg",
@@ -84379,7 +84324,7 @@
 "name": "皇家禮炮 Royal Salute 21年 馬球系列 第六代 邁阿密限定",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 656.0,
+"list_price": 897.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -84460,7 +84405,7 @@
 "name": "第一號樂章 Opus One 紅酒 2019",
 "volume_ml": 750.0,
 "abv": 13.5,
-"list_price": 390.0,
+"list_price": 540.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -84565,7 +84510,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1600.0,
-"promo_price": 1299.0,
+"promo_price": 1298.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610483pic_big_882292.jpg",
@@ -84668,7 +84613,7 @@
 "name": "大摩 The Dalmore 築光大師系列 No.3 17年 2025限定版",
 "volume_ml": 700.0,
 "abv": 49.2,
-"list_price": 3447.0,
+"list_price": 586.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -84720,7 +84665,7 @@
 "name": "拉格蘭其堡 Château Lagrange 二軍 三級酒莊 Les Fiefs de Lagrange 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1670.0,
+"list_price": 1405.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -84788,7 +84733,7 @@
 "name": "貝雪維爾堡 Château Beychevelle 二軍 四級酒莊 大船 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1970.0,
+"list_price": 1860.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -84804,7 +84749,7 @@
 "name": "麗仙堡 Château Prieuré-Lichine 二軍 四級酒莊 信心 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1405.0,
+"list_price": 1645.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -84820,7 +84765,7 @@
 "name": "歌碧堡 Château Croizet-Bages 二軍 五級酒莊 Alias Croizet-Bages 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 900.0,
+"list_price": 980.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -85116,7 +85061,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 2120.0,
-"promo_price": 1800.0,
+"promo_price": 1808.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610866pic_big_851299.jpg",
@@ -85129,7 +85074,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 4500.0,
-"promo_price": 2677.0,
+"promo_price": 2597.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610867pic_big_976802.jpg",
@@ -85142,7 +85087,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 8600.0,
-"promo_price": 5248.0,
+"promo_price": 5208.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610868pic_big_764963.jpg",
@@ -85155,7 +85100,7 @@
 "volume_ml": 700.0,
 "abv": 48.7,
 "list_price": 6800.0,
-"promo_price": 5477.0,
+"promo_price": 5007.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610869pic_big_691951.jpg",
@@ -85207,7 +85152,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 2100.0,
-"promo_price": 1828.0,
+"promo_price": 1758.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610873pic_big_574345.jpg",
@@ -85272,7 +85217,7 @@
 "volume_ml": 700.0,
 "abv": 43.4,
 "list_price": 3000.0,
-"promo_price": 2198.0,
+"promo_price": 2168.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610886pic_origin_034e17794452_ars_600_600.jpg",
@@ -85311,11 +85256,24 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 1000.0,
-"promo_price": 709.0,
+"promo_price": 708.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610898pic_big_726652.jpg",
 "url": "https://www.9city.com.tw/product/P241214010898"
+},
+{
+"site": "9city",
+"brand": "The Macallan",
+"name": "麥卡倫 The Macallan 12年 經典雪莉桶 黑盒舊版",
+"volume_ml": 700.0,
+"abv": 40.0,
+"list_price": 2850.0,
+"promo_price": 2447.0,
+"currency": "TWD",
+"stock": null,
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012610916pic_origin_1604f4160060_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P241217010916"
 },
 {
 "site": "9city",
@@ -85389,7 +85347,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 3050.0,
-"promo_price": 2490.0,
+"promo_price": 2498.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610931pic_big_698528.jpg",
@@ -85402,7 +85360,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 2000.0,
-"promo_price": 1738.0,
+"promo_price": 1698.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012610932pic_big_612931.jpg",
@@ -85492,7 +85450,7 @@
 "name": "皇家柏克萊 Royal Brackla 21年",
 "volume_ml": 700.0,
 "abv": 46.0,
-"list_price": 6570.0,
+"list_price": 1358.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -85599,7 +85557,7 @@
 "name": "康田布朗堡 Château Cantenac Brown 二軍 三級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": 13.5,
-"list_price": 1670.0,
+"list_price": 2330.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -86035,7 +85993,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 1550.0,
-"promo_price": 1159.0,
+"promo_price": 1160.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611020pic_big_574617.jpg",
@@ -86165,7 +86123,7 @@
 "volume_ml": 700.0,
 "abv": 46.0,
 "list_price": 1980.0,
-"promo_price": 1748.0,
+"promo_price": 1708.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611053pic_origin_2d813f454458_ars_600_600.jpg",
@@ -86385,7 +86343,7 @@
 "name": "凱隆世家 Château Calon Ségur 二軍 三級酒莊 凱隆伯爵 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1250.0,
+"list_price": 970.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -86401,7 +86359,7 @@
 "name": "凱隆世家 Château Calon Ségur 三軍 三級酒莊「C」波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1167.0,
+"list_price": 2650.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -86430,7 +86388,7 @@
 "name": "迪森堡 Château d'Issan 二軍 三級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": 13.0,
-"list_price": 2325.0,
+"list_price": 1230.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -86592,7 +86550,7 @@
 "name": "皇家禮炮 Royal Salute 21年 大師調和 平裝版",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1250.0,
+"list_price": 3670.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -86632,7 +86590,7 @@
 "volume_ml": 700.0,
 "abv": 40.0,
 "list_price": 2880.0,
-"promo_price": 2228.0,
+"promo_price": 2258.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611188pic_origin_58114b622797_ars_600_600.jpg",
@@ -86774,7 +86732,7 @@
 "name": "寶嘉龍酒莊 Château Ducru-Beaucaillou 副牌 二級酒莊 拉瓏波里堡 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1307.0,
+"list_price": 1180.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -86855,8 +86813,8 @@
 "name": "詩貝 Spey 雪莉總裁",
 "volume_ml": 700.0,
 "abv": 40.0,
-"list_price": 1050.0,
-"promo_price": 998.0,
+"list_price": 1150.0,
+"promo_price": 1058.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611235pic_origin_c457b0540190_ars_600_600.jpg",
@@ -87007,16 +86965,16 @@
 },
 {
 "site": "9city",
-"brand": "Royal Salute",
-"name": "皇家禮炮 Royal Salute 21年 馬球系列 第七代 巴西里約限定",
+"brand": "Glendronach",
+"name": "格蘭多納 The Glendronach 大師詠選系列 第一樂章 臻選PX",
 "volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 4900.0,
-"promo_price": 3850.0,
+"abv": 50.8,
+"list_price": 2200.0,
+"promo_price": 1988.0,
 "currency": "TWD",
 "stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611283pic_origin_1f0fd1428662_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P250812011283"
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611273pic_origin_6a4a71541766_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P250708011273"
 },
 {
 "site": "9city",
@@ -87077,7 +87035,7 @@
 "volume_ml": 700.0,
 "abv": 46.0,
 "list_price": 3050.0,
-"promo_price": 2150.0,
+"promo_price": 1990.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611426pic_big_179174.jpg",
@@ -87344,25 +87302,12 @@
 "name": "百富 The Balvenie 故事系列 窖藏奇遇 12年 蒙地亞甜酒桶",
 "volume_ml": 700.0,
 "abv": 47.3,
-"list_price": 7644.0,
+"list_price": 2250.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611546pic_origin_e7e6e1159443_ars_600_600.jpg",
 "url": "https://www.9city.com.tw/product/P251117011546"
-},
-{
-"site": "9city",
-"brand": "Mortlach",
-"name": "慕赫 Mortlach 12年 限量臻藏版 2026",
-"volume_ml": 700.0,
-"abv": 40.4,
-"list_price": 1650.0,
-"promo_price": 1280.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611552pic_origin_361759943955_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P251125011552"
 },
 {
 "site": "9city",
@@ -87909,7 +87854,7 @@
 "name": "杜卡斯堡 Château Grand-Puy Ducasse 五級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": 13.0,
-"list_price": 980.0,
+"list_price": 768.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -87922,7 +87867,7 @@
 "name": "迪森堡 Château d'Issan 三級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": 13.2,
-"list_price": 2400.0,
+"list_price": 900.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -87964,7 +87909,7 @@
 "name": "拉寇斯堡 Château Grand-Puy-Lacoste 五級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": null,
+"list_price": 1250.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88099,11 +88044,24 @@
 },
 {
 "site": "9city",
+"brand": "Singleton",
+"name": "蘇格登 Singleton 格蘭奧德 12年 甜醺三桶",
+"volume_ml": 700.0,
+"abv": 40.0,
+"list_price": 1200.0,
+"promo_price": 998.0,
+"currency": "TWD",
+"stock": null,
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611724pic_origin_8dba1e738024_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P260518011724"
+},
+{
+"site": "9city",
 "brand": "Château Léoville-Las Cases",
 "name": "拉斯卡司堡 Château Léoville-Las Cases 二級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 960.0,
+"list_price": 1450.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88119,7 +88077,7 @@
 "name": "帕瑪堡 Château Palmer 三級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 3298.0,
+"list_price": 1250.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88135,7 +88093,7 @@
 "name": "卡門歐布里昂堡 Château Les Carmes Haut-Brion 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1670.0,
+"list_price": 1760.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88151,7 +88109,7 @@
 "name": "卡門歐布里昂堡 Château Les Carmes Haut-Brion 卡門歐比隆二軍「C」波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 2170.0,
+"list_price": 947.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88167,7 +88125,7 @@
 "name": "修道院歐布里昂堡 Château La Mission Haut-Brion 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 980.0,
+"list_price": 1307.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88196,7 +88154,7 @@
 "name": "錫沙克酒堡 Château Cissac 特等士族名莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 3598.0,
+"list_price": 1560.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88228,7 +88186,7 @@
 "name": "錫沙克酒堡 Château Cissac 二軍 特等士族名莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1450.0,
+"list_price": 3390.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88270,7 +88228,7 @@
 "name": "歐布里昂堡 Château Haut-Brion 一級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 547.0,
+"list_price": 1390.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88286,7 +88244,7 @@
 "name": "歐布里昂堡 Château Haut-Brion 克拉倫斯二軍 一級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1750.0,
+"list_price": 1450.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88302,7 +88260,7 @@
 "name": "巴漢康特堡 Château Brane-Cantenac 二級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 3798.0,
+"list_price": 1230.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88344,7 +88302,7 @@
 "name": "寶嘉龍酒莊 Château Ducru-Beaucaillou 二級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1167.0,
+"list_price": 827.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88373,7 +88331,7 @@
 "name": "寬諾園 Château Quinault L'Enclos 特級園 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1375.0,
+"list_price": 2240.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88415,7 +88373,7 @@
 "name": "富帖園 Clos Fourtet 一等特B級 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1040.0,
+"list_price": null,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88457,7 +88415,7 @@
 "name": "史密歐拉菲堡 Château Smith Haut Lafitte 一等特級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1130.0,
+"list_price": 1058.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88486,7 +88444,7 @@
 "name": "克雷米雍堡 Château Clerc Milon 雙人舞二軍 五級酒莊 牧羊女 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1990.0,
+"list_price": 1450.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88515,7 +88473,7 @@
 "name": "百德詩歌堡 Château Pédesclaux 五級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1450.0,
+"list_price": 1760.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88531,7 +88489,7 @@
 "name": "龐得卡內堡 Château Pontet-Canet 五級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1650.0,
+"list_price": 1530.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88573,7 +88531,7 @@
 "name": "凱隆世家 Château Calon Ségur 三級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 900.0,
+"list_price": 2980.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88602,7 +88560,7 @@
 "name": "蒙特蘿絲堡 Château Montrose 二級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1490.0,
+"list_price": 1990.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88618,7 +88576,7 @@
 "name": "碧尚男爵酒莊 Château Pichon Baron 二級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 3598.0,
+"list_price": 1645.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88634,7 +88592,7 @@
 "name": "碧尚女爵酒莊 Château Pichon Longueville Comtesse de Lalande 二級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1100.0,
+"list_price": 2500.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88650,7 +88608,7 @@
 "name": "霍桑喜格堡 Château Rauzan-Ségla 二級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 2260.0,
+"list_price": 2130.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88666,7 +88624,7 @@
 "name": "霍桑賈西堡 Château Rauzan-Gassies 二級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1250.0,
+"list_price": 1260.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88695,7 +88653,7 @@
 "name": "幾斯庫堡 Château Giscours 三級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 538.0,
+"list_price": 2260.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88711,7 +88669,7 @@
 "name": "幾斯庫堡 Château Giscours 二軍 三級酒莊 美人魚 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1877.0,
+"list_price": 1238.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88753,7 +88711,7 @@
 "name": "貝雪維爾堡 Château Beychevelle 四級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 3150.0,
+"list_price": 2100.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88769,7 +88727,7 @@
 "name": "DBR Lafite 杜哈米濃堡 Château Duhart-Milon 四級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 2578.0,
+"list_price": 2330.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88785,7 +88743,7 @@
 "name": "BM 拉圖卡內酒莊 Château La Tour Carnet 四級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 980.0,
+"list_price": 1530.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88801,7 +88759,7 @@
 "name": "德達侯爵莊園 Château Marquis de Terme 四級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 2450.0,
+"list_price": 1577.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88817,7 +88775,7 @@
 "name": "塔波堡 Château Talbot 四級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 580.0,
+"list_price": 1518.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88846,7 +88804,7 @@
 "name": "G & C Lurton Château Haut-Bages Libéral 五級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1877.0,
+"list_price": 4210.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88862,7 +88820,7 @@
 "name": "巴特利堡 Château Batailley 五級酒莊 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1250.0,
+"list_price": 2940.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -88878,7 +88836,7 @@
 "name": "帕維堡 Château Pavie 一等特B級 波爾多紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 440.0,
+"list_price": 1560.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -89098,7 +89056,7 @@
 "name": "第一號樂章 Opus One 序曲 紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 4220.0,
+"list_price": 430.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -89114,7 +89072,7 @@
 "name": "羅伯蒙岱維 Robert Mondavi 那帕山谷 夏多內 白酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 620.0,
+"list_price": 3100.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -89146,7 +89104,7 @@
 "name": "鹿躍莊園 Stags' Leap 納帕山谷「月神」卡本內蘇維濃 紅酒",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 430.0,
+"list_price": 2685.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -89314,32 +89272,6 @@
 },
 {
 "site": "9city",
-"brand": "The Balvenie",
-"name": "百富 The Balvenie 花時心藝 21年 限量設計款",
-"volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 8600.0,
-"promo_price": 5288.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611850pic_origin_90a643902768_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P260715011850"
-},
-{
-"site": "9city",
-"brand": "Glenfiddich",
-"name": "格蘭菲迪 Glenfiddich 15年 中秋禮盒",
-"volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 1450.0,
-"promo_price": 1148.0,
-"currency": "TWD",
-"stock": "可訂購",
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611851pic_origin_42bcc4413282_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P260715011851"
-},
-{
-"site": "9city",
 "brand": "The Dalmore",
 "name": "大摩 The Dalmore 珍稀年份 2010",
 "volume_ml": 700.0,
@@ -89353,45 +89285,6 @@
 },
 {
 "site": "9city",
-"brand": "Spey",
-"name": "詩貝 Spey 12年 禮盒 2025",
-"volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 1380.0,
-"promo_price": 1288.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611863pic_origin_0b29e8159708_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P260721011863"
-},
-{
-"site": "9city",
-"brand": "Spey",
-"name": "詩貝 Spey 雪莉總裁 禮盒 2025",
-"volume_ml": 700.0,
-"abv": 40.0,
-"list_price": 1150.0,
-"promo_price": 1078.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611864pic_origin_c9fe5e560170_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P260721011864"
-},
-{
-"site": "9city",
-"brand": "Glendronach",
-"name": "格蘭多納 The Glendronach 12年 禮盒 2026",
-"volume_ml": 700.0,
-"abv": 43.0,
-"list_price": 1580.0,
-"promo_price": 1148.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611866pic_origin_a440fe272974_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P260722011866"
-},
-{
-"site": "9city",
 "brand": "Gancia",
 "name": "崗夏酒莊 Gancia 莫斯卡托 粉紅氣泡酒",
 "volume_ml": 750.0,
@@ -89402,19 +89295,6 @@
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611868pic_origin_4516bd887127_ars_600_600.jpg",
 "url": "https://www.9city.com.tw/product/P260723011868"
-},
-{
-"site": "9city",
-"brand": "Glendronach",
-"name": "格蘭多納 The Glendronach 14年 200週年 Boynsmill莊園 限定版",
-"volume_ml": 700.0,
-"abv": 46.8,
-"list_price": 2380.0,
-"promo_price": 2185.0,
-"currency": "TWD",
-"stock": null,
-"image": "https://fs1.shop123.com.tw/400126/upload/product/40012611869pic_origin_aea683832163_ars_600_600.jpg",
-"url": "https://www.9city.com.tw/product/P260724011869"
 },
 {
 "site": "9city",
@@ -89499,7 +89379,7 @@
 "name": "凱歌 Veuve Clicquot x 草間彌生 聯名限定版",
 "volume_ml": 750.0,
 "abv": null,
-"list_price": 1850.0,
+"list_price": 1698.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -89600,7 +89480,7 @@
 "volume_ml": 700.0,
 "abv": 43.0,
 "list_price": 2880.0,
-"promo_price": 2147.0,
+"promo_price": 1757.0,
 "currency": "TWD",
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012611980pic_origin_a97d1c273471_ars_600_600.jpg",
@@ -89638,7 +89518,7 @@
 "name": "奧特摩 Octomore 單桶 台灣限定版",
 "volume_ml": 700.0,
 "abv": 64.2,
-"list_price": 1058.0,
+"list_price": 2380.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -89651,7 +89531,7 @@
 "name": "凱歌 Veuve Clicquot x Yinka Ilori 皇牌香檳 陽光圖騰 隨行保冷瓶",
 "volume_ml": 750.0,
 "abv": 12.0,
-"list_price": 6495.0,
+"list_price": 8575.0,
 "promo_price": null,
 "currency": "TWD",
 "stock": null,
@@ -89670,6 +89550,19 @@
 "stock": null,
 "image": "https://fs1.shop123.com.tw/400126/upload/product/40012612030pic_origin_f423b7904059_ars_600_600.jpg",
 "url": "https://www.9city.com.tw/product/P261202012030"
+},
+{
+"site": "9city",
+"brand": "The Macallan",
+"name": "麥卡倫 The Macallan 12年 經典雪莉桶 咖啡盒舊版",
+"volume_ml": 700.0,
+"abv": 40.0,
+"list_price": 4200.0,
+"promo_price": 3859.0,
+"currency": "TWD",
+"stock": null,
+"image": "https://fs1.shop123.com.tw/400126/upload/product/40012612039pic_origin_85345b750302_ars_600_600.jpg",
+"url": "https://www.9city.com.tw/product/P261218012039"
 },
 {
 "site": "my9",
@@ -144371,6 +144264,3782 @@
 },
 {
 "site": "icheers",
+"brand": "Domaine Henri Magnien",
+"name": "Domaine Henri Magnien, Gevrey-Chambertin 2019 小鐮刀酒莊.哲維瑞香貝丹紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4899.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/8d0b052c-614e-48ff-9d01-811cc8f472ad.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/46483",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Zalto",
+"name": "Zalto, Denk'Art Universal (2 pcs) NA Zalto酒杯.通用手工杯(雙入)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 5980.0,
+"promo_price": 3760.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WW00018024_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/46562",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Kongsgaard",
+"name": "Kongsgaard, Napa Valley Chardonnay 2023 康士嘉酒莊.納帕谷 夏多內白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4950.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001847/WI00184701/VT2023/VL00750/WI00184701_btl_20251107094313114.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54959",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Bodegas Fontana",
+"name": "Bodegas Fontana, Mesta Blanco 2023 芳塔娜酒莊.梅思塔白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 500.0,
+"promo_price": 440.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00029302_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55719",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Arran",
+"name": "Allan Scott Family Winemakers, Scott Base Central Otago Pinot Noir Set (750ml*6) 2021 艾倫.史考特酒莊.中奧塔哥 黑皮諾紅酒套組(750ml*6)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3720.0,
+"promo_price": 3700.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001589/WI00158901/WI00158901_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/40246",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "澳洲老藤王酒莊",
+"name": "The Standish Wine Company, \"The Standish\" BaroSSa Valley Shiraz 2021 澳洲老藤王酒莊.[老藤王]巴羅沙谷 希哈紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4500.0,
+"promo_price": 3800.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002554/WI00255401/VT2021/VL00750/WI00255401_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/43167",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "澳洲老藤王酒莊",
+"name": "The Standish Wine Company, \"The Standish\" BaroSSa Valley Shiraz 2022 澳洲老藤王酒莊.[老藤王]巴羅沙谷 希哈紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4500.0,
+"promo_price": 3800.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002554/WI00255401/VT2022/VL00750/20240813112305_WI00255401_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/47971",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Bumblebee",
+"name": "Bumblebee, Organic Shiraz 2022 大黃蜂酒莊.有機系列[蜂之小豬]希哈紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 730.0,
+"promo_price": 488.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002349/WI00234902/VT2022/VL00750/WI00234902_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52528",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "MaSSolino",
+"name": "MaSSolino, Barolo \"Vigna Rionda\" Riserva 2013 瑪索利諾酒莊.[里翁達園]巴羅洛陳年紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 12050.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000236/WI00023608/VT2013/VL00750/WI00023608_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/23835",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "瑪莎維加酒莊",
+"name": "MaSSa Vecchia, PaSSito NV 瑪莎維加酒莊.[帕西托]亞里亞迪科甜紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2800.0,
+"promo_price": 2500.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/f0699d2e-0d70-408a-a7d7-a5ffcfd46720.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/30785",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Georges Noellat",
+"name": "Domaine Georges Noellat, Nuits-Saint-Georges 1er Cru \"Aux Boudots\" 2019 喬治.諾拉酒莊.夜聖喬治[奧布多]一級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4000.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002095/WI00209502/WI00209502_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/33006",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clarendon Hills",
+"name": "Clarendon Hills, \"Sandown\" Syrah 2018 克勒雷登山.[莎當]希哈紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3200.0,
+"promo_price": 2944.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00077815_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/34831",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "葡藤堡",
+"name": "Dominio de Punctum, \"Notre Sur\" Tempranillo-Cabernet Sauvignon 2020 葡藤堡酒莊.[耀陽]田帕尼優-卡本內蘇維濃紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 780.0,
+"promo_price": 269.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00066909_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/38404",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Les Aubiers",
+"name": "Chateau Les Aubiers, Chateau Les Aubiers 2016 奧爾堡.奧爾堡一軍有機紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 925.0,
+"promo_price": 601.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00234101_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/38479",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Tour d'Horable",
+"name": "Chateau Tour d'Horable, Chateau Tour d'Horable 2018 托爾堡.托爾堡一軍有機紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 925.0,
+"promo_price": 601.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002342/WI00234201/VT2018/VL00750/WI00234201_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/38481",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "愛格維酒莊",
+"name": "Angove Family Winemakers, Organic Shiraz 2020 愛格維酒莊.有機系列 希哈紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 740.0,
+"promo_price": 299.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00234302_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/38493",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Bumblebee",
+"name": "Bumblebee, Organic Shiraz 2020 大黃蜂酒莊.有機系列[蜂之小豬]希哈紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 730.0,
+"promo_price": 488.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002349/WI00234902/VT2020/VL00750/WI00234902_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/38538",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "酒農之手酒莊",
+"name": "Farm Hand, Organic Merlot 2021 酒農之手酒莊.有機系列 梅洛紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 650.0,
+"promo_price": 299.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00234802_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/38539",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "艾卡蒂酒莊",
+"name": "Azienda Agricola ICARDI, Monferrato \"Cascina Bricco Del Sole\" RoSSo 2018 艾卡蒂酒莊.蒙費拉多[太陽之壺]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 710.0,
+"promo_price": 566.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00234501_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/38548",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "太陽之屋酒莊",
+"name": "Te Whare Ra, Sauvignon Blanc 2022 太陽之屋酒莊.白蘇維濃白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1000.0,
+"promo_price": 870.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00039704_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/38983",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "獅鉑酒莊",
+"name": "Seppelt Wines, Original Sparkling Shiraz NV 獅鉑酒莊.經典希哈紅氣泡酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1380.0,
+"promo_price": 1300.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00225307_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/40330",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château de Pez",
+"name": "Chateau de Pez, 2nd Pez 2020 佩滋堡.佩滋堡二軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2200.0,
+"promo_price": 2000.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002368/WI00236802/VT2020/VL00750/WI00236802_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/40496",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "日不落莊園",
+"name": "Nicolas Potel, Maison Roche de Bellene Pernand-VergeleSSes 1er Cru Rouge 2020 尼可拉.波泰爾.日不落莊園 佩南維哲雷斯 一級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3500.0,
+"promo_price": 2000.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00019310_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/42946",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "多羅阿巴拉酒莊",
+"name": "Toro Albala, Don PX Gran Reserva 1985 多羅阿巴拉酒莊.特選年份珍釀PX甜雪莉酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4600.0,
+"promo_price": 4260.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00054906_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/4317",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "波賈雷洛酒莊",
+"name": "Il Poggiarello, \"La Barbona\" Gutturnio Riserva 2020 波賈雷洛酒莊.[芭娜]古圖尼奧陳年紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1500.0,
+"promo_price": 1390.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00262606_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/44572",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "酒農之手酒莊",
+"name": "Farm Hand, Organic Chardonnay 2021 酒農之手酒莊.有機系列 夏多內白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 680.0,
+"promo_price": 299.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00234803_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/45071",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Bodegas Albero",
+"name": "Bodegas Albero, \"Mangual\" Garnacha 2021 艾爾貝羅酒莊.[炫花]格那希有機紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 600.0,
+"promo_price": 299.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00233502_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/45238",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Indigo",
+"name": "Indigo Organic Grape Growers Collective, Field Blend White 2021 靛藍葡萄農合作社.在地混釀白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 600.0,
+"promo_price": 440.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00264801_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/45288",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château de Pez",
+"name": "Chateau de Pez, 2nd Pez 2021 佩滋堡.佩滋堡二軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2200.0,
+"promo_price": 2000.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002368/WI00236802/VT2021/VL00750/WI00236802_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/46917",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Ponsot",
+"name": "Domaine Ponsot, Morey-Saint-Denis 1er Cru \"Cuvee des Alouettes\" 2020 彭索酒莊.莫瑞聖丹尼[雅盧耶特釀]一級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 10300.0,
+"promo_price": 9270.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00019705_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/46937",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Ponsot",
+"name": "Domaine Ponsot, \"Corton-Charlemagne\" Grand Cru 2020 彭索酒莊.[高登.查理曼]特級園白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 22800.0,
+"promo_price": 18510.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00019719_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/46974",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Frederic Esmonin",
+"name": "Domaine Frederic Esmonin, Gevrey-Chambertin 1er Cru \"Estournelles Saint-Jacques\" 2022 斐德列克.艾斯莫南酒莊.哲維瑞香貝丹[埃圖內.聖賈克]一級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4390.0,
+"promo_price": 3951.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000171/WI00017103/VT2022/VL00750/WI00017103_btl_20250630155228047.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/47118",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "艾勒米格酒莊",
+"name": "El Enemigo, Chardonnay 2021 艾勒米格酒莊.夏多內白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1250.0,
+"promo_price": 1125.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001835/WI00183501/VT2021/VL00750/43ea5ee6-353f-440b-a7f9-09194f5dc269.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/47612",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "黛拉夢香檳",
+"name": "Champagne Delamotte, Blanc de Blancs Brut Millesime 2018 黛拉夢香檳.白中白不甜年份香檳",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 5200.0,
+"promo_price": 3350.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000875/WI00087504/VT2018/VL00750/bfda7348-7c33-43e4-998a-d7d76c98f34f.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/47701",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "MaSSolino",
+"name": "MaSSolino, Barolo \"Vigna Rionda\" Riserva 2017 瑪索利諾酒莊.[里翁達園]巴羅洛陳年紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 7700.0,
+"promo_price": 6930.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000236/WI00023608/VT2017/VL00750/20240419101121_WI00023608_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/48684",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "瑪西酒莊",
+"name": "Masi Agricola, \"Mazzano\" Amarone della Valpolicella ClaSSico 2015 瑪西酒莊.[瑪札諾]古典阿瑪羅內紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 9900.0,
+"promo_price": 8910.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000120/WI00012012/VT2015/VL00750/3f8027a7-ffd5-42d8-8262-03c751815752.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/50022",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Michel Bouzereau",
+"name": "Domaine Michel Bouzereau et Fils, Puligny-Montrachet 1er Cru \"Les Champs Gains\" Blanc 2020 米歇爾.布澤侯酒莊.普里尼蒙哈榭[香甘]一級園白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3700.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002845/WI00284508/VT2020/VL00750/WI00284508_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/50457",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "維克酒莊",
+"name": "Vina Vik, \"Milla Cala\" 2021 維克酒莊.[金色年華]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2160.0,
+"promo_price": 1600.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001522/WI00152202/VT2021/VL00750/55343005-51a8-4338-aa6f-d4d6da8ebdf5.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/50825",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "姐夫酒莊",
+"name": "Beaux Freres Vineyard, \"The Beaux Freres Vineyard\" Pinot Noir 2022 姐夫酒莊.[姐夫園]黑皮諾紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4500.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002857/WI00285701/VT2022/VL00750/WI00285701_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/50863",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "卿卿溫柔酒莊",
+"name": "Tread Softly, Moscato 2023 卿卿溫柔酒莊.蜜絲嘉 微氣泡甜白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 980.0,
+"promo_price": 930.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00285201_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/51060",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "布由酒莊",
+"name": "Marthe Henry Boillot, Bourgogne Pinot Noir 2019 瑪莎亨利.布由酒莊.布根地 黑皮諾紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2100.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002880/WI00288004/WI00288004_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/51380",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "布由酒莊",
+"name": "Marthe Henry Boillot, Maranges Rouge 2020 瑪莎亨利.布由酒莊.馬宏吉紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2350.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002880/WI00288006/WI00288006_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/51382",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "布由酒莊",
+"name": "Marthe Henry Boillot, Pommard 2018 瑪莎亨利.布由酒莊.玻瑪紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4100.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002880/WI00288009/WI00288009_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/51385",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Bodegas Albero",
+"name": "Bodegas Albero, \"Mangual\" Viura 2021 艾爾貝羅酒莊.[炫花]維奧拉有機白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 600.0,
+"promo_price": 299.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00233503_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/51867",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "奧勒岡魂酒莊",
+"name": "Lingua Franca Wines, Estate Pinot Noir 2022 奧勒岡魂酒莊.莊園系列 黑皮諾紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2800.0,
+"promo_price": 2350.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002654/WI00265406/VT2022/VL00750/WI00265406_btl_20250408151835640.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52221",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "奧勒岡魂酒莊",
+"name": "Lingua Franca Wines, Eola-Amity Hills \"The Plow\" Pinot Noir 2022 奧勒岡魂酒莊.[耕田園]黑皮諾紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3300.0,
+"promo_price": 2800.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002654/WI00265407/VT2022/VL00750/WI00265407_btl_20250926160525353.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52222",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "奧勒岡魂酒莊",
+"name": "Lingua Franca Wines, \"Bunker Hill\" Chardonnay 2022 奧勒岡魂酒莊.[碉堡園]夏多內白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3300.0,
+"promo_price": 2800.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002654/WI00265403/VT2022/VL00750/WI00265403_btl_20250408152243939.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52223",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Dow's",
+"name": "Maison Marchand-Tawse, Domaine Tawse Gevrey-Chambertin 1er Cru \"Lavaux-Saint-Jacques\" 2020 馬松.道斯酒莊.道斯莊園 哲維瑞香貝丹[拉沃.聖賈克]一級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6100.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002334/WI00233442/WI00233442_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52626",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "葡藤堡",
+"name": "Dominio de Punctum, \"Finca Fabian\" Tempranillo 2021 葡藤堡酒莊.[鳥啼]田帕尼優紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 680.0,
+"promo_price": 299.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00066910_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52838",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "拉博絲特酒莊",
+"name": "Casa Lapostolle, \"Clos Apalta\" 2020 拉博絲特酒莊.[阿坡塔]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 5200.0,
+"promo_price": 4900.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000281/WI00028101/VT2020/VL00750/fbeaefdb-c132-4d62-a6ca-1e4bf0d728fe.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/53581",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "奇斯勒酒莊",
+"name": "Kistler Vineyards, \"Kistler Vineyard\" Sonoma Valley Chardonnay 2022 奇斯勒酒莊.[奇斯勒園]索諾瑪谷 夏多內白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 5950.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001126/WI00112609/WI00112609_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/53944",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "日不落莊園",
+"name": "Nicolas Potel, Maison Roche de Bellene Gevrey-Chambertin Vieilles Vignes 2021 尼可拉.波泰爾.日不落莊園 哲維瑞香貝丹 老藤紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4950.0,
+"promo_price": 2900.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000193/WI00019308/VT2021/VL00750/WI00019308_btl_20250901142534416.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54070",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "奧勒岡魂酒莊",
+"name": "Lingua Franca Wines, Eola-Amity Hills \"Mimi's Mind\" Pinot Noir 2022 奧勒岡魂酒莊.[咪咪之心]黑皮諾紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3500.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002654/WI00265408/WI00265408_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54243",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Bodegas Albero",
+"name": "Bodegas Albero, \"Mangual\" Garnacha 2023 艾爾貝羅酒莊.[炫花]格那希有機紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 600.0,
+"promo_price": 299.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00233502_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55343",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "維克酒莊",
+"name": "Vina Vik, \"Milla Cala\" 2022 維克酒莊.[金色年華]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2130.0,
+"promo_price": 1560.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001522/WI00152202/VT2022/VL00750/55343005-51a8-4338-aa6f-d4d6da8ebdf5.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55697",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "工匠游擊隊酒莊",
+"name": "Artisans Partisans, \"Je vois la vie en Vert\" Carignan 2024 工匠游擊隊酒莊.[我看到綠色生活]卡利濃紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1200.0,
+"promo_price": 850.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR003013/WI00301303/VT2024/VL00750/WI00301303_btl_20260325084333873.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55749",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "安蒂諾里酒莊",
+"name": "Marchesi Antinori, \"Solaia\" 2022 安蒂諾里酒莊.[索拉亞]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 14740.0,
+"promo_price": 12200.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000674/WI00067403/VT2022/VL00750/WI00067403_btl_20251125160428862.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55754",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Claude Dugat",
+"name": "Domaine Claude Dugat, Bourgogne Rouge 2014 克勞.杜卡酒莊.布根地紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2490.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000767/WI00076702/VT2014/VL00750/WI00076702_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/12874",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Claude Dugat",
+"name": "Domaine Claude Dugat, Bourgogne Rouge 2015 克勞.杜卡酒莊.布根地紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2780.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000767/WI00076702/VT2015/VL00750/WI00076702_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/18337",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Claude Dugat",
+"name": "Domaine Claude Dugat, Bourgogne Rouge 2017 克勞.杜卡酒莊.布根地紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2780.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000767/WI00076702/VT2017/VL00750/WI00076702_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/19746",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine de la Romanee-Conti",
+"name": "Domaine de la Romanee-Conti, \"Romanee-Conti\" Grand Cru 1995 羅曼尼.康帝酒莊.[羅曼尼.康帝]特級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 781600.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000097/WI00009701/VT1995/VL00750/WI00009701_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/21176",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Frescobaldi",
+"name": "Frescobaldi, Attems Friuli Pinot Grigio 2018 佛烈斯可巴第酒莊.雅巔斯 弗里尤利 灰皮諾白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1280.0,
+"promo_price": 1060.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000121/WI00012110/VT2018/VL00750/dc342727-03f5-418d-9f52-06d296fc71bb.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/24434",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine de la Romanee-Conti",
+"name": "Domaine de la Romanee-Conti, \"Richebourg\" Grand Cru 2007 羅曼尼.康帝酒莊.[李奇堡]特級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 167000.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000097/WI00009705/VT2007/VL00750/8a0314f2-5620-4a55-b43d-ef983fafd60d.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/30042",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "亞柏彼修酒商",
+"name": "Maison Albert Bichot, Domaine du Clos Frantin \"Echezeaux\" Grand Cru 2018 亞柏彼修酒商.弗朗坦莊園[艾雪索]特級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 17500.0,
+"promo_price": 15750.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001199/WI00119908/VT2018/VL00750/WI00119908_btl_20260708163529618.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/30418",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Claude Dugat",
+"name": "Domaine Claude Dugat, Bourgogne Rouge 2019 克勞.杜卡酒莊.布根地紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3900.0,
+"promo_price": 3510.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000767/WI00076702/VT2019/VL00750/WI00076702_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/31669",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "阿塔蘭吉酒莊",
+"name": "Ata Rangi, \"Crimson\" Pinot Noir 2020 阿塔蘭吉酒莊.[克里森]黑皮諾紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1600.0,
+"promo_price": 1300.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/3f7b9f1b-53a5-4a05-a23f-67a767efd1d8.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/33407",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Veuve Clicquot",
+"name": "Veuve Clicquot, \"Yellow Label\" Brut (With Ice Box) NV 凱歌香檳.[皇牌]不甜香檳(限量冰桶禮盒)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2400.0,
+"promo_price": 2200.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00057125_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/33622",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Sylvain Cathiard",
+"name": "Domaine Sylvain Cathiard & Fils, Vosne-Romanee 1er Cru \"Aux Malconsorts\" 2016 斯凡.卡帝雅酒莊.馮內侯瑪內[奧馬爾康索]一級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 54300.0,
+"promo_price": 54000.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002286/WI00228605/VT2016/VL00750/WI00228605_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36742",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine de la Romanee-Conti",
+"name": "Domaine de la Romanee-Conti, \"La Tache\" Grand Cru 2000 羅曼尼.康帝酒莊.[塔須]特級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 330700.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000097/WI00009703/VT2000/VL00750/WI00009703_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36848",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine de la Romanee-Conti",
+"name": "Domaine de la Romanee-Conti, \"Romanee-Conti\" Grand Cru 2000 羅曼尼.康帝酒莊.[羅曼尼.康帝]特級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1143000.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000097/WI00009701/VT2000/VL00750/WI00009701_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36852",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "亞柏彼修酒商",
+"name": "Maison Albert Bichot, \"Criots-Batard-Montrachet\" Grand Cru 2019 亞柏彼修酒商.[克利優.巴塔.蒙哈謝]特級園白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 28000.0,
+"promo_price": 14410.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001520/WI00152016/VT2019/VL00750/e530b8f7-0188-454f-a193-39dcb1f05bee.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/37822",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "馬斯卡雷洛酒莊",
+"name": "Giuseppe Mascarello, Barolo \"Monprivato\" 2017 朱塞佩.馬斯卡雷洛酒莊.[夢普里瓦多]巴羅洛紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 12500.0,
+"promo_price": 10250.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000929/WI00092907/VT2017/VL00750/WI00092907_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/39451",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "龐德酒莊",
+"name": "Bond Estates, \"Terrior Portfolio\" 5 Bottle Set (750ml*5) 2019 龐德酒莊.[風土]限量紅酒套組(750ml*5)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 139800.0,
+"promo_price": 139100.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001368/WI00136807/VT2019/VL03750/WI00136807_btl_20261217160004483.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/40081",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Tiberio",
+"name": "Tiberio, Trebbiano d'Abruzzo Dop Fonte Canale 2019 甜貝羅.[泉湧成渠]阿布魯佐崔比亞諾 白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4280.0,
+"promo_price": 3970.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/1c6312bd-c107-4842-8fdb-386d06b45c70.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/41764",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château de Pommard",
+"name": "Chateau de Pommard, Chambolle-Musigny 1er Cru \"Les Lavrottes\" 2019 玻瑪酒莊.香波蜜思妮[拉芙霍]一級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6800.0,
+"promo_price": 4100.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00249305_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/42242",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château de Pommard",
+"name": "Chateau de Pommard, \"Simone\" Rouge 2014 玻瑪酒莊.[西蒙芮]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 26500.0,
+"promo_price": 13500.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002493/WI00249303/VT2014/VL00750/WI00249303_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/42247",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "亞柏彼修酒商",
+"name": "Maison Albert Bichot, \"Corton\" Grand Cru 2018 亞柏彼修酒商.[高登]特級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 7200.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00152024_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/45293",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "亞柏彼修酒商",
+"name": "Maison Albert Bichot, \"Griotte-Chambertin\" Grand Cru 2021 亞柏彼修酒商.[格里歐特.香貝丹]特級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 22500.0,
+"promo_price": 12180.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001520/WI00152027/VT2021/VL00750/WI00152027_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/45297",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Geantet-Pansiot",
+"name": "Domaine Geantet-Pansiot, Gevrey-Chambertin Vieilles Vignes 2022 強提.帕西雍酒莊.哲維瑞香貝丹 老藤紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4450.0,
+"promo_price": 4005.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000174/WI00017404/VT2022/VL00750/20240828104307_WI00017404_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/48107",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "昆達瑞利酒莊",
+"name": "Giuseppe Quintarelli, \"RoSSo del Bepi\" Veneto 2013 昆達瑞利酒莊.[貝匹]維內多紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 7380.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/20241009135815_WI00045402_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49356",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château de Pommard",
+"name": "Chateau de Pommard, Pommard \"Clos Marey-Monge\" Monopole 2019 玻瑪酒莊.玻瑪[瑪瑞.瑪恩吉]獨占園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 9800.0,
+"promo_price": 8820.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00249302_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49895",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "亞柏彼修酒商",
+"name": "Maison Albert Bichot, Domaine du Clos Frantin Vosne-Romanee 1er Cru \"Les Malconsorts\" 2016 亞柏彼修酒商.弗朗坦莊園 馮內侯瑪內[馬爾康索]一級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 9980.0,
+"promo_price": 8982.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001199/WI00119901/VT2016/VL00750/3a6ad15a-e86f-4498-b24b-d9cbc40aa16d.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/50062",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "卿卿溫柔酒莊",
+"name": "Tread Softly, Summer Berries Rose Wine Spritzer NV 卿卿溫柔酒莊.夏日莓果 粉紅氣泡調酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 299.0,
+"promo_price": 290.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00285208_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/50564",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "馬斯卡雷洛酒莊",
+"name": "Giuseppe Mascarello, Barolo \"Monprivato\" 2018 朱塞佩.馬斯卡雷洛酒莊.[夢普里瓦多]巴羅洛紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 13500.0,
+"promo_price": 11070.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000929/WI00092907/VT2018/VL00750/WI00092907_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/53139",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "培瑞酒莊",
+"name": "Famille Perrin, \"Domaine du Clos des Tourelles\" Gigondas Rouge 2020 培瑞酒莊.[杜赫樂莊園]吉恭達斯紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4300.0,
+"promo_price": 3000.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000116/WI00011614/VT2020/VL00750/WI00011614_btl_20260127114221879.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55610",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "培瑞酒莊",
+"name": "Famille Perrin, \"Domaine du Clos des Tourelles\" Gigondas Rouge 2021 培瑞酒莊.[杜赫樂莊園]吉恭達斯紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4300.0,
+"promo_price": 3000.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000116/WI00011614/VT2021/VL00750/WI00011614_btl_20260127114245066.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55611",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clementi",
+"name": "Clementi, \"Loto\" RoSSo PaSSito 2015 克萊門蒂酒莊.[蓮花]風乾甜紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1880.0,
+"promo_price": 1640.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00228403_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36688",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Dugat-Py",
+"name": "Domaine Dugat-Py, Bourgogne \"Cuvee Halinard\" Rouge 2020 杜卡皮酒莊.布根地[哈林納特釀]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3400.0,
+"promo_price": 3060.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000807/WI00080713/VT2020/VL00750/ebfa150d-4cb8-4ede-8153-6b366db9c5fd.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36760",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Lucien Boillot & Fils",
+"name": "Domaine Lucien Boillot & Fils, Pommard 1er Cru \"Les Fremiers\" 2021 路西安.布由酒莊.玻瑪[費彌耶]一級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3890.0,
+"promo_price": 3600.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/e4c036df-a644-4807-a878-7cb13761cbb9.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/43730",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "索德拉酒莊",
+"name": "Case BaSSe di Gianfranco Soldera, Soldera Toscana Sangiovese IGP 2020 吉安法蘭科.索德拉酒莊.索德拉山吉歐維榭紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 28000.0,
+"promo_price": 25500.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001827/WI00182701/VT2020/VL00750/7775dbd4-1521-4e0b-aebf-7fe6e5cc32a3.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/51499",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine RoSSignol-Trapet",
+"name": "Domaine RoSSignol-Trapet, Gevrey-Chambertin Vieilles Vignes 2021 侯西諾.特拉佩酒莊.哲維瑞香貝丹 老藤紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4100.0,
+"promo_price": 3690.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002907/WI00290707/WI00290707_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52294",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Lecheneaut",
+"name": "Domaine Lecheneaut, Bourgogne Pinot Noir 2022 利舒諾酒莊.布根地 黑皮諾紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2200.0,
+"promo_price": 1980.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001255/WI00125511/WI00125511_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52663",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Lecheneaut",
+"name": "Domaine Lecheneaut, Morey-Saint-Denis 2022 利舒諾酒莊.莫瑞聖丹尼紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3800.0,
+"promo_price": 3420.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001255/WI00125507/WI00125507_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52670",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Lecheneaut",
+"name": "Domaine Lecheneaut, Gevrey-Chambertin 2022 利舒諾酒莊.哲維瑞香貝丹紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3800.0,
+"promo_price": 3420.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001255/WI00125506/WI00125506_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52672",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Lecheneaut",
+"name": "Domaine Lecheneaut, Vosne-Romanee 2022 利舒諾酒莊.馮內侯瑪內紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4980.0,
+"promo_price": 4482.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001255/WI00125508/WI00125508_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52675",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "The Dalmore",
+"name": "Domaine Lecheneaut, Nuits-Saint-Georges 1er Cru \"Les Damodes\" 2022 利舒諾酒莊.夜聖喬治[大摩德]一級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6200.0,
+"promo_price": 5580.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001255/WI00125524/WI00125524_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52678",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Sandro Fay",
+"name": "Sandro Fay, \"Ronco del Picchio\" Sforzato di Valtellina DOCG 2021 桑德羅‧費酒莊.[畢奇歐巖丘]斯福薩托紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3050.0,
+"promo_price": 2510.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000964/WI00096407/VT2021/VL00750/WI00096407_btl_20250925160355274.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54369",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "哈斯酒莊",
+"name": "Franz Haas, Moscato Rosa Alto Adige 2020 法蘭茲.哈斯酒莊.蜜思嘉 上阿迪杰甜紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1900.0,
+"promo_price": 1560.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002185/WI00218511/VT2020/VL00375/WI00218511_btl_20250926171310827.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54385",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "昆達瑞利酒莊",
+"name": "Giuseppe Quintarelli, \"RoSSo del Bepi\" Veneto 2016 昆達瑞利酒莊.[貝匹]維內多紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 9000.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000454/WI00045402/VT2016/VL00750/WI00045402 _btl_20251001153327111.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54427",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "索德拉酒莊",
+"name": "Case BaSSe di Gianfranco Soldera, Soldera Toscana Sangiovese IGP 2021 吉安法蘭科.索德拉酒莊.索德拉山吉歐維榭紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 27000.0,
+"promo_price": 25500.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001827/WI00182701/VT2021/VL00750/7775dbd4-1521-4e0b-aebf-7fe6e5cc32a3.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55650",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "奎西達酒莊",
+"name": "Quilceda Creek Winery, \"CVR\" Red Wine 2015 奎西達酒莊.[CVR]混釀紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3600.0,
+"promo_price": 2540.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000656/WI00065603/VT2015/VL00750/WI00065603_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/23606",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Mongeard-Mugneret",
+"name": "Domaine Mongeard-Mugneret, \"Echezeaux\" Grand Cru 2020 蒙佳.謬尼略酒莊.[艾雪索]特級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 18980.0,
+"promo_price": 17082.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00018816_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/40436",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Mongeard-Mugneret",
+"name": "Domaine Mongeard-Mugneret, Vosne-Romanee 2020 蒙佳.謬尼略酒莊.馮內侯瑪內紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6450.0,
+"promo_price": 5805.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000188/WI00018813/VT2020/VL00750/WI00018813_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/40439",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Penfolds",
+"name": "Penfolds, \"Bin 389\" Cabernet Shiraz (Year of the Dragon Edition) 2021 奔富酒莊.[Bin 389]卡本內 希哈紅酒(龍年紀念禮盒)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 8120.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00086848_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/42854",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Zalto",
+"name": "Zalto, Denk'Art Bordeaux (2 pcs) NA Zalto酒杯.波爾多手工杯(雙入)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6150.0,
+"promo_price": 3920.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WW00018019_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/43314",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Bachelet",
+"name": "Domaine Bachelet, Gevrey-Chambertin 1er Cru \"Les Corbeaux\" Vieilles Vignes 2020 巴切萊酒莊.哲維瑞香貝丹[啼鳴]一級園 老藤紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 18100.0,
+"promo_price": 14720.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002681/WI00268103/VT2020/VL00750/WI00268103_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/46360",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "拉瓦娜酒莊",
+"name": "Vina Ravanal, Reserva Merlot 2020 拉瓦娜酒莊.陳年梅洛紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 800.0,
+"promo_price": 730.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00196904_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/46591",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "奎西達酒莊",
+"name": "Quilceda Creek Winery, Columbia Valley Cabernet Sauvignon 2021 奎西達酒莊.哥倫比亞谷 卡本內蘇維濃紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 11000.0,
+"promo_price": 8800.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000656/WI00065601/VT2021/VL00750/WI00065601_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/48161",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Mongeard-Mugneret",
+"name": "Domaine Mongeard-Mugneret, Savigny-les-Beaune 1er Cru \"Les Narbantons\" Rouge 2021 蒙佳.謬尼略酒莊.薩維尼伯恩[那彭東]一級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4500.0,
+"promo_price": 4050.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000188/WI00018822/VT2021/VL00750/WI00018822_btl_20251003145138243.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49134",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Mongeard-Mugneret",
+"name": "Domaine Mongeard-Mugneret, \"Echezeaux\" Grand Cru 2021 蒙佳.謬尼略酒莊.[艾雪索]特級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 18200.0,
+"promo_price": 16380.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00018816_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49138",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Penfolds",
+"name": "Penfolds, \"Bin 389\" Cabernet Shiraz (Lunar New Year Snake Edition) 2022 奔富酒莊.[Bin 389]卡本內 希哈紅酒(農曆新年 蛇年版)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 8800.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00086852_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49417",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Penfolds",
+"name": "Penfolds, \"Penfolds II\" Cabernet Sauvginon (Penfolds X Dourthe) NV 奔富酒莊.法國酒系列[奔富二號]卡本內蘇維濃紅酒(奔富X杜道酒廠)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 9000.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00086853_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49418",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Penfolds",
+"name": "Penfolds, \"FWT (French Winemaking Trial) 585\" 2019 奔富酒莊.法國酒系列[法國釀酒試驗 585]混釀紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2500.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000868/WI00086854/VT2019/VL00750/WI00086854_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49419",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Occidental",
+"name": "Occidental, \"Bodega Headlands",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 5000.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001599/WI00159901/VT2022/VL00750/WI00159901_btl_20250506161044233.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52604",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Mongeard-Mugneret",
+"name": "Domaine Mongeard-Mugneret, \"Clos de Vougeot\" Grand Cru 2021 蒙佳.謬尼略酒莊.[梧玖園]特級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 18000.0,
+"promo_price": 16200.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000188/WI00018804/VT2021/VL00750/WI00018804_btl_20250826163639703.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/53932",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "水手尋馬酒莊",
+"name": "Sailor Seeks Horse, Pinot Noir 2022 水手尋馬酒莊.黑皮諾紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1950.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR003001/WI00300101/WI00300101_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55355",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "絲葳芙特酒莊",
+"name": "Orin Swift, \"Abstract\" California Red 2022 歐林.絲葳芙特酒莊.[大千世界]加州紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2400.0,
+"promo_price": 2040.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001897/WI00189703/VT2022/VL00750/63422547-43b5-486e-b6ab-2f63403281b9.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55374",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "絲葳芙特酒莊",
+"name": "Orin Swift, \"Machete\" California Red 2021 歐林.絲葳芙特酒莊.[刀鋒倩影]加州紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3100.0,
+"promo_price": 2635.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001897/WI00189705/VT2021/VL00750/f29a0c77-3b22-4b4b-b5c8-b803fc3a6d94.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55375",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "絲葳芙特酒莊",
+"name": "Orin Swift, \"Blank Stare\" Sauvignon Blanc 2023 歐林.絲葳芙特酒莊.[凝視]俄羅斯河谷 白蘇維濃白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2000.0,
+"promo_price": 1700.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001897/WI00189702/VT2023/VL00750/05ec7691-e0e2-4f91-bcc2-57a4a8f0ea12.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55378",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "路易拉圖酒莊",
+"name": "Maison Louis Latour, Cote de Beaune-Villages 2021 路易拉圖酒莊.伯恩丘村莊紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2300.0,
+"promo_price": 2100.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/12aeef1a-af5b-44b8-bc6f-fbb8e7d85702.png",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55752",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "賈可薩酒莊",
+"name": "Bruno Giacosa, Roero Arneis Bianco 2023 布魯諾.賈可薩酒莊.艾尼斯白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1950.0,
+"promo_price": 1600.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000535/WI00053507/VT2022/VL00750/WI00053507_btl_20250918133728474.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55241",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "積架酒莊",
+"name": "E. Guigal, Cote-Rotie \"Chateau d'Ampuis\" 2019 積架酒莊.羅第丘[翁普依莊園]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 7600.0,
+"promo_price": 6460.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000013/WI00001302/VT2018/VL00750/60f6e620-29b6-4373-b447-483c44cc1348.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55397",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "金樽酒莊",
+"name": "Les Vins de Vienne, Saint-Joseph \"L'Arzelle\" 2022 金樽酒莊.聖喬瑟夫[阿澤爾]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1700.0,
+"promo_price": 1445.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002086/WI00208610/VT2022/VL00750/WI00208610_btl_20260109160742281.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55413",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "葛朗賽爾酒莊",
+"name": "Grandes Serres, \"La Combe des Marchands\" Gigondas Rouge 2020 葛朗賽爾酒莊.[馬尚谷]吉恭達斯紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1300.0,
+"promo_price": 1105.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002081/WI00208103/VT2020/VL00750/WI00208103_btl_20260109150809223.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55418",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château le Puy",
+"name": "Chateau le Puy, \"Emilien\" 2020 樂譜堡.[愛彌昂]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4100.0,
+"promo_price": 3150.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001320/WI00132001/VT2016/VL01500/20240822162516_WI00132001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55550",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Tenuta Il Poggione",
+"name": "Tenuta Il Poggione, RoSSo di Montalcino 2018 普喬理酒莊.蒙塔奇諾紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2400.0,
+"promo_price": 1850.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000665/WI00066502/VT2018/VL01500/37aa56cd-3d96-4706-96b6-c490cafa433c.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55551",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "洛卡酒莊",
+"name": "Bruno Rocca, Barbaresco \"Rabaja\" 2019 布魯諾.洛卡酒莊.[洛芭雅園]巴巴瑞斯科紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4500.0,
+"promo_price": 4005.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001074/WI00107406/VT2018/VL00750/WI00107406_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55594",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "安蒂諾里酒莊",
+"name": "Marchesi Antinori, Guado al TaSSo Bolgheri Superiore 2021 安蒂諾里酒莊.佳鐸系列 寶格麗優質紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6300.0,
+"promo_price": 5000.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000674/WI00067411/VT2019/VL00750/20240503181538_WI00067411_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55664",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "慕絲森林酒莊",
+"name": "MoSS Wood Wines, Cabernet Sauvignon 2008 慕絲森林酒莊.卡本內蘇維濃紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6300.0,
+"promo_price": 4340.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR003014/WI00301401/VT2008/VL00750/WI00301401_btl_20260325092420579.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55757",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "吉布雅特酒商",
+"name": "La Gibryotte, Bourgogne Rouge 2023 吉布雅特酒商.布根地紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1500.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001771/WI00177101/VT2023/VL00750/WI00177101 _BTL__20260212091800756.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55782",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "瑪基歐雷酒莊",
+"name": "Le Macchiole, \"Paleo\" Toscana Bianco 2019 瑪基歐雷酒莊.[帕雷歐]白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3250.0,
+"promo_price": 2860.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001501/WI00150105/VT2018/VL00750/WI00150105_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55813",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "瑪基歐雷酒莊",
+"name": "Le Macchiole, \"MeSSorio\" Toscana RoSSo 2018 瑪基歐雷酒莊.[梅索里歐]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 10300.0,
+"promo_price": 9064.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001501/WI00150103/VT2017/VL00750/WI00150103_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55814",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Robert Groffier",
+"name": "Domaine Robert Groffier Pere & Fils, Gevrey-Chambertin \"Les Seuvrees\" 2023 羅伯.葛菲酒莊.哲維瑞香貝丹[塞夫雷]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 8980.0,
+"promo_price": 8082.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000446/WI00044606/VT2023/VL00750/WI00044606_btl_20260224155721165.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55822",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Robert Groffier",
+"name": "Domaine Robert Groffier Pere & Fils, \"Bonnes-Mares\" Grand Cru 2023 羅伯.葛菲酒莊.[邦馬爾]特級園紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 45980.0,
+"promo_price": 41382.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000446/WI00044601/VT2023/VL00750/WI00044601_btl_20260224155029754.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55823",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Montevertine",
+"name": "Montevertine, \"Le Pergole Torte\" Toscana RoSSo 2021 維地那山丘酒莊.[佩果雷朵]托斯卡尼紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 22500.0,
+"promo_price": 19800.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000507/WI00050701/VT2022/VL01500/WI00050701_btl_20250507154213461.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55829",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "慕絲森林酒莊",
+"name": "MoSS Wood Wines, Cabernet Sauvignon 2016 慕絲森林酒莊.卡本內蘇維濃紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6300.0,
+"promo_price": 4340.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR003014/WI00301401/VT2016/VL00750/WI00301401_btl_20260325100838844.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55877",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Tenuta dell'Ornellaia",
+"name": "Tenuta dell'Ornellaia, \"Le Volte dell'Ornellaia\" Toscana RoSSo 2017 歐瑞納亞酒莊.[蕾芙德]托斯卡尼紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1200.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000357/WI00035705/VT2017/VL00750/WI00035705_btl_20260304094024838.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55921",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Leflaive",
+"name": "Domaine Leflaive, \"Batard-Montrachet\" Grand Cru 2017 樂弗雷酒莊.[巴塔.蒙哈謝]特級園白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 69500.0,
+"promo_price": 58000.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000207/WI00020703/VT2017/VL00750/WI00020703_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/48280",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "伯蘭爵香檳",
+"name": "Champagne Bollinger, La Grande Annee Rose 2015 伯蘭爵香檳.頂級年份粉紅香檳",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 12400.0,
+"promo_price": 8680.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000336/WI00033605/VT2015/VL00750/WI00033605_btl_20251013155426084.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54646",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 1993 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4290.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54760",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 1994 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4290.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54761",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 1995 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6010.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54762",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 1997 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4290.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54764",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 1998 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6010.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54765",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 1999 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4290.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54766",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 2000 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6580.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54767",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 2001 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6010.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54768",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 2002 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4290.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54769",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 2003 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4290.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54770",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 2004 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3720.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54771",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 2006 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4420.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54773",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Clos du Clocher",
+"name": "Clos du Clocher, Clos du Clocher 2007 鐘樓園.鐘樓紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3720.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001570/WI00157001/WI00157001_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54774",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "威石東酒莊",
+"name": "Weightstone Vineyard Estate & Winery, \"Bi-lai\" Cremant des Poetes Brut Nature 2022 威石東酒莊.[未來]不甜氣泡酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2520.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00134238_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/43623",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine d'Eugenie",
+"name": "Domaine d'Eugenie, Vosne-Romanee \"Clos d'Eugenie\" 2021 尤金妮酒莊.馮內侯瑪內[尤金妮]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 10980.0,
+"promo_price": 8799.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002773/WI00277302/VT2021/VL00750/WI00277302_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/48721",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "圖爾麗塔酒莊",
+"name": "Tua Rita, \"Redigaffi\" RoSSo 2022 圖爾麗塔酒莊.[雷迪加菲]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 14300.0,
+"promo_price": 11730.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/20241009150956_WI00141406_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49364",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "圖爾麗塔酒莊",
+"name": "Tua Rita, \"Redigaffi\" RoSSo 2022 圖爾麗塔酒莊.[雷迪加菲]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 29800.0,
+"promo_price": 24440.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/20241009151000_WI00141406_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49365",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "圖爾麗塔酒莊",
+"name": "Tua Rita, \"Sese\" PaSSito di Pantelleria 2019 圖爾麗塔酒莊.[塞瑟]潘泰萊里亞 風乾甜白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2010.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00141408_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49366",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Charles van Canneyt",
+"name": "Charles van Canneyt, Bourgogne Pinot Noir 2022 查爾斯.范卡內.布根地 黑皮諾紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1980.0,
+"promo_price": 1782.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002333/WI00233303/VT2022/VL00750/WI00233303_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49744",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Balestard La Tonnelle",
+"name": "Chateau Balestard La Tonnelle, Chateau Balestard La Tonnelle 2021 博拉斯達堡.博拉斯達一軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1500.0,
+"promo_price": 1380.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002858/WI00285801/VT2021/VL00750/WI00285801_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/50876",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Kirwan",
+"name": "Chateau Kirwan, Chateau Kirwan 2024 克旺堡.克旺一軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1608.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000581/WI00058101/VT2024/VL00750/WI00058101_btl_20250519143159974.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52772",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Sandro Fay",
+"name": "Sandro Fay, \"La Faya\" Terrazze Retiche di Sondrio 2013 桑德羅‧費酒莊.[拉法雅]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1650.0,
+"promo_price": 1360.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/15e52cfc-2b35-47df-9226-d5d2336f0cd6.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/17103",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Acrobat",
+"name": "Acrobat, Pinot Gris 6 Bottle Set(750ml*6) 2017 亞克貝酒莊.灰皮諾六瓶組(750ml*6)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6000.0,
+"promo_price": 3400.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/1f258538-1e4a-44da-9480-e1ce6a1235a4.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/19179",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "波索尼酒莊",
+"name": "Lvnae Bosoni, Liguria di Levante RoSSo Ciliegiolo 2020 波索尼酒莊.賽立吉洛紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1250.0,
+"promo_price": 1030.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/cfe75a76-c48a-4ecc-b538-0870529ed279.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/31078",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "波索尼酒莊",
+"name": "Lvnae Bosoni, Niccolo V 2016 波索尼酒莊.[尼可洛五世]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1250.0,
+"promo_price": 1030.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/511b9047-f193-439b-a9af-d43f456b64a3.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/31079",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "瑪斯契利酒莊",
+"name": "Masciarelli Tenute Agricole, \"Gianni\" Cerasuolo d'Abruzzo 2017 瑪斯契利酒莊.[賈尼]粉紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 900.0,
+"promo_price": 740.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001456/WI00145618/VT2017/VL00750/WI00145618_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/35274",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Moët & Chandon",
+"name": "Moet & Chandon, Imperial Rose Brut (Gift Box) NV 酩悅香檳.酩悅不甜粉紅香檳(禮盒)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2667.0,
+"promo_price": 2100.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00057032_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36304",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Moët & Chandon",
+"name": "Moet & Chandon, Imperial Brut (Christmas Limited Edition) NV 酩悅香檳.酩悅不甜香檳(耶誕假期版.裸瓶)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2100.0,
+"promo_price": 1980.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00057033_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36348",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Moët & Chandon",
+"name": "Moet & Chandon, Imperial Brut Party Set (with 2 GlaSSes) NV 酩悅香檳.酩悅不甜香檳派對雙杯組",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2400.0,
+"promo_price": 2230.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00057036_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/38426",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Cambon",
+"name": "Chateau Cambon, Brouilly 2020 康寶酒莊.布依紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 945.0,
+"promo_price": 880.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00055503_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/39965",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Moët & Chandon",
+"name": "Moet & Chandon, Imperial Rose Brut NV 酩悅香檳.酩悅不甜粉紅香檳(裸瓶)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6640.0,
+"promo_price": 6100.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00057002_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/45254",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "波索尼酒莊",
+"name": "Lvnae Bosoni, \"Etichetta Grigia\" Colli di Luni Vermentino 2022 波索尼酒莊.[灰標]維門替諾白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1050.0,
+"promo_price": 870.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/a819c37c-34b9-40d4-88f1-fb47299bfadc.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/45851",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Altesino",
+"name": "Altesino, \"Alte d'Altesi\" Toscana RoSSo 2015 阿堤希諾酒莊.[阿爾特]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1950.0,
+"promo_price": 1600.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/e8585757-a8b5-4cf6-a017-9f05d00ba546.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/45852",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "圖爾麗塔酒莊",
+"name": "Tua Rita, \"Lodano\" Bianco 2023 圖爾麗塔酒莊.[羅達諾]白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2250.0,
+"promo_price": 1850.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/20241009144723_WI00141402_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49361",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "圖爾麗塔酒莊",
+"name": "Tua Rita, \"Per Sempre\" 2022 圖爾麗塔酒莊.[永恆]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 10500.0,
+"promo_price": 8610.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00141407_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49363",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Moët & Chandon",
+"name": "Moet & Chandon, Imperial Brut (Limited Edition) NV 酩悅香檳.酩悅不甜香檳(限定禮盒)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2085.0,
+"promo_price": 1780.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000570/WI00057044/NV/VL00750/WI00057044_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/50608",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Moët & Chandon",
+"name": "Moet & Chandon, \"Moet x Pharrell Williams\" Imperial Brut (Blue) NV 酩悅香檳.[酩悅 x Pharrell Williams]不甜香檳(午夜藍)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2250.0,
+"promo_price": 1990.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000570/WI00057047/WI00057047_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52031",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Moët & Chandon",
+"name": "Moet & Chandon, \"Moet x Pharrell Williams\" Imperial Brut (Gold) NV 酩悅香檳.[酩悅 x Pharrell Williams]不甜香檳(香檳金)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2250.0,
+"promo_price": 1990.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000570/WI00057048/WI00057048_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52032",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Moët & Chandon",
+"name": "Moet & Chandon, \"Moet x Pharrell Williams\" Imperial Brut (Red) NV 酩悅香檳.[酩悅 x Pharrell Williams]不甜香檳(寶石紅)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2250.0,
+"promo_price": 1990.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000570/WI00057049/WI00057049_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52033",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château du Pas d'Ozelle",
+"name": "Chateau du Pas d'Ozelle, Blaye-Cotes de Bordeaux 2022 帕歐澤堡.波爾多布拉伊丘紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 750.0,
+"promo_price": 745.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002977/WI00297701/WI00297701_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54670",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Descendientes de Jose Palacios",
+"name": "Descendientes de Jose Palacios, \"Las Lamas\" 2015 帕拉修繼承者(畢兒若).[樂思蘭]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 5500.0,
+"promo_price": 4750.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00035003_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/16161",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Alvaro Palacios",
+"name": "Alvaro Palacios, \"L'Ermita\" Velles Vinyes 2016 阿瓦羅.帕拉修(普里奧拉).[爾米塔]老藤紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 48000.0,
+"promo_price": 41410.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00032704_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/18879",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "賈可薩酒莊",
+"name": "Bruno Giacosa, Barolo \"Falletto Vigna Le Rocche\" Riserva 2016 布魯諾.賈可薩酒莊.[羅稼園]巴羅洛陳年紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 25010.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000535/WI00053505/VT2016/VL00750/7e3c964d-8334-473c-a48e-d947fd9d47d3.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/31626",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Alvaro Palacios",
+"name": "Alvaro Palacios, \"L'Ermita\" Velles Vinyes 2019 阿瓦羅.帕拉修(普里奧拉).[爾米塔]老藤紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 45000.0,
+"promo_price": 39500.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/7f5cfca1-e349-4e9a-99b9-54d2897bb922.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/39118",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Descendientes de Jose Palacios",
+"name": "Descendientes de Jose Palacios, \"Las Lamas\" 2014 帕拉修繼承者(畢兒若).[樂思蘭]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 5500.0,
+"promo_price": 4750.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00035003_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/39122",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Descendientes de Jose Palacios",
+"name": "Descendientes de Jose Palacios, \"Las Lamas\" 2016 帕拉修繼承者(畢兒若).[樂思蘭]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 5500.0,
+"promo_price": 4750.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00035003_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/39123",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Descendientes de Jose Palacios",
+"name": "Descendientes de Jose Palacios, \"Las Lamas\" 2017 帕拉修繼承者(畢兒若).[樂思蘭]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 5500.0,
+"promo_price": 4750.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00035003_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/39124",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Descendientes de Jose Palacios",
+"name": "Descendientes de Jose Palacios, \"La Faraona\" 2016 帕拉修繼承者(畢兒若).[法羅納]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 38500.0,
+"promo_price": 35170.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00035005_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/39125",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Dom Pérignon",
+"name": "Dom Perignon, Vintage Rose Brut (Gift Box) 2009 香檳王.不甜粉紅年份香檳 (禮盒)",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 17000.0,
+"promo_price": 13900.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000335/WI00033507/VT2009/VL00750/WI00033507_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/44282",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Descendientes de Jose Palacios",
+"name": "Descendientes de Jose Palacios, \"Las Lamas\" 2020 帕拉修繼承者(畢兒若).[樂思蘭]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 5500.0,
+"promo_price": 4750.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00035003_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/44629",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Descendientes de Jose Palacios",
+"name": "Descendientes de Jose Palacios, \"La Faraona\" 2020 帕拉修繼承者(畢兒若).[法羅納]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 38900.0,
+"promo_price": 38870.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00035005_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/44630",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Alvaro Palacios",
+"name": "Alvaro Palacios, \"L'Ermita\" Velles Vinyes 2020 阿瓦羅.帕拉修(普里奧拉).[爾米塔]老藤紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 50000.0,
+"promo_price": 43140.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/7f5cfca1-e349-4e9a-99b9-54d2897bb922.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/44631",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Trapiche",
+"name": "Trapiche, Melodias Sauvignon Blanc 2020 翠帝酒莊.樂曲系列 白蘇維濃白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 600.0,
+"promo_price": 530.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/655b3f84-2415-4663-aa1c-818e849c4223.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/25378",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "圖布夫酒莊",
+"name": "Le Clos du Tue Boeuf, Touraine \"La Guerrerie\" Qvevri Rouge 2015 圖布夫酒莊.都蘭[戰爭]陶甕紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1900.0,
+"promo_price": 1700.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001045/WI00104503/VT2015/VL00750/WI00104503_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36199",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "圖布夫酒莊",
+"name": "Le Clos du Tue Boeuf, \"Rouillon\" Cheverny Rouge 2022 圖布夫酒莊.[胡永]修維尼紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1500.0,
+"promo_price": 1350.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001045/WI00104508/VT2022/VL00750/WI00104508_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/42031",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "吉雍父子酒莊",
+"name": "Jean-Michel Guillon & Fils, Gevrey-Chambertin \"Les Crais\" 2022 尚米歇・吉雍父子酒莊.哲維瑞香貝丹[克雷]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3800.0,
+"promo_price": 3040.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001937/WI00193707/VT2022/VL00750/WI00193707_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/50904",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Rauzan-Segla",
+"name": "Chateau Rauzan-Segla, Chateau Rauzan-Segla 2024 侯松榭格拉堡.侯松榭格拉一軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2746.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000080/WI00008001/VT2024/VL00750/WI00008001_btl_20250526114133642.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52873",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Pavie",
+"name": "Chateau Pavie, Aromes de Pavie 2024 帕彌堡.帕彌二軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2280.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000076/WI00007602/VT2024/VL00750/WI00007602_btl_20250603133816633.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52955",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château le Puy",
+"name": "Chateau le Puy, \"Duc des Nauves\" 2021 樂譜堡.[公爵]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1200.0,
+"promo_price": 980.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001320/WI00132006/VT2021/VL00750/20231110103438_WI00132006_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49051",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "皮耶奈托莊園",
+"name": "Baglio di Pianetto, Frappato Terre Siciliane 2020 皮耶奈托莊園.法帕多紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 950.0,
+"promo_price": 903.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002375/WI00237507/VT2020/VL00750/WI00237507_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49867",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "皮耶奈托莊園",
+"name": "Baglio di Pianetto, \"Shymer\" Terre Siciliane 2019 皮耶奈托莊園.[夏默]西西里紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1720.0,
+"promo_price": 1634.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002375/WI00237513/VT2019/VL00750/WI00237513_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49869",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "皮耶奈托莊園",
+"name": "Baglio di Pianetto, Syrah Sicilia 2021 皮耶奈托莊園.希哈紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 950.0,
+"promo_price": 903.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002375/WI00237515/VT2021/VL00750/WI00237515_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/49871",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "康特諾酒莊",
+"name": "Poderi Aldo Conterno, Barolo \"BuSSia Gran BuSSia\" Riserva 2015 阿爾多.康特諾酒莊.[大布希亞]巴羅洛陳年紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 38500.0,
+"promo_price": 31570.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001413/WI00141308/VT2015/VL00750/WI00141308_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/50765",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "DBR Les Legendes",
+"name": "DBR Les Legendes, Medoc 2020 拉菲傳奇系列.梅多克紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1150.0,
+"promo_price": 900.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/91f64aad-8977-4b61-818b-ce694fcf82ec.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/51152",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Rayas",
+"name": "Chateau Rayas, Chateau des Tours Cotes du Rhone Reserve 2020 海雅堡.圖爾堡 隆河丘紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3800.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001496/WI00149605/VT2020/VL00750/WI00149605_btl_20250225103212803.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/51650",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Rayas",
+"name": "Chateau Rayas, Chateau des Tours Cotes du Rhone Reserve Blanc 2014 海雅堡.圖爾堡 隆河丘白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3600.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001496/WI00149610/WI00149610_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/51651",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Cloudy Bay",
+"name": "Cloudy Bay, \"Te Koko\" Sauvignon Blanc 2023 雲霧之灣酒莊.[蒂蔻蔻]白蘇維濃白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2428.0,
+"promo_price": 1950.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000697/WI00069704/VT2023/VL00750/20250205173835_WI00069704_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/53121",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Sylvie Esmonin",
+"name": "Domaine Sylvie Esmonin, Cote de Nuits Villages 2022 希薇.艾斯莫南酒莊.夜丘村莊級紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1950.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR003012/WI00301204/WI00301204_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/55709",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Caparzo",
+"name": "Caparzo, \"La Casa\" Brunello di Montalcino 2004 卡帕爾佐酒莊.[卡薩園]蒙塔奇諾布魯內洛紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6000.0,
+"promo_price": 5560.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000468/WI00046805/VT2004/VL00750/WI00046805_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/39256",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Caparzo",
+"name": "Caparzo, Brunello di Montalcino Riserva 2006 卡帕爾佐酒莊.蒙塔奇諾布魯內洛 陳年紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 6000.0,
+"promo_price": 5560.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000468/WI00046804/VT2006/VL00750/WI00046804_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/39258",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Caparzo",
+"name": "Caparzo, Brunello di Montalcino Riserva 2016 卡帕爾佐酒莊.蒙塔奇諾布魯內洛 陳年紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3600.0,
+"promo_price": 3340.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000468/WI00046804/VT2016/VL00750/WI00046804_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/39259",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Huet",
+"name": "Domaine Huet, Vouvray \"Le Haut-Lieu\" Premiere Trie Moelleux 2020 愉悅酒莊.梧雷[高地園]初選甜白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4220.0,
+"promo_price": 2950.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002930/WI00293007/WI00293007_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/53484",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Huet",
+"name": "Domaine Huet, Vouvray \"Le Mont\" Moelleux 2020 愉悅酒莊.梧雷[小山園]甜白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4000.0,
+"promo_price": 2650.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002930/WI00293009/WI00293009_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/53487",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "小克萊爵香檳",
+"name": "Champagne Petit Clergoet, \"Cuvee Chevry\" Brut Nature 2022 小克萊爵香檳.[舍夫里園]不甜黑中白香檳",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2200.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002975/WI00297501/WI00297501_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/54628",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Veuve Clicquot",
+"name": "Veuve Clicquot, \"La Grande Dame * Yayoi Kusama\" Brut Millesime 2012 凱歌香檳.[貴婦 * 草間彌生]年份不甜香檳",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 23000.0,
+"promo_price": 14499.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/8a155eff-ba34-4918-b2a5-1de71aa588be.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/23474",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Nicolas Paget",
+"name": "Domaine Nicolas Paget, \"Aborigene\" Pet-Nat Rose NV 尼可拉.帕傑酒莊.[土著]自然粉紅氣泡酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2000.0,
+"promo_price": 1640.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002229/WI00222903/NV/VL00750/WI00222903_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36015",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Nicolas Paget",
+"name": "Domaine Nicolas Paget, \"Aborigene\" Pet-Nat NV 尼可拉.帕傑酒莊.[土著]自然氣泡酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1420.0,
+"promo_price": 1250.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002229/WI00222902/NV/VL00750/WI00222902_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36019",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Nicolas Paget",
+"name": "Domaine Nicolas Paget, Indr & Loire 2018 尼可拉.帕傑酒莊.[小橋]白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2400.0,
+"promo_price": 1980.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00222901_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36020",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "雅拉艾琳酒莊",
+"name": "Yarra Yering, Chardonnay 2018 雅拉艾琳酒莊.夏多內白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3300.0,
+"promo_price": 3230.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000441/WI00044106/VT2018/VL00750/WI00044106_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/36659",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "皮爾香檳",
+"name": "Champagne Joseph Perrier, Cuvee Royale Brut NV 約瑟夫.皮爾香檳.皇家不甜無年份香檳",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2600.0,
+"promo_price": 1580.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000687/WI00068701/NV/VL00750/WI00068701_btl_20250829150610592.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/3929",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Prieure Roch",
+"name": "Domaine Prieure Roch, Vosne-Romanee \"Les Hautes-Maizieres\" 2018 菜刀酒莊.馮內侯瑪內[高地梅澤]紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 31999.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00155902_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/40029",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "費普酒莊",
+"name": "Joseph Phelps Vineyards, \"Insignia\" 2019 約瑟.費普酒莊.[徽章]旗艦紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 9340.0,
+"promo_price": 9100.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000438/WI00043802/VT2019/VL00750/20230926153917_WI00043802_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/42284",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Cos d'Estournel",
+"name": "Chateau Cos d'Estournel, G d'Estournel 2020 愛斯圖內堡.[G]三軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1160.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000055/WI00005505/VT2020/VL00750/WI00005505_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/44122",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "飛行釀酒師酒莊",
+"name": "The Flying Winemaker, Hawke's Bay Syrah 2019 飛行釀酒師酒莊.霍克灣 希哈紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1390.0,
+"promo_price": 1270.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR002279/WI00227904/VT2019/VL00750/WI00227904_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/45830",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Pierre-Yves Colin-Morey,",
+"name": "Domaine Pierre-Yves Colin-Morey, Bourgogne Hautes-Cotes de Beaune \"Au Bout du Monde\" Blanc 2020 科林.莫瑞酒莊.布根地 上伯恩丘[世界盡頭]白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 5250.0,
+"promo_price": 4725.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001232/WI00123218/VT2020/VL00750/WI00123218_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/47707",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Vial-Magneres",
+"name": "Domaine Vial-Magneres, \"Armenns\" Collioure Blanc 2018 瑪格妮耶酒莊.[阿爾門斯]科利烏爾白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1380.0,
+"promo_price": 1100.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00273606_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/47948",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Domaine Billaud-Simon",
+"name": "Domaine Billaud-Simon, Chablis 1er Cru \"Les Vaillons\" 2022 貝雍.西蒙酒莊.夏布利[維雍]一級園白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3400.0,
+"promo_price": 3060.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00201008_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/47989",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "吉雍父子酒莊",
+"name": "Jean-Michel Guillon & Fils, Marsannay \"Les Champs Perdrix\" Blanc 2022 尚米歇・吉雍父子酒莊.馬沙內[香貝德里]白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 2700.0,
+"promo_price": 2160.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR001937/WI00193703/WI00193703_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/50900",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "拉傑拉酒莊",
+"name": "La Gerla, RoSSo di Montalcino 2022 拉傑拉酒莊.蒙塔奇諾紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1900.0,
+"promo_price": 1710.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00287201_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/51113",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "拉傑拉酒莊",
+"name": "La Gerla, Brunello di Montalcino 2019 拉傑拉酒莊.蒙塔奇諾布魯內洛紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3500.0,
+"promo_price": 3150.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/upload/WI00287202_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/51114",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Lafite Rothschild",
+"name": "Chateau Lafite Rothschild, Chateau Lafite Rothschild 2024 拉菲堡.拉菲一軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 15730.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000068/WI00006801/VT2024/VL00750/WI00006801_btl_20250507162402687.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52633",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Cheval Blanc",
+"name": "Chateau Cheval Blanc, Chateau Cheval Blanc 2024 白馬堡.白馬一軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 14696.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000433/WI00043301/VT2024/VL00750/WI00043301_btl_20250508091703071.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52639",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Malescot Saint Exupery",
+"name": "Chateau Malescot Saint Exupery, Chateau Malescot Saint-Exupery 2024 馬勒斯考堡.馬勒斯考一軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 1656.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000145/WI00014501/VT2024/VL00750/WI00014501_btl_20250519115319136.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52766",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Pichon Baron",
+"name": "Chateau Pichon Baron, Chateau Pichon Baron 2024 碧尚男爵堡.碧尚男爵一軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 4440.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000576/WI00057601/VT2024/VL00750/WI00057601_btl_20250520170105381.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52805",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "Château Les Carmes Haut-Brion",
+"name": "Chateau Les Carmes Haut-Brion, Chateau Les Carmes Haut-Brion 2024 卡門歐布里雍堡.卡門歐比隆一軍紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 3360.0,
+"promo_price": null,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000596/WI00059601/VT2024/VL00750/WI00059601_btl_20250520171813846.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/52808",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "格力亞朵酒莊",
+"name": "Gianni Gagliardo, Dolce 3 Brachetto RoSSo NV 吉亞尼.格力亞朵酒莊.D3系列 布拉切托甜紅酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 380.0,
+"promo_price": 330.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000659/WI00065914/NV/VL00750/WI00065914_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/35505",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
+"brand": "格力亞朵酒莊",
+"name": "Gianni Gagliardo, Dolce 3 Moscato NV 吉亞尼.格力亞朵酒莊.D3系列 蜜思嘉甜白酒",
+"volume_ml": 750.0,
+"abv": null,
+"list_price": 360.0,
+"promo_price": 310.0,
+"currency": "TWD",
+"stock": "有貨",
+"image": "https://www.icheers.tw/fileserver/Upload/DomaineData/WR000659/WI00065913/NV/VL00750/WI00065913_btl.jpg",
+"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/35516",
+"extra": {
+"no_abv": 1
+}
+},
+{
+"site": "icheers",
 "brand": "Allegrini",
 "name": "Allegrini, Poggio al Tesoro \"Mediterra\" Toscana 2019 亞樂格尼酒莊.祕寶之丘系列[地中海]紅酒",
 "volume_ml": 750.0,
@@ -146109,22 +149778,6 @@
 "stock": "有貨",
 "image": "https://www.icheers.tw/fileserver/upload/WI00246902_btl.jpg",
 "url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/41985",
-"extra": {
-"no_abv": 1
-}
-},
-{
-"site": "icheers",
-"brand": "iCheers",
-"name": "iCheers禮品, 二入精裝提袋",
-"volume_ml": 750.0,
-"abv": null,
-"list_price": null,
-"promo_price": null,
-"currency": "TWD",
-"stock": "有貨",
-"image": "https://www.icheers.tw/fileserver/upload/cd8c97eb-7ce7-4826-b696-1a89ef5df365.jpg",
-"url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/42251",
 "extra": {
 "no_abv": 1
 }
