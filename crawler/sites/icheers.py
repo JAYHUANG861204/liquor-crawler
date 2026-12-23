@@ -31,7 +31,7 @@ BASE = "https://www.icheers.tw"
 # 只抓葡萄酒（2026/12 使用者要求）
 SITEMAPS = ["sitemap_Wine01.xml", "sitemap_Wine02.xml", "sitemap_Wine03.xml"]
 NOTE = ""   # 給狀態列看的說明（網站地圖共幾個、這次開幾個）
-MAX_PER_RUN = 2500   # 自己電腦跑：約 1.5 秒一頁，2500 頁約 1 小時；全部商品幾天內輪完
+MAX_PER_RUN = 2500   # （舊做法用）自己電腦跑：約 1.5 秒一頁，2500 頁約 1 小時；全部商品幾天內輪完
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 DETAIL_RE = re.compile(r"/iCheers/m?(Wine|Spirits|Sake|Beer)/WineDetail/wine_detail/(\d+)", re.I)
 
@@ -42,9 +42,31 @@ def is_wine(url: str | None) -> bool:
     return bool(m) and m.group(1).lower() == "wine"
 
 
+# 只抓這些品牌（2026/12/23 使用者指定）：iCheers 的酒莊頁代碼 → 顯示用品牌名
+WINERIES = {
+    "WR000868": "Penfolds",
+    "WR001150": "Beaulieu Vineyard",
+    "WR000536": "Beringer",
+    "WR000108": "Stag's Leap Wine Cellars",
+    "WR000231": "Armand de Brignac",
+    "WR000335": "Dom Pérignon",
+    "WR000570": "Moët & Chandon",
+    "WR000571": "Veuve Clicquot",
+    "WR000697": "Cloudy Bay",
+    "WR001175": "Ruinart",
+    "WR000693": "Krug",
+}
+# 舊資料、舊版電腦上傳的：用品名判斷是不是這些品牌
+BRAND_RE = re.compile(
+    r"penfolds|奔富|beaulieu vineyard|美麗莊園|beringer|貝林格|stag.?s leap wine cellars|鹿躍|"
+    r"armand de brignac|黑桃王牌|dom p[eé]rignon|香檳王|mo[eë]t\s*(?:&|et)\s*chandon|酩悅|"
+    r"veuve clicquot|凱歌|cloudy bay|雲霧之灣|ruinart|胡伊納|\bkrug\b|庫克香檳", re.I)
+
+
 def wine_only(products: list[dict]) -> list[dict]:
-    """拿掉 iCheers 的非葡萄酒（舊資料、或還沒更新程式的電腦上傳的）。其他網站不動。"""
-    return [p for p in products if p.get("site") != SITE or is_wine(p.get("url"))]
+    """iCheers 只留葡萄酒、而且是指定品牌（舊資料、或還沒更新程式的電腦上傳的也會拿掉）。其他網站不動。"""
+    return [p for p in products if p.get("site") != SITE
+            or (is_wine(p.get("url")) and BRAND_RE.search(p.get("name") or ""))]
 
 
 def sitemap_list(s) -> list[str]:
@@ -118,7 +140,8 @@ def _neg(lastmod: str) -> str:
     return "".join(chr(0x7f - ord(c)) for c in (lastmod or "0000"))
 
 
-def crawl(limit: int | None = None) -> list[Product]:
+def crawl_sitemap(limit: int | None = None) -> list[Product]:
+    """（舊做法，已不用）網站地圖輪流抓全部葡萄酒。"""
     s = session()
     urls = sitemap_urls(s)
     if not urls:
@@ -194,6 +217,71 @@ def crawl(limit: int | None = None) -> list[Product]:
             out.append(Product(**{k: v for k, v in old.items() if k in Product.__dataclass_fields__}))
     save_state(SITE, state)
     log.info("iCheers 這次新抓 %d 筆，合計 %d 筆", len(fresh), len(out))
+    return out
+
+
+WINERY_URL = BASE + "/iCheers/Wine/WineDetail/winery_intro/{code}"
+WINERY_ID = re.compile(r"winery_intro/(WR\d{6})")
+
+
+def winery_product_ids(s, code: str) -> list[str]:
+    """酒莊頁（robots.txt 允許）下方列出這個酒莊的酒款，預設只列有庫存的；有分頁 …/WRxxxxxx/2。"""
+    ids, page = [], 1
+    while page <= 20:
+        url = WINERY_URL.format(code=code) + ("" if page == 1 else f"/{page}")
+        soup = BeautifulSoup(get(s, url).text, "html.parser")
+        for a in soup.find_all("a", href=True):
+            m = DETAIL_RE.search(a["href"])
+            if m and is_wine(a["href"]) and m.group(2) not in ids:
+                ids.append(m.group(2))
+        has_next = any(re.search(rf"winery_intro/{code}/{page + 1}\b", a["href"]) for a in soup.find_all("a", href=True))
+        time.sleep(random.uniform(1.5, 3.0))
+        if not has_next:
+            break
+        page += 1
+    return ids
+
+
+def crawl(limit: int | None = None) -> list[Product]:
+    """只抓指定品牌：打開每個酒莊頁拿到酒款編號，再打開每個商品頁。一次約 100 頁、幾分鐘。"""
+    global NOTE
+    s = session()
+    todo: dict[str, str] = {}
+    for code, brand in WINERIES.items():
+        try:
+            for pid in winery_product_ids(s, code):
+                todo.setdefault(pid, code)
+        except Exception as e:  # noqa: BLE001
+            log.warning("iCheers 酒莊頁失敗 %s（%s）：%s", code, brand, e)
+    log.info("iCheers 指定 %d 個品牌，共 %d 個酒款頁", len(WINERIES), len(todo))
+    if not todo:
+        raise RuntimeError("iCheers 酒莊頁都讀不到")
+    out, no_price, other = [], 0, 0
+    for i, (pid, code) in enumerate(todo.items(), 1):
+        if limit and len(out) >= limit:
+            break
+        url = f"{BASE}/iCheers/Wine/WineDetail/wine_detail/{pid}"
+        try:
+            r = s.get(url, timeout=30)
+            time.sleep(random.uniform(1.5, 3.0))
+            r.raise_for_status()
+        except Exception as e:  # noqa: BLE001
+            log.warning("iCheers 商品頁失敗 %s：%s", url, str(e)[:120])
+            continue
+        m = WINERY_ID.search(r.text)          # 商品頁上的酒莊連結：確認真的是這幾個酒莊的酒
+        if m and m.group(1) not in WINERIES:
+            other += 1
+            continue
+        p = parse_product(r.text, url)
+        if not p or not (p.list_price or p.promo_price):
+            no_price += 1
+            continue
+        p.brand = WINERIES[code]
+        p.extra = dict(p.extra or {}, brand_field=WINERIES[code])
+        out.append(p)
+    NOTE = (f"只抓指定 {len(WINERIES)} 個品牌的葡萄酒；酒莊頁共 {len(todo)} 個酒款，"
+            f"有價格 {len(out)} 個（沒標價 {no_price} 個不放進網頁）")
+    log.info("iCheers %s", NOTE)
     return out
 
 
