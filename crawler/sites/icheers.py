@@ -56,7 +56,7 @@ WINERIES = {
     "WR001175": "Ruinart",
     "WR000693": "Krug",
 }
-# 舊資料、舊版電腦上傳的：用品名判斷是不是這些品牌
+# 用品名判斷是不是這些品牌（這些品牌以這次抓到的為準，其他品牌的舊資料原樣保留）
 BRAND_RE = re.compile(
     r"penfolds|奔富|beaulieu vineyard|美麗莊園|beringer|貝林格|stag.?s leap wine cellars|鹿躍|"
     r"armand de brignac|黑桃王牌|dom p[eé]rignon|香檳王|mo[eë]t\s*(?:&|et)\s*chandon|酩悅|"
@@ -64,9 +64,9 @@ BRAND_RE = re.compile(
 
 
 def wine_only(products: list[dict]) -> list[dict]:
-    """iCheers 只留葡萄酒、而且是指定品牌（舊資料、或還沒更新程式的電腦上傳的也會拿掉）。其他網站不動。"""
-    return [p for p in products if p.get("site") != SITE
-            or (is_wine(p.get("url")) and BRAND_RE.search(p.get("name") or ""))]
+    """拿掉 iCheers 的非葡萄酒（舊資料、或還沒更新程式的電腦上傳的）。其他網站不動。
+    （其他品牌的葡萄酒舊資料保留在網頁上，只是不再更新）"""
+    return [p for p in products if p.get("site") != SITE or is_wine(p.get("url"))]
 
 
 def sitemap_list(s) -> list[str]:
@@ -279,8 +279,21 @@ def crawl(limit: int | None = None) -> list[Product]:
         p.brand = WINERIES[code]
         p.extra = dict(p.extra or {}, brand_field=WINERIES[code])
         out.append(p)
-    NOTE = (f"只抓指定 {len(WINERIES)} 個品牌的葡萄酒；酒莊頁共 {len(todo)} 個酒款，"
-            f"有價格 {len(out)} 個（沒標價 {no_price} 個不放進網頁）")
+    if not out:
+        raise RuntimeError("指定品牌一筆都沒抓到")
+    # 網頁上原本的 iCheers 資料保留（其他品牌不再更新，但不刪）；指定品牌以這次抓到的為準
+    fresh_ids = {DETAIL_RE.search(p.url).group(2) for p in out if p.url and DETAIL_RE.search(p.url)}
+    kept = 0
+    for old in previous_products(SITE):
+        m = DETAIL_RE.search(old.get("url") or "")
+        if not m or not is_wine(old.get("url")) or m.group(2) in fresh_ids:
+            continue
+        if BRAND_RE.search(old.get("name") or ""):     # 指定品牌但這次酒莊頁沒列（沒庫存）：拿掉
+            continue
+        out.append(Product(**{k: v for k, v in old.items() if k in Product.__dataclass_fields__}))
+        kept += 1
+    NOTE = (f"只更新指定 {len(WINERIES)} 個品牌的葡萄酒（酒莊頁 {len(todo)} 個酒款，有價格 {len(out) - kept} 個）；"
+            f"其他品牌 {kept} 筆沿用之前的資料")
     log.info("iCheers %s", NOTE)
     return out
 

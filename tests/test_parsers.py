@@ -398,6 +398,6 @@ def test_icheers_wine_only():
             {"site": "icheers", "url": w, "name": "Clos du Val Napa 紅酒"},
             {"site": "icheers", "url": "https://www.icheers.tw/iCheers/Spirits/WineDetail/wine_detail/12206", "name": "威士忌"},
             {"site": "my9", "url": "https://www.my9.com.tw/products/x", "name": "威士忌"}]
-    assert [r["name"] for r in icheers.wine_only(rows)] == ["Penfolds, Bin 389 紅酒", "威士忌"]   # iCheers 只留指定品牌的葡萄酒；其他網站不動
+    assert [r["name"] for r in icheers.wine_only(rows)] == ["Penfolds, Bin 389 紅酒", "Clos du Val Napa 紅酒", "威士忌"]   # 只拿掉 iCheers 非葡萄酒；其他網站不動
     kept, _ = clean_all([dict(r, brand="X", list_price=1000) for r in rows])
     assert not any(r["site"] == "icheers" and "Spirits" in r["url"] for r in kept)
