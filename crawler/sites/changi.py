@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import re
+import time
 
 from ..common import Product, parse_volume, parse_abv, split_prices, log, mark_abv_checked, carry_abv
 from ..browser import browser, open_page, scroll_and_more, extract_cards, prices_in, stock_in, text_lines
@@ -55,12 +56,30 @@ def diagnose() -> list[Product]:
     return [Product(**{k: v for k, v in o.items() if k in Product.__dataclass_fields__}) for o in previous_products(SITE)]
 
 
+def blocked_text(title: str, text: str) -> bool:
+    return bool(re.search(r"request could not be satisfied|request blocked|403 ERROR|access denied", f"{title} {text[:600]}", re.I))
+
+
+def is_blocked(page) -> bool:
+    try:
+        return blocked_text(page.title(), page.evaluate("() => document.body ? document.body.innerText : ''"))
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def crawl(limit: int | None = None) -> list[Product]:
     import os
     if "changi" in (os.environ.get("DIAG") or "").split(","):
         return diagnose()
     with browser() as ctx:
         page = open_page(ctx, URL, wait_ms=4000)
+        if is_blocked(page):          # 2026/12/23：網站回 403 Request blocked，等 5 分鐘只再試一次，不硬闖
+            log.warning("changi 被網站拒絕連線（403），5 分鐘後再試一次")
+            page.close()
+            time.sleep(300)
+            page = open_page(ctx, URL, wait_ms=4000)
+            if is_blocked(page):
+                raise RuntimeError("網站暫時拒絕連線（403），下次排程再試")
         ensure_traveller(page)
         rounds = MAX_LOAD_MORE if not limit else max(1, limit // 48 + 1)
         scroll_and_more(page, max_rounds=rounds)

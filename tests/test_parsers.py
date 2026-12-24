@@ -414,3 +414,9 @@ def test_icheers_name_with_dash():
         assert p and c in p.name and "2015" in p.name and "iCheers" not in p.name
         names.add(p.name)
     assert len(names) == 2
+
+
+def test_changi_blocked_page():
+    from crawler.sites.changi import blocked_text
+    assert blocked_text("ERROR: The request could not be satisfied", "403 ERROR Request blocked.")
+    assert not blocked_text("Wine & Spirits | iShopChangi", "HIBIKI 12 YEAR OLD 700ML 43% S$238.60")
