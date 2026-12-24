@@ -53,9 +53,10 @@ main{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px) 48px}
 .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:10px}
 .meta h2{font-size:20px;margin:0}
 .note{font-size:13px;color:var(--mute)}
-.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:12px;overflow:clip}
 table{width:100%;border-collapse:collapse;font-size:15px}
 th{background:light-dark(#f3eced,#261d20);text-align:left;font-weight:700;font-size:13px;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none}
+thead th{position:sticky;top:0;z-index:3;box-shadow:0 1px 0 var(--line),0 4px 8px #0000000f}   /* 往下捲時表頭固定在最上面 */
 th[data-k]:not([data-k=img]){cursor:pointer}
 th[data-k]:not([data-k=img]):hover{background:light-dark(#eadfe1,#30252a)}
 th[data-k]:not([data-k=img])::after{content:"⇅";margin-left:6px;opacity:.35;font-size:12px}
