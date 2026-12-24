@@ -110,6 +110,20 @@ details li{margin:6px 0;font-size:15px}
 .lb-note{font-size:13px;color:var(--mute);margin:8px 0 0}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.stack td.n{text-align:start}}
 @media(prefers-reduced-motion:no-preference){tbody tr{animation:in .25s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+/* 電腦／平板：上方（標題、篩選、網站頁籤、筆數、表頭）全部不動，只有商品清單自己捲動。手機畫面太小，維持整頁捲動 */
+@media(min-width:768px) and (min-height:560px){
+  body:not(.locked){height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+  header.band{flex:none;padding-top:14px;padding-bottom:32px}
+  header.band h1{display:inline-block;font-size:26px;margin:0 14px 0 0}
+  header.band .sub{display:inline-block;font-size:14px;margin:0 0 10px}
+  .ctl{grid-template-columns:repeat(4,1fr)}
+  main{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;padding-bottom:12px}
+  .sites{flex:none;margin-bottom:12px}
+  .meta{flex:none;margin-bottom:8px}
+  #list{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;border-radius:12px}
+  #list .sheet{min-width:900px}   /* 平板較窄時可左右滑，不會切掉價格 */
+  #list:focus-visible{outline:3px solid var(--band2);outline-offset:2px}
+}
 /* 驗證碼畫面 */
 .locked>*:not(#gate):not(script){display:none!important}
 #gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px 16px;background:linear-gradient(160deg,var(--band),var(--band2));color:#fff}
@@ -140,6 +154,7 @@ details li{margin:6px 0;font-size:15px}
   <div class="sites" id="sites"></div>
   <div class="meta"><h2 id="cnt">載入中…</h2>
     <div class="tools"><span class="note" id="sortNote">點欄位標題可排序（價格依台幣約略換算）</span><a class="btn" href="products.xlsx">下載 Excel</a></div></div>
+  <div id="list" tabindex="0" role="region" aria-label="商品清單">
   <div class="sheet"><table class="stack" id="tbl">
     <thead><tr><th data-k="img">商品圖片</th><th data-k="brand">品牌</th><th data-k="name">品名</th><th data-k="volume_ml" class="n">容量</th><th data-k="abv" class="n">酒精濃度</th><th data-k="list_price" class="n">訂價</th><th data-k="promo_price" class="n">促銷價</th><th data-k="stock">庫存</th></tr></thead>
     <tbody id="rows"></tbody>
@@ -148,6 +163,7 @@ details li{margin:6px 0;font-size:15px}
     <summary>各網站抓取狀態</summary>
     <ul id="notes"></ul>
   </details>
+  </div>
 </main>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="商品圖片">
   <div class="lb-box">
@@ -196,7 +212,7 @@ const fillSites=()=>{
     const stale=!s.count||age>3||s.status==='error'||s.status==='empty';   // 超過 3 天沒更新、失敗或沒資料：橘點
     return tab(s.id,s.name,s.count||0,stale,`${lbl}・更新：${fmtTime(s.last_success)}`)}).join('');
   $('notes').innerHTML=Object.values(SITES).map(s=>`<li><b>${esc(s.name)}</b>（${esc(s.how)}）：${esc(s.message||'—')}・最後更新 ${esc(fmtTime(s.last_success))}</li>`).join('');
-  document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{st.site=c.dataset.k;show=PAGE;fillBrands();render()}));
+  document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{st.site=c.dataset.k;show=PAGE;$('list').scrollTop=0;fillBrands();render()}));
 };
 const fillBrands=()=>{
   const bs=[...new Set(D.filter(r=>!st.site||r.site===st.site).map(r=>r.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'en'));
@@ -232,16 +248,16 @@ const render=()=>{
   document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===st.site));
   try{localStorage.setItem('lq',JSON.stringify(st))}catch(e){}
 };
-$('fSite').addEventListener('change',e=>{st.site=e.target.value;show=PAGE;fillBrands();render()});
-$('fBrand').addEventListener('change',e=>{st.brand=e.target.value;show=PAGE;render()});
-$('fQ').addEventListener('input',()=>{show=PAGE;render()});$('fOnly').addEventListener('change',render);
+$('fSite').addEventListener('change',e=>{st.site=e.target.value;show=PAGE;$('list').scrollTop=0;fillBrands();render()});
+$('fBrand').addEventListener('change',e=>{st.brand=e.target.value;show=PAGE;$('list').scrollTop=0;render()});
+$('fQ').addEventListener('input',()=>{show=PAGE;$('list').scrollTop=0;render()});$('fOnly').addEventListener('change',()=>{show=PAGE;$('list').scrollTop=0;render()});
 $('moreBtn').addEventListener('click',()=>{show+=PAGE;render()});
 document.querySelectorAll('th[data-k]').forEach(th=>{
   if(th.dataset.k==='img')return;
   th.tabIndex=0;th.title='點一下排序';
   const go=()=>{const k=th.dataset.k;
     if(sortK!==k){sortK=k;sortDir=1}else if(sortDir===1){sortDir=-1}else{sortK=null;sortDir=1}
-    st.sortK=sortK;st.sortDir=sortDir;show=PAGE;render()};
+    st.sortK=sortK;st.sortDir=sortDir;show=PAGE;$('list').scrollTop=0;render()};
   th.addEventListener('click',go);th.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});
 });
 if(st.sortK&&LABEL[st.sortK]){sortK=st.sortK;sortDir=st.sortDir===-1?-1:1}
