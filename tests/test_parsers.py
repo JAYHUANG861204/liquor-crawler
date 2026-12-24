@@ -401,3 +401,16 @@ def test_icheers_wine_only():
     assert [r["name"] for r in icheers.wine_only(rows)] == ["Penfolds, Bin 389 紅酒", "Clos du Val Napa 紅酒", "威士忌"]   # 只拿掉 iCheers 非葡萄酒；其他網站不動
     kept, _ = clean_all([dict(r, brand="X", list_price=1000) for r in rows])
     assert not any(r["site"] == "icheers" and "Spirits" in r["url"] for r in kept)
+
+
+def test_icheers_name_with_dash():
+    from crawler.sites.icheers import parse_product, cut_site_name
+    assert cut_site_name("Dom Perignon Brut 2015 香檳王 | iCheers愛酒窩") == "Dom Perignon Brut 2015 香檳王"
+    names = set()
+    for c in ("Green", "Purple"):
+        t = f'Veuve Clicquot, "La Grande Dame" Brut (Gift Box - {c}) 2015 凱歌香檳.[貴婦]年份不甜香檳 iCheers愛酒窩 ─ 讓你窩在家就能享受葡萄酒'
+        h = f"<html><head><meta property='og:title' content='{t}'><title>{t}</title></head><body><div>750ml</div><div>單價 $ 7,380</div></body></html>"
+        p = parse_product(h, "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/1")
+        assert p and c in p.name and "2015" in p.name and "iCheers" not in p.name
+        names.add(p.name)
+    assert len(names) == 2

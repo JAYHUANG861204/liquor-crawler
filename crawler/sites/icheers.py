@@ -315,6 +315,11 @@ def en_belongs(en: str, title: str) -> bool:
     return bool(words) and any(w.lower() in low for w in words)
 
 
+def cut_site_name(title: str) -> str:
+    """只切掉標題後面的網站名稱。品名本身常有「 - 」（Gift Box - Purple、Bin 144 - Yattarna），不能從那裡切。"""
+    return clean(re.split(r"\s*[|｜]\s*|\s*[-–─]?\s*iCheers", title, maxsplit=1, flags=re.I)[0])
+
+
 def parse_product(html: str, url: str) -> Product | None:
     soup = BeautifulSoup(html, "html.parser")
     for t in soup(["script", "style", "noscript"]):
@@ -323,7 +328,7 @@ def parse_product(html: str, url: str) -> Product | None:
     flat = clean(text)
     sample(SITE, url, flat)
     title = _meta(soup, "og:title") or (soup.title.get_text() if soup.title else "")
-    title = clean(re.split(r"\s[|｜\-–]\s|｜", title)[0])
+    title = cut_site_name(title)
     title = SLOGAN.sub("", title).strip()
     h1 = soup.find(["h1", "h2"])
     zh = clean(h1.get_text()) if h1 else ""
