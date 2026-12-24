@@ -109,10 +109,22 @@ details li{margin:6px 0;font-size:15px}
 .lb-note{font-size:13px;color:var(--mute);margin:8px 0 0}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.stack td.n{text-align:start}}
 @media(prefers-reduced-motion:no-preference){tbody tr{animation:in .25s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+/* 驗證碼畫面 */
+.locked>*:not(#gate):not(script){display:none!important}
+#gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px 16px;background:linear-gradient(160deg,var(--band),var(--band2));color:#fff}
+#gate form{width:min(100%,340px);display:grid;gap:14px}
+#gate h1{margin:0}#gate label{font-size:15px}
+#gate input{width:100%}
+#gate button{font:inherit;font-weight:700;min-height:46px;border:0;border-radius:8px;background:#fff;color:#5a1424;cursor:pointer}
+#gate button:disabled{opacity:.6;cursor:wait}
+#gateMsg{margin:0;min-height:1.55em;font-size:15px;color:#ffd9a8}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
-<body>
+<body class="locked">
+<div id="gate"><form id="gateForm"><h1>酒類比價</h1><label for="gateIn">請輸入驗證碼</label>
+<input id="gateIn" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false" required>
+<button id="gateBtn">進入</button><p id="gateMsg" role="alert"></p></form></div>
 <header class="band">
   <h1>酒類比價表</h1>
   <p class="sub" id="sub">各酒類網站的商品、容量、濃度、價格與庫存，每天自動更新。</p>
@@ -258,6 +270,7 @@ document.addEventListener('keydown',e=>{if($('lb').hidden)return;
   if(e.key==='Escape')lbClose();
   else if(e.key==='ArrowLeft'&&!$('lbPrev').hidden)$('lbPrev').click();
   else if(e.key==='ArrowRight'&&!$('lbNext').hidden)$('lbNext').click()});
+const start=()=>{
 // 本機報表（report.html）把資料直接放在網頁裡；網站版則從 data/ 讀取
 (window.__PRODUCTS__&&window.__SITES__?Promise.resolve([window.__PRODUCTS__,window.__SITES__]):
  Promise.all([fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()),fetch('data/sites.json',{cache:'no-store'}).then(r=>r.json())]))
@@ -269,6 +282,26 @@ s.sites=s.sites.filter(x=>x.name);   // 舊版程式上傳時可能夾帶已移�
   SITES=Object.fromEntries(s.sites.map(x=>[x.id,x]));$('sub').textContent=`${s.sites.length} 個酒類網站，共 ${p.length.toLocaleString('en')} 件商品。最後更新：${fmtTime(s.updated)}`;
   if(st.site&&!SITES[st.site])st.site='';fillSites();fillBrands();render()})
 .catch(e=>{$('cnt').textContent='資料載入失敗';$('rows').innerHTML=`<tr><td colspan="8" class="empty">讀不到 data/products.json：${esc(e.message)}</td></tr>`});
+};
+// 驗證碼：網頁裡只放雜湊值，不放驗證碼本身。同一個分頁重新整理不用再輸入，關掉再開要重新輸入
+// 注意：這只擋開網頁的人；GitHub 專案是公開的，data/ 裡的檔案仍可直接下載
+const GATE={salt:'6863ac3e4d27cd8818582a01fd96fd9f',hash:'2c6b56c2044e6e5145482f00f0c119fc4756fd552ca004018bf9b595eec3e451'};
+const unlock=()=>{document.body.classList.remove('locked');$('gate').remove();start()};
+let passed=false;try{passed=sessionStorage.getItem('lqGate')===GATE.hash}catch(e){}
+if(passed)unlock();else{
+  $('gateIn').focus();
+  $('gateForm').addEventListener('submit',async e=>{e.preventDefault();
+    const msg=$('gateMsg'),btn=$('gateBtn');msg.textContent='';btn.disabled=true;
+    try{
+      const key=await crypto.subtle.importKey('raw',new TextEncoder().encode($('gateIn').value.trim()),'PBKDF2',false,['deriveBits']);
+      const salt=Uint8Array.from(GATE.salt.match(/../g),x=>parseInt(x,16));
+      const bits=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt,iterations:600000},key,256);
+      const hex=[...new Uint8Array(bits)].map(x=>x.toString(16).padStart(2,'0')).join('');
+      if(hex===GATE.hash){try{sessionStorage.setItem('lqGate',hex)}catch(e){}unlock();return}
+      msg.textContent='驗證碼不正確，請再輸入一次';$('gateIn').select();
+    }catch(err){msg.textContent='這個瀏覽器無法驗證，請改用新版 Chrome 或 Edge'}
+    btn.disabled=false});
+}
 }
 </script>
 </body>
