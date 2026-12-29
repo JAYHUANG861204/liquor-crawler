@@ -14,8 +14,8 @@ from .common import session
 
 log = logging.getLogger("crawler")
 
-HEAD = ["商品圖片", "網站", "品牌", "品名", "容量", "酒精濃度", "訂價", "促銷價", "幣別", "庫存", "商品連結"]
-WIDTH = [12, 16, 20, 50, 10, 10, 11, 11, 7, 10, 14]
+HEAD = ["商品圖片", "網站", "品牌", "品名", "容量", "酒精濃度", "訂價", "促銷價", "幣別", "庫存", "商品連結", "備註"]
+WIDTH = [12, 16, 20, 50, 10, 10, 11, 11, 7, 10, 14, 24]
 THUMB = 72  # 縮圖像素
 
 
@@ -77,6 +77,8 @@ def write(products: list[dict], site_names: dict[str, str], path: str, images: b
                 cell.number_format = "#,##0.##"
         if p.get("image") and p["image"] not in thumbs and len(p["image"]) < 2000:
             ws.cell(row=r, column=1).hyperlink = p["image"]
+        if (p.get("extra") or {}).get("old_date"):
+            ws.cell(row=r, column=12, value=f"舊資料，{p['extra']['old_date']} 抓取")
         if p.get("url") and len(p["url"]) < 2000:
             ws.cell(row=r, column=11).hyperlink = p["url"]
             ws.cell(row=r, column=11).font = Font(color="0563C1", underline="single")

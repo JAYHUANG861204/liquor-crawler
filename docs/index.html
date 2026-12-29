@@ -124,6 +124,7 @@ details li{margin:6px 0;font-size:15px}
   #list .sheet{min-width:900px}   /* 平板較窄時可左右滑，不會切掉價格 */
   #list:focus-visible{outline:3px solid var(--band2);outline-offset:2px}
 }
+.name .old{display:inline-block;margin:3px 0 0;padding:0 7px;font-size:12px;line-height:19px;border-radius:10px;background:#fff0dc;color:#8a4b00;border:1px solid #efc98f;white-space:nowrap}
 /* 驗證碼畫面 */
 .locked>*:not(#gate):not(script){display:none!important}
 #gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px 16px;background:linear-gradient(160deg,var(--band),var(--band2));color:#fff}
@@ -147,7 +148,7 @@ details li{margin:6px 0;font-size:15px}
     <label>網站<select id="fSite"></select></label>
     <label>品牌（英文為主）<select id="fBrand"></select></label>
     <label>關鍵字<input id="fQ" type="search" placeholder="例如 12Y、Gin、香檳"></label>
-    <label>只看<select id="fOnly"><option value="">全部商品</option><option value="promo">有促銷價</option><option value="instock">排除缺貨</option></select></label>
+    <label>只看<select id="fOnly"><option value="">全部商品</option><option value="promo">有促銷價</option><option value="instock">排除缺貨</option><option value="fresh">排除舊資料</option></select></label>
   </div>
 </header>
 <main>
@@ -183,6 +184,9 @@ const TWD={TWD:1,SGD:24,HKD:4.1,CNY:4.4,USD:32};
 // 酒精濃度空白時的說明：整個網站都沒寫（MY9、夏朵），或打開過商品頁確認沒寫（extra.no_abv）
 const NO_ABV_SITE=new Set(['my9','chateaux']);
 const abvCell=r=>r.abv!=null?esc(r.abv)+'%':(NO_ABV_SITE.has(r.site)||r.extra?.no_abv)?'<span class="na nt">網站未標示</span>':'<span class="na">—</span>';
+// 舊資料：這個品牌不再更新，價格、庫存停在 old_date 那天
+const oldTag=r=>{const d=r.extra?.old_date;if(!d)return'';const [y,m,dd]=d.split('-');
+  return `<span class="old" title="這筆不再更新，價格和庫存可能已改變，請以官網為準">舊資料・${+y}/${+m}/${+dd} 抓取</span>`};
 const LABEL={brand:'品牌',name:'品名',volume_ml:'容量',abv:'酒精濃度',list_price:'訂價',promo_price:'促銷價',stock:'庫存'};
 const sortVal=(r,k)=>{
   if(k==='list_price'||k==='promo_price'){const v=r[k];return v==null||!v?null:v*(TWD[r.currency]||1)}
@@ -229,7 +233,7 @@ const render=()=>{
   const qs=fold($('fQ').value).split(/\s+/).filter(Boolean),only=$('fOnly').value;
   let rows=D.filter(r=>(!st.site||r.site===st.site)&&(!st.brand||r.brand===st.brand)
     &&qs.every(w=>(r._s??=fold((r.brand||'')+' '+(r.name||''))).includes(w))
-    &&(only!=='promo'||r.promo_price!=null)&&(only!=='instock'||r.stock!=='缺貨'));
+    &&(only!=='promo'||r.promo_price!=null)&&(only!=='instock'||r.stock!=='缺貨')&&(only!=='fresh'||!r.extra?.old_date));
   if(sortK)rows.sort((a,b)=>{const x=sortVal(a,sortK),y=sortVal(b,sortK);if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;return(typeof x==='number'?x-y:String(x).localeCompare(String(y),'zh-Hant'))*sortDir});
   document.querySelectorAll('th[data-k]').forEach(th=>{if(th.dataset.k===sortK)th.setAttribute('aria-sort',sortDir>0?'ascending':'descending');else th.removeAttribute('aria-sort')});
   $('sortNote').textContent=sortK?`依「${LABEL[sortK]}」${sortDir>0?'由小到大':'由大到小'}排序・再點一次反轉，點第三次取消`:'點欄位標題可排序（價格依台幣約略換算）';
@@ -242,7 +246,7 @@ const render=()=>{
     const nm=url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(r.name)}</a>`:esc(r.name);
     const hasP=r.promo_price!=null&&r.list_price!=null&&r.promo_price<r.list_price;
     const sc=r.stock?(/缺貨|少量|Few/i.test(r.stock)?'warn':'ok'):'';
-    return `<tr><td class="img">${im}</td><td class="brand">${esc(r.brand)}</td><td class="name">${nm}<span class="site">${esc(SITES[r.site]?.name||r.site)}</span></td>
+    return `<tr><td class="img">${im}</td><td class="brand">${esc(r.brand)}</td><td class="name">${nm}<span class="site">${esc(SITES[r.site]?.name||r.site)}</span>${oldTag(r)}</td>
     <td class="n">${r.volume_ml?esc(r.volume_ml)+' ml':'<span class="na">—</span>'}</td><td class="n">${abvCell(r)}</td>
     <td class="n ${hasP?'strike':''}">${money(r.list_price,r.currency)}</td><td class="n ${r.promo_price!=null?'promo':''}">${money(r.promo_price,r.currency)}</td>
     <td class="stock ${sc}">${r.stock?esc(r.stock):'<span class="na">—</span>'}</td></tr>`}).join('')

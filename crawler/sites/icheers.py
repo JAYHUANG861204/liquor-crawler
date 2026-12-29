@@ -290,6 +290,10 @@ def crawl(limit: int | None = None) -> list[Product]:
             continue
         if BRAND_RE.search(old.get("name") or ""):     # 指定品牌但這次酒莊頁沒列（沒庫存）：拿掉
             continue
+        if not (old.get("extra") or {}).get("old_date"):     # 網頁上標「舊資料・日期」
+            seen = (load_state(SITE).get("fetched") or {}).get(m.group(2))
+            if seen:
+                old["extra"] = dict(old.get("extra") or {}, old_date=str(seen)[:10])
         out.append(Product(**{k: v for k, v in old.items() if k in Product.__dataclass_fields__}))
         kept += 1
     NOTE = (f"只更新指定 {len(WINERIES)} 個品牌的葡萄酒（酒莊頁 {len(todo)} 個酒款，有價格 {len(out) - kept} 個）；"
