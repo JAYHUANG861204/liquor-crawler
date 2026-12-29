@@ -25,7 +25,7 @@ NOT_LIQUOR = re.compile(r"開瓶器|酒杯|杯組|醒酒器|冰桶|酒架|禮袋
 # 酒櫃、醒酒器：品名上常寫容量（1840ml、28入），所以有容量也剔除，除非標了酒精濃度（例如路易十三 Decanter 40%）
 EQUIPMENT = re.compile(r"酒櫃|醒酒器|醒酒瓶|醒酒壺|杯\s*[\d.]*\s*ml\s*[x×]\s*\d|杯\s*[x×]\s*\d|試酒杯|水晶杯|杯墊|^BOHEMIA\b")  # 不用英文 wine cellar：很多酒莊叫 Wine Cellars
 # 飲料（不管有沒有容量都剔除）
-DRINK_NOT_ALCOHOL = re.compile(r"礦泉水|氣泡水|蘇打水|汽水|通寧水|碳酸水|可爾必思|無酒精|non-?alcoholic|0% alcohol|"
+DRINK_NOT_ALCOHOL = re.compile(r"能量飲料|red ?bull|礦泉水|氣泡水|蘇打水|汽水|通寧水|碳酸水|可爾必思|無酒精|non-?alcoholic|0% alcohol|"
                                r"mineral water|soda water|tonic water|sparkling water|ginger ale|\bwater$|"
                                r"(?<!酒)(萊姆汁|檸檬汁|石榴汁|柳橙汁|果汁|糖漿|香蜜)(?!.*(酒|沙瓦|調飲|highball|sour|chu))|\b(lemon|lime|grenadine|orange)\s+juice\b|\bsyrup\b", re.I)
 COMMON_ML = (50, 100, 180, 187, 200, 300, 330, 350, 375, 500, 700, 720, 750, 1000, 1500, 1750, 1800, 3000)
@@ -44,6 +44,9 @@ GENERIC_WORDS = set("""gift gifts set sets wine wines spanish french italian aus
 champagne chateau château domaine grand cru premier 1er diverse flavours flavors selection selections assorted mixed whisky whiskey spirits
 malvasia fina tempranillo cabernet sauvignon merlot pinot noir chardonnay riesling syrah shiraz red white rose rosé
 sparkling still dessert sweet dry fine rare old collection exclusive limited edition""".split())
+
+
+GENERIC_FIELD = {"威士忌禮盒", "葡萄酒禮盒", "香檳", "香檳產區", "果實酒", "法國餐酒", "膜拜酒", "艾碧斯"}
 
 
 def bad_brand(b: str | None) -> bool:
@@ -69,6 +72,25 @@ def name_from_image(url: str | None) -> str:
     if len(base) < 3 or not re.search(r"[\u3400-\u9fffA-Za-z]{2,}", base) or re.fullmatch(r"[\w-]{16,}", base):
         return ""
     return base
+
+
+GOODS = re.compile(r"酒杯|手工(水)?杯|吐桶|儲酒瓶|周邊|原廠贈品|積木文化|book series|《[^》]+》|擦拭巾|禮品 |帆布包|肩背包|polo\s*衫|無梗杯", re.I)
+WINE_WORD = re.compile(r"紅酒|白酒|粉紅酒|香檳|葡萄酒|cabernet|chardonnay|merlot|pinot|sauvignon|champagne|syrah|shiraz", re.I)
+SPIRIT_WORD = re.compile(r"whisk|威士忌|白蘭地|brandy|cognac|[干甘]邑|琴酒|\bgin\b|vodka|伏特加|高粱|陳高|金門|馬祖|白干|\brum\b|蘭姆|tequila|龍舌蘭|"
+                         r"marc|渣釀|grappa|大麴|大曲|茅台|五糧|baijiu|桶|cask|單一產區|白酒之王|xo|vsop|利口|liqueur|absinth|艾碧斯|度", re.I)
+STRONG = re.compile(r"威士忌|whisk(?:e)?y|cognac|[干甘]邑|vodka|伏特加", re.I)
+MILD = re.compile(r"奶|cream|利口|liqueur|highball|soda|調酒|罐|梅酒|cola|可樂|honey|apple|peach|蜂蜜|啤酒|beer|冰酒|紅酒|白酒|葡萄酒|沙瓦", re.I)
+
+
+def abv_makes_sense(name: str, abv: float) -> bool:
+    """濃度跟酒種對不上（紅酒 53%、威士忌 10%、野格 70%）＝抓到別的數字，寧可空白。"""
+    if WINE_WORD.search(name) and not SPIRIT_WORD.search(name):
+        return abv <= 23
+    if STRONG.search(name) and not MILD.search(name):
+        return abv >= (30 if re.search(r"vodka|伏特加", name, re.I) else 36)
+    if re.search(r"j[aä]germeister|野格", name, re.I):
+        return abv <= 45
+    return True
 
 
 def clean_product(p: dict) -> dict | None:
@@ -102,6 +124,11 @@ def clean_product(p: dict) -> dict | None:
         return None
     if EQUIPMENT.search(name) and not p.get("abv"):
         return None
+    if p.get("site") == "icheers":
+        if GOODS.search(name) and not re.search(r"雙杯|附\w{0,3}杯|\d+\s*ml", name, re.I):     # 酒杯、書、背包（酒款附杯的禮盒保留）
+            return None
+        name = re.sub(r"(?<=[a-zà-ÿ])SS(?=[a-zà-ÿ]|\b)", "ss", name)      # 網站把 ss 寫成 SS（GlaSSes、BaroSSa）
+        name = re.sub(r"^(.{8,60}?)\s+\1(?=\s)", r"\1", name)              # 酒莊名重複兩次
     if re.match(r"(原廠)?贈品", name):          # 贈品（不能單獨購買）
         return None
     if DRINK_NOT_ALCOHOL.search(name) or (p.get("extra") or {}).get("type") == "無酒精":
@@ -110,7 +137,9 @@ def clean_product(p: dict) -> dict | None:
 
     # 品牌
     field = ((p.get("extra") or {}).get("brand_field") or "").strip()
-    if field and not bad_brand(field):
+    if field in GENERIC_FIELD:           # 609 的「威士忌禮盒」「香檳」是分類，不是品牌
+        p["brand"] = brands.normalize(None, name)
+    elif field and not bad_brand(field):
         # 網站有給廠牌欄（夏朵）：只用廠牌欄，不拿品名對中文表（「高登特級園」是 Corton，不是 Gordon's）
         p["brand"] = brands.normalize(field, "")
     elif p["site"] in NAME_ONLY_BRAND or bad_brand(p.get("brand")):
@@ -120,8 +149,17 @@ def clean_product(p: dict) -> dict | None:
     if bad_brand(p["brand"]):
         p["brand"] = brands.normalize(None, re.sub(r"^[^\w㐀-鿿]+", "", name))
 
+    p["brand"] = re.sub(r"\s*產國.*$", "", p["brand"]).strip() or p["brand"]     # 夏朵「八海醸造 產國 日本新潟」
+
     # 容量
     v = p.get("volume_ml")
+    # iCheers 圖片網址寫了容量（…/VT2019/VL01500/…＝1.5L）：以前頁首的 750ml 被誤抓，用它校正
+    m = re.search(r"/VL(\d{5})/", p.get("image") or "") if p["site"] == "icheers" and v in (None, 750) else None
+    if m and 100 <= int(m.group(1)) <= 18000 and int(m.group(1)) != 750:
+        v = p["volume_ml"] = float({15001: 15000}.get(int(m.group(1)), int(m.group(1))))
+    m = re.search(r"[（(]\s*(\d(?:\.\d+)?)\s*L\s*[)）]", name)
+    if m and p["site"] == "my9":                 # 品名寫明 (1L)，網站容量欄卻填 700
+        v = p["volume_ml"] = float(m.group(1)) * 1000
     if v is None:
         v = p["volume_ml"] = parse_volume(name)
     if v is None:
@@ -134,6 +172,10 @@ def clean_product(p: dict) -> dict | None:
     # 濃度
     a = p.get("abv")
     if a is not None and not (0.5 <= a <= 72):
+        p["abv"] = None
+    elif a is not None and (not abv_makes_sense(name, a) or (
+            # DUTY ZERO 商品說明的「30%」多半是警語／範圍，不是這瓶酒的濃度（皇家禮炮、路易十三、格蘭菲迪都寫 30）
+            p["site"] == "hk" and a == 30 and not re.search(r"力[嬌娇]|liqueur|limoncino|伏特加", name, re.I))):
         p["abv"] = None
 
     # 價格

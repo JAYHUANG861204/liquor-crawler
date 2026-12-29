@@ -197,7 +197,10 @@ def offer_price(text: str):
     m = re.search(r"優惠價\s*(?:(\d{1,3})\s*(?:瓶|入|支))?\s*[:：]?\s*\$?\s*" + _NUM, text)
     if not m:
         return None, None
-    price = to_num(m.group(2).replace(" ", ""))
+    raw = m.group(2)
+    if " " in raw and len(re.sub(r"\D", "", raw.split()[0])) >= 4 and not re.search(r",\d{1,2}$", raw.split()[0]):
+        raw = raw.split()[0]      # 「$3000 112年…」：前面已是完整價格，後面是別的數字
+    price = to_num(raw.replace(" ", ""))
     if not price or price < 10:
         return None, None
     return price, (int(m.group(1)) if m.group(1) else None)

@@ -114,7 +114,7 @@ def parse_volume(text: str) -> Optional[float]:
     m = re.search(r"(\d+(?:\.\d+)?)\s*cl\b", t, re.I)
     if m:
         return float(m.group(1)) * 10
-    m = re.search(r"(\d+(?:\.\d+)?)\s*(l|lt|ltr|公升)\b", t, re.I) or re.search(r"(\d+(?:\.\d+)?)\s*公升", t)
+    m = re.search(r"(?<![\d.])(\d{1,2}(?:\.\d+)?)\s*(l|lt|ltr|公升)\b", t, re.I) or re.search(r"(\d+(?:\.\d+)?)\s*公升", t)
     if m:
         return float(m.group(1)) * 1000
     return None

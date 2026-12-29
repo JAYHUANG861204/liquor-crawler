@@ -185,6 +185,14 @@ def crawl(limit: int | None = None) -> list[Product]:
         s.close()
 
 
+def main_part(flat: str, name: str) -> str:
+    """只留主商品那一段。下方「立即詢價」之後是別的推薦酒（也寫會員價、濃度）：
+    要詢價、沒標價的商品以前會誤抓到推薦酒的價格（麥卡倫 30 年變 926 元）。"""
+    start = max(flat.rfind(name, 0, max(flat.find("容量規格"), flat.find("酒精濃度"), 0) or len(flat)), 0)
+    m = re.search(r"回上一頁|立即詢價", flat[start:])
+    return flat[start:start + m.start()] if m else flat[start:]
+
+
 def _meta(soup, prop):
     t = soup.find("meta", attrs={"property": prop}) or soup.find("meta", attrs={"name": prop})
     return t.get("content") if t else None
@@ -198,8 +206,9 @@ def parse_product(html: str, url: str) -> Product | None:
     name = clean(h1.get_text()) if h1 else title
     if not name:
         return None
-    text = soup.get_text("\n")
-    flat = clean(text)
+    for t in soup(["script", "style", "noscript"]):
+        t.decompose()
+    flat = main_part(clean(soup.get_text("\n")), name)
 
     def after(label_re):
         m = re.search(label_re + r"\s*[:：]?\s*(?:NT)?\$?\s*([\d,]+)", flat)

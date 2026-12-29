@@ -202,6 +202,9 @@ window.__imgFail=img=>{
   if(!img.dataset.alt&&/wine0222\.com\/+upload\//.test(u)){img.dataset.alt='1';img.src=/\/upload\/t_/.test(u)?u.replace(/\/upload\/t_/,'/upload/'):u.replace(/\/upload\//,'/upload/t_');return}
   const c=img.dataset.c;img.parentElement?.querySelector('.demo')?.remove();img.replaceWith(Object.assign(document.createElement('span'),{innerHTML:bottle(c)}))};
 
+window.__lbFail=img=>{   // 大圖：宸瀧的圖有縮圖、原圖兩種，載入失敗換另一種
+  const u=img.getAttribute('src')||'';if(img.dataset.alt||!/wine0222\.com\/+upload\//.test(u))return;
+  img.dataset.alt='1';img.src=/\/upload\/t_/.test(u)?u.replace(/\/upload\/t_/,'/upload/'):u.replace(/\/upload\//,'/upload/t_')};
 const fillSites=()=>{
   $('fSite').innerHTML='<option value="">全部網站</option>'+Object.values(SITES).map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('');
   const total=Object.values(SITES).reduce((a,x)=>a+(x.count||0),0);
@@ -220,10 +223,12 @@ const fillBrands=()=>{
   $('fBrand').innerHTML='<option value="">全部品牌</option>'+bs.map(b=>`<option>${esc(b)}</option>`).join('');
   $('fBrand').value=st.brand;
 };
+// 搜尋：不分大小寫、不管重音（moet 找得到 Moët），空格分開的每個字都要有（macallan 18）
+const fold=t=>String(t).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 const render=()=>{
-  const q=$('fQ').value.trim().toLowerCase(),only=$('fOnly').value;
+  const qs=fold($('fQ').value).split(/\s+/).filter(Boolean),only=$('fOnly').value;
   let rows=D.filter(r=>(!st.site||r.site===st.site)&&(!st.brand||r.brand===st.brand)
-    &&(!q||((r.brand||'')+' '+(r.name||'')).toLowerCase().includes(q))
+    &&qs.every(w=>(r._s??=fold((r.brand||'')+' '+(r.name||''))).includes(w))
     &&(only!=='promo'||r.promo_price!=null)&&(only!=='instock'||r.stock!=='缺貨'));
   if(sortK)rows.sort((a,b)=>{const x=sortVal(a,sortK),y=sortVal(b,sortK);if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;return(typeof x==='number'?x-y:String(x).localeCompare(String(y),'zh-Hant'))*sortDir});
   document.querySelectorAll('th[data-k]').forEach(th=>{if(th.dataset.k===sortK)th.setAttribute('aria-sort',sortDir>0?'ascending':'descending');else th.removeAttribute('aria-sort')});
@@ -267,7 +272,7 @@ const lbShow=i=>{
   if(!withImg.length)return;
   if(!withImg.includes(i))i=withImg[0];
   const r=VIEW[i],url=safeUrl(r.url);
-  $('lbImg').innerHTML=`<img src="${esc(safeUrl(r.image))}" alt="${esc(r.name)}" referrerpolicy="no-referrer" onerror="if(!this.dataset.alt&&/wine0222\.com\/+upload\//.test(this.src)){this.dataset.alt=1;this.src=/\/upload\/t_/.test(this.src)?this.src.replace(/\/upload\/t_/,'/upload/'):this.src.replace(/\/upload\//,'/upload/t_')}">`+(r._demo?'<span class="lb-demo">示意圖</span>':'');
+  $('lbImg').innerHTML=`<img src="${esc(safeUrl(r.image))}" alt="${esc(r.name)}" referrerpolicy="no-referrer" onerror="__lbFail(this)">`+(r._demo?'<span class="lb-demo">示意圖</span>':'');
   const hasP=r.promo_price!=null&&r.list_price!=null&&r.promo_price<r.list_price;
   $('lbInfo').innerHTML=`<b>${esc(r.brand)}・${esc(SITES[r.site]?.name||r.site)}</b><h3>${esc(r.name)}</h3>${r._demo?'<p class="lb-note">網站上好幾個商品共用這張照片，酒標上的年份或容量可能和這個商品不同。</p>':''}
     <div class="row">${r.volume_ml?`<span>${esc(r.volume_ml)} ml</span>`:''}${r.abv!=null?`<span>${esc(r.abv)}%</span>`:(NO_ABV_SITE.has(r.site)||r.extra?.no_abv)?'<span>酒精濃度：網站未標示</span>':''}

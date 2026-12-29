@@ -420,3 +420,41 @@ def test_changi_blocked_page():
     from crawler.sites.changi import blocked_text
     assert blocked_text("ERROR: The request could not be satisfied", "403 ERROR Request blocked.")
     assert not blocked_text("Wine & Spirits | iShopChangi", "HIBIKI 12 YEAR OLD 700ML 43% S$238.60")
+
+
+def test_ninecity_inquiry_only_product_has_no_price():
+    from crawler.sites.ninecity import parse_product
+    foot = "<div>回上一頁 酒品介紹 立即詢價 百樂門 Benromach 15年 會員價$2,256 53%</div>"
+    head = "<title>麥卡倫 30年 雙桶｜洋酒城 9City</title><h1>麥卡倫 The Macallan 30年 雙桶</h1><div>產區 酒精濃度 包裝 蘇格蘭 "
+    p = parse_product(head + "43% 盒裝 請加入會員才可詢價</div>" + foot, "https://www.9city.com.tw/product/P1")
+    assert p.list_price is None and p.promo_price is None and p.abv == 43
+    p = parse_product(head + "43% 盒裝 建議售價 $ 3,400 會員特價 $ 2,438 ( 700ml ) 容量規格 700ml</div>" + foot, "https://www.9city.com.tw/product/P1")
+    assert (p.list_price, p.promo_price, p.volume_ml) == (3400, 2438, 700)
+
+
+def test_icheers_volume_from_main_product():
+    from crawler.sites.icheers import parse_product
+    for v, ml in (("1.5L", 1500), ("375ml", 375), ("750ml", 750)):
+        h = f"<html><head><title>Penfolds Bin 9</title></head><body>暢銷酒款 750ml 2021<h2>Penfolds Bin 9</h2><div>2012 {v} #37520 定價 $ 2,960 酒窩價 $ 2,580</div></body></html>"
+        assert parse_product(h, "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/37520").volume_ml == ml
+
+
+def test_wine0222_price_followed_by_year():
+    from crawler.sites.wine0222 import offer_price
+    assert offer_price("優惠價：$3000 112 年雙十")[0] == 3000
+    assert offer_price("優惠價：$43 9")[0] == 439
+
+
+def test_abv_makes_sense():
+    from crawler.clean import abv_makes_sense as ok
+    assert not ok("奔富 Penfolds BIN389 卡貝納施赫 紅酒", 53)
+    assert not ok("格蘭利威 三桶熟成單一麥芽威士忌", 10)
+    assert not ok("野格利口酒 / Jagermeister", 70)
+    assert ok("金門皇家酒廠 白酒之王 三年陳高", 56) and ok("馬爹利 XO大香檳區", 40) and ok("古登卡露斯威士忌啤酒", 11.7)
+
+
+def test_icheers_volume_from_image_path():
+    from crawler.clean import clean_product
+    p = clean_product({"site": "icheers", "name": "Clos X Rouge 2019 紅酒", "brand": "Clos X", "volume_ml": 750.0, "abv": None, "list_price": 3000.0,
+                       "currency": "TWD", "image": "https://www.icheers.tw/fileserver/a/VT2019/VL01500/b.jpg", "url": "https://www.icheers.tw/iCheers/Wine/WineDetail/wine_detail/1"})
+    assert p["volume_ml"] == 1500

@@ -364,9 +364,12 @@ def parse_product(html: str, url: str) -> Product | None:
         if m:
             lp = to_num(m.group(1))
     vol = None
-    m = re.search(r"(\d{2,4})\s*ml\b", flat, re.I)
+    # 主商品的容量寫在商品編號前面：「2012 750ml #25213」「1.5L #37520」。
+    # 不能取第一個 ml：頁首「暢銷酒款」也寫 750ml，會讓大瓶裝、小瓶裝全部變成 750ml
+    pid = DETAIL_RE.search(url)
+    m = pid and re.search(r"(\d+(?:\.\d+)?)\s*(ml|cl|L)\s*#\s*" + pid.group(2) + r"\b", flat, re.I)
     if m:
-        vol = float(m.group(1))
+        vol = float(m.group(1)) * {"ml": 1, "cl": 10, "l": 1000}[m.group(2).lower()]
     abv = None
     m = re.search(r"酒精濃度\s*[:：]?\s*(\d{1,2}(?:\.\d+)?)\s*%", flat)
     if m:

@@ -14,7 +14,7 @@ ZH_EN = {
     "麥卡倫": "The Macallan", "格蘭利威": "The Glenlivet", "格蘭菲迪": "Glenfiddich",
     "百富": "The Balvenie", "格蘭傑": "Glenmorangie", "格蘭多納": "Glendronach",
     "波摩": "Bowmore", "拉弗格": "Laphroaig", "樂加維林": "Lagavulin", "雅柏": "Ardbeg",
-    "大摩": "The Dalmore", "蘇格登": "Singleton", "泰斯卡": "Talisker", "布萊迪": "Bruichladdich",
+    "大摩": "The Dalmore", "蘇格登": "Singleton", "泰斯卡": "Talisker", "布萊迪": "Bruichladdich", "布赫拉迪": "Bruichladdich", "皇家礼炮": "Royal Salute",
     "格蘭冠": "Glen Grant", "坎貝爾": "Campbeltown", "亞伯樂": "Aberlour", "慕赫": "Mortlach",
     "布坎南": "Buchanan's", "百齡罈": "Ballantine's", "三隻猴子": "Monkey Shoulder",
     "噶瑪蘭": "Kavalan", "金車": "Kavalan", "響": "Hibiki", "山崎": "Yamazaki", "白州": "Hakushu",
@@ -174,6 +174,16 @@ for _b in list(ZH_EN.values()) + EN_MULTI + EXTRA_CANON:
 
 
 ALIAS = {"chateaucheval": "Château Cheval Blanc", "chateauleovillelas": "Château Léoville Las Cases", "chateaucos": "Château Cos d'Estournel", "ocho8": "Ocho", "moetetchandon": "Moët & Chandon", "veuveclicquotponsardin": "Veuve Clicquot"}
+
+
+# 同一品牌的重音、連字號、大小寫寫法不同，統一成一種（下拉選單才不會出現兩個）
+for _b in ["KAH", "Roku", "Yu", "DITA", "Dr. Loosen", "St-Rémy", "Patrón", "Château d'Esclans", "Grant's", "Teacher's", "Piper-Heidsieck",
+           "Château Lafite Rothschild", "St. Germain", "Quinta do Noval", "Jacob's Creek", "Château Croizet-Bages", "Château de Camensac",
+           "Graham's", "Terrazas de los Andes", "Château Phélan Ségur", "Coup de Foudre", "Espolòn", "Angel's Envy", "Roe & Co",
+           "Flechas de los Andes", "Baker's", "Omar", "Wolfburn", "Luzhou Laojiao", "Château Lynch-Bages", "Château Cos d'Estournel",
+           "Vieux Château Certan", "Castelgiocondo", "Château Ducru-Beaucaillou", "Château La Mission Haut-Brion", "Château d'Yquem",
+           "Château Haut-Brion", "Seña", "Château Branaire-Ducru", "HdV"]:
+    ALIAS.setdefault(_ckey(_b), _b)
 
 
 def _canon(b: str) -> str:
