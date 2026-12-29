@@ -1,127 +1,21 @@
-2026-12-29 05:17:06,308 INFO ==== 酒條通 609 開始 ====
-2026-12-29 05:19:05,975 INFO 609 網站清單：11 種類、523 個品牌
-2026-12-29 05:21:34,404 INFO 609 品牌進度 100 / 523，累計 507 件
-2026-12-29 05:24:04,469 INFO 609 品牌進度 200 / 523，累計 915 件
-2026-12-29 05:26:44,049 INFO 609 品牌進度 300 / 523，累計 1601 件
-2026-12-29 05:29:15,432 INFO 609 品牌進度 400 / 523，累計 1852 件
-2026-12-29 05:31:46,754 INFO 609 品牌進度 500 / 523，累計 2046 件
-2026-12-29 05:32:23,739 INFO 609 用網站清單找到 2187 件
-2026-12-29 05:32:25,976 WARNING GET 失敗 (1/2) https://www.609.com.tw/Product/1: 404 Client Error: Not Found for url: https://www.609.com.tw/Product/1
-2026-12-29 05:32:29,856 WARNING GET 失敗 (2/2) https://www.609.com.tw/Product/1: 404 Client Error: Not Found for url: https://www.609.com.tw/Product/1
-2026-12-29 05:32:29,856 WARNING 609 商品頁失敗 https://www.609.com.tw/Product/1: 404 Client Error: Not Found for url: https://www.609.com.tw/Product/1
-2026-12-29 05:35:12,201 INFO 609 商品頁進度 100 / 600
-2026-12-29 05:38:02,677 INFO 609 商品頁進度 200 / 600
-2026-12-29 05:40:53,906 INFO 609 商品頁進度 300 / 600
-2026-12-29 05:43:51,195 INFO 609 商品頁進度 400 / 600
-2026-12-29 05:46:39,484 INFO 609 商品頁進度 500 / 600
-2026-12-29 05:49:24,493 INFO 609 商品頁進度 600 / 600
-2026-12-29 05:49:24,495 INFO 609 打開 600 個商品頁，取得酒精濃度 547 筆；全部有酒精濃度 2134 / 2187 筆
-2026-12-29 05:49:24,504 INFO ==== 酒條通 609 結束：ok 2187 筆，1938 秒 ====
-2026-12-29 05:49:24,504 INFO ==== iShopChangi 開始 ====
-2026-12-29 05:49:44,515 INFO changi 模式：Traveller（免稅）
-2026-12-29 05:51:22,580 INFO changi 跟上次比價：1099 件，中位數比例 1.00
-2026-12-29 05:52:03,260 INFO changi 打開 13 個商品頁，取得酒精濃度 13 筆
-2026-12-29 05:52:03,267 INFO ==== iShopChangi 結束：ok 1115 筆，159 秒 ====
-2026-12-29 05:52:03,267 INFO ==== DUTY ZERO 香港 開始 ====
-2026-12-29 05:52:20,921 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-29 05:52:22,428 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-29 05:52:23,934 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-29 05:52:25,438 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-29 05:52:26,948 INFO hk 已切換成「機場提貨」
-2026-12-29 05:52:30,821 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-29 05:52:32,326 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-29 05:52:33,832 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-29 05:52:35,337 INFO hk 關掉提示視窗：出發層 - 提貨點
-2026-12-29 05:52:36,840 INFO hk 目前在機場預購網站（機場提貨）
-2026-12-29 05:52:36,842 INFO hk 選單分類：威士忌、中國酒、葡萄酒、干邑、氈酒/其他酒類、威士忌、中國酒、葡萄酒、干邑、氈酒/其他酒類
-2026-12-29 05:54:25,647 INFO hk r.dutyzero.com.hk/showactivity/威士忌-21029：19 件
-2026-12-29 05:56:15,464 INFO hk r.dutyzero.com.hk/showactivity/中國酒-21032：22 件
-2026-12-29 05:58:04,973 INFO hk r.dutyzero.com.hk/showactivity/葡萄酒-21037：20 件
-2026-12-29 05:59:54,084 INFO hk er.dutyzero.com.hk/showactivity/干邑-21034：20 件
-2026-12-29 06:01:43,172 INFO hk tyzero.com.hk/showactivity/氈酒-其他酒類-21045：20 件
-2026-12-29 06:03:32,346 INFO hk utyzero.com.hk/showactivity/香檳-氣泡酒-21039：20 件
-2026-12-29 06:05:24,475 INFO hk order.dutyzero.com.hk/showactivity/32533：0 件
-2026-12-29 06:07:14,191 INFO hk order.dutyzero.com.hk/showactivity/59586：26 件
-2026-12-29 06:09:03,908 INFO hk order.dutyzero.com.hk/showactivity/59588：25 件
-2026-12-29 06:10:53,266 INFO hk order.dutyzero.com.hk/showactivity/59669：15 件
-2026-12-29 06:12:42,951 INFO hk order.dutyzero.com.hk/showactivity/57653：24 件
-2026-12-29 06:14:33,511 INFO hk .dutyzero.com.hk/showactivity/美酒優惠-59586：26 件
-2026-12-29 06:16:23,587 INFO hk utyzero.com.hk/showactivity/葡萄酒-香檳-59588：25 件
-2026-12-29 06:18:12,946 INFO hk .dutyzero.com.hk/showactivity/3倍積分-59669：15 件
-2026-12-29 06:18:18,530 INFO hk 打開 1 個商品頁，取得酒精濃度 192 筆
-2026-12-29 06:18:38,441 INFO hk 分類 384310：網站說有 485 件，累計 482 件
-2026-12-29 06:18:41,055 INFO hk 分類 384316：網站說有 120 件，累計 602 件
-2026-12-29 06:18:52,499 INFO hk 分類 384386：網站說有 442 件，累計 1040 件
-2026-12-29 06:18:55,432 INFO hk 分類 384350：網站說有 114 件，累計 1154 件
-2026-12-29 06:18:58,650 INFO hk 分類 384541：網站說有 138 件，累計 1292 件
-2026-12-29 06:19:00,318 INFO hk 分類 384430：網站說有 70 件，累計 1362 件
-2026-12-29 06:19:03,330 INFO hk 分類 1193403：網站說有 111 件，累計 1363 件
-2026-12-29 06:19:09,864 INFO hk 分類 1193421：網站說有 209 件，累計 1363 件
-2026-12-29 06:19:11,187 INFO hk 分類 1146215：網站說有 35 件，累計 1363 件
-2026-12-29 06:19:11,187 INFO hk 商品列表共 1363 件，其中酒類 1363 件
-2026-12-29 06:19:17,067 INFO hk 用商品列表取得 1363 件（有酒精濃度 1172 件）
-2026-12-29 06:19:17,186 INFO ==== DUTY ZERO 香港 結束：ok 1363 筆，1634 秒 ====
-2026-12-29 06:19:17,186 INFO ==== 買酒網 MY9 開始 ====
-2026-12-29 06:19:39,996 INFO ==== 買酒網 MY9 結束：ok 2501 筆，23 秒 ====
-2026-12-29 06:19:39,997 INFO ==== 夏朵 Chateaux 開始 ====
-2026-12-29 06:20:40,185 INFO 夏朵 開了 36 個列表頁，找到 11828 個商品
-2026-12-29 06:20:40,434 INFO 夏朵 這次打開 2000 個商品頁（其餘沿用上次）
-2026-12-29 06:22:53,336 INFO 夏朵 商品頁進度 100 / 2000
-2026-12-29 06:25:06,016 INFO 夏朵 商品頁進度 200 / 2000
-2026-12-29 06:27:22,168 INFO 夏朵 商品頁進度 300 / 2000
-2026-12-29 06:29:34,350 INFO 夏朵 商品頁進度 400 / 2000
-2026-12-29 06:31:50,596 INFO 夏朵 商品頁進度 500 / 2000
-2026-12-29 06:34:01,932 INFO 夏朵 商品頁進度 600 / 2000
-2026-12-29 06:36:12,550 INFO 夏朵 商品頁進度 700 / 2000
-2026-12-29 06:38:27,714 INFO 夏朵 商品頁進度 800 / 2000
-2026-12-29 06:40:38,621 INFO 夏朵 商品頁進度 900 / 2000
-2026-12-29 06:42:50,196 INFO 夏朵 商品頁進度 1000 / 2000
-2026-12-29 06:45:06,722 INFO 夏朵 商品頁進度 1100 / 2000
-2026-12-29 06:47:18,825 INFO 夏朵 商品頁進度 1200 / 2000
-2026-12-29 06:49:28,363 INFO 夏朵 商品頁進度 1300 / 2000
-2026-12-29 06:51:38,612 INFO 夏朵 商品頁進度 1400 / 2000
-2026-12-29 06:53:52,236 INFO 夏朵 商品頁進度 1500 / 2000
-2026-12-29 06:56:02,118 INFO 夏朵 商品頁進度 1600 / 2000
-2026-12-29 06:58:14,855 INFO 夏朵 商品頁進度 1700 / 2000
-2026-12-29 07:00:27,002 INFO 夏朵 商品頁進度 1800 / 2000
-2026-12-29 07:02:41,891 INFO 夏朵 商品頁進度 1900 / 2000
-2026-12-29 07:04:59,337 INFO 夏朵 商品頁進度 2000 / 2000
-2026-12-29 07:05:00,283 INFO 夏朵 12 筆沒有圖，借用同款酒其他年份的圖
-2026-12-29 07:05:00,342 INFO ==== 夏朵 Chateaux 結束：ok 11707 筆，2720 秒 ====
-2026-12-29 07:05:00,342 INFO ==== 宸瀧 開始 ====
-2026-12-29 07:05:04,433 INFO wine0222 找到 15 個酒類分類
-2026-12-29 07:06:57,607 INFO wine0222 找到 538 個品牌頁
-2026-12-29 07:22:07,419 WARNING GET 失敗 (1/2) https://www.wine0222.com/products/%E9%BE%8D%E8%88%8C%E8%98%ADTequila_NukuMezcal/1.htm: 507 Server Error: Insufficient Storage for url: https://www.wine0222.com/products/%E9%BE%8D%E8%88%8C%E8%98%ADTequila_NukuMezcal/1.htm
-2026-12-29 07:22:11,447 WARNING GET 失敗 (2/2) https://www.wine0222.com/products/%E9%BE%8D%E8%88%8C%E8%98%ADTequila_NukuMezcal/1.htm: 507 Server Error: Insufficient Storage for url: https://www.wine0222.com/products/%E9%BE%8D%E8%88%8C%E8%98%ADTequila_NukuMezcal/1.htm
-2026-12-29 07:22:11,448 WARNING wine0222 品牌頁失敗 https://www.wine0222.com/products/%E9%BE%8D%E8%88%8C%E8%98%ADTequila_NukuMezcal/1.htm：507 Server Error: Insufficient Storage for url: https://www.wine0222.com/products/%E9%BE%8D%E8%88%8C%E8%98%ADTequila_NukuMezcal/1.htm
-2026-12-29 07:22:12,741 WARNING GET 失敗 (1/2) https://www.wine0222.com/products/%E9%BE%8D%E8%88%8C%E8%98%ADTequila_818龍舌蘭/1.htm: 507 Server Error: Insufficient Storage for url: https://www.wine0222.com/products/%E9%BE%8D%E8%88%8C%E8%98%ADTequila_818%E9%BE%8D%E8%88%8C%E8%98%AD/1.htm
-2026-12-29 07:26:37,812 INFO wine0222 找到 2921 個商品
-2026-12-29 07:26:37,973 INFO wine0222 這次打開 800 個商品頁（其餘沿用上次）
-2026-12-29 07:29:54,886 INFO wine0222 商品頁進度 100 / 800
-2026-12-29 07:33:26,230 INFO wine0222 商品頁進度 200 / 800
-2026-12-29 07:36:41,381 INFO wine0222 商品頁進度 300 / 800
-2026-12-29 07:40:11,619 INFO wine0222 商品頁進度 400 / 800
-2026-12-29 07:43:31,906 INFO wine0222 商品頁進度 500 / 800
-2026-12-29 07:46:56,054 INFO wine0222 商品頁進度 600 / 800
-2026-12-29 07:50:18,041 INFO wine0222 商品頁進度 700 / 800
-2026-12-29 07:53:42,609 INFO wine0222 商品頁進度 800 / 800
-2026-12-29 07:53:44,774 INFO ==== 宸瀧 結束：ok 2921 筆，2924 秒 ====
-2026-12-29 07:53:45,835 INFO 清理完成：保留 31654 筆，剔除 169 筆（無效品名、促銷公告、非酒類、重複）
-2026-12-29 07:53:46,134 INFO 共 31654 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
-2026-12-29 07:53:46,397 INFO 品質檢查 609：2073 筆，嚴重問題 無
-2026-12-29 07:53:46,397 INFO 品質檢查 changi：1115 筆，嚴重問題 無
-2026-12-29 07:53:46,397 INFO 品質檢查 hk：1362 筆，嚴重問題 無
-2026-12-29 07:53:46,397 INFO 品質檢查 9city：1689 筆，嚴重問題 無
-2026-12-29 07:53:46,397 INFO 品質檢查 my9：2471 筆，嚴重問題 無
-2026-12-29 07:53:46,397 INFO 品質檢查 icheers：8340 筆，嚴重問題 無
-2026-12-29 07:53:46,397 INFO 品質檢查 chateaux：11683 筆，嚴重問題 無
-2026-12-29 07:53:46,397 INFO 品質檢查 wine0222：2921 筆，嚴重問題 無
-2026-12-29 07:53:46,680 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
-2026-12-29 07:57:09,497 INFO Excel 縮圖 1461 / 1500
-2026-12-29 07:57:24,119 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
+2026-12-29 09:48:53,789 INFO ==== 買酒網 MY9 開始 ====
+2026-12-29 09:49:15,246 INFO ==== 買酒網 MY9 結束：ok 2509 筆，21 秒 ====
+2026-12-29 09:49:17,308 INFO 清理完成：保留 31588 筆，剔除 30 筆（無效品名、促銷公告、非酒類、重複）
+2026-12-29 09:49:17,717 INFO 共 31588 筆 → /home/runner/work/liquor-crawler/liquor-crawler/docs/data/products.json
+2026-12-29 09:49:18,138 INFO 品質檢查 609：2072 筆，嚴重問題 無
+2026-12-29 09:49:18,138 INFO 品質檢查 changi：1115 筆，嚴重問題 無
+2026-12-29 09:49:18,138 INFO 品質檢查 hk：1362 筆，嚴重問題 無
+2026-12-29 09:49:18,138 INFO 品質檢查 9city：1689 筆，嚴重問題 無
+2026-12-29 09:49:18,138 INFO 品質檢查 my9：2479 筆，嚴重問題 無
+2026-12-29 09:49:18,138 INFO 品質檢查 icheers：8267 筆，嚴重問題 無
+2026-12-29 09:49:18,138 INFO 品質檢查 chateaux：11683 筆，嚴重問題 無
+2026-12-29 09:49:18,138 INFO 品質檢查 wine0222：2921 筆，嚴重問題 無
+2026-12-29 09:49:18,508 INFO 本機報表 → /home/runner/work/liquor-crawler/liquor-crawler/docs/report.html
+2026-12-29 09:52:40,206 INFO Excel 縮圖 1461 / 1500
+2026-12-29 09:53:03,490 INFO Excel → /home/runner/work/liquor-crawler/liquor-crawler/docs/products.xlsx
 
-=== 609（2073 筆）===
-  [可疑] 品牌未轉成英文: 1144 筆（55%）
+=== 609（2072 筆）===
+  [可疑] 品牌未轉成英文: 1125 筆（54%）
          克拉格摩爾 | 克拉格摩爾12年單一純麥威士忌700ml | 700.0 | 40.0 | 1124.0/899.0
          裸鑽 | 裸鑽初次雪莉桶調和威士忌700ml | 700.0 | 40.0 | 863.0/690.0
   [可疑] 沒有容量: 127 筆（6%）
@@ -155,12 +49,12 @@
          23rd Street Distillery | TWENTY THIRD STREET MULBERRY GIN 700ML | 700.0 | None | 48.0/None
 
 === hk（1362 筆）===
-  [可疑] 品牌未轉成英文: 90 筆（7%）
+  [可疑] 品牌未轉成英文: 86 筆（6%）
          芝華士 | 芝華士 12年調和蘇格蘭威士忌 1公升 x 2丨Chivas Regal 12 Year Old Blende | 1000.0 | None | 740.0/None
          芝華士 | 芝華士 18年調和蘇格蘭威士忌 1公升 x 2丨Chivas Regal 18 Year Old Blende | 1000.0 | None | 1980.0/None
   [可疑] 沒有容量: 9 筆（1%）
-         布赫拉迪 | 布赫拉迪 奧特摩 15.1威士忌 | Bruichladdich OCTOMORE 15. | None | None | 1350.0/1215.0
-         布赫拉迪 | 布赫拉迪21年單一麥芽威士忌 | Bruichladdich 21 Aged Years | None | None | 2168.0/1626.0
+         Bruichladdich | 布赫拉迪 奧特摩 15.1威士忌 | Bruichladdich OCTOMORE 15. | None | None | 1350.0/1215.0
+         Bruichladdich | 布赫拉迪21年單一麥芽威士忌 | Bruichladdich 21 Aged Years | None | None | 2168.0/1626.0
   [可疑] 品牌全大寫: 6 筆（0%）
          JING | JING 參茸勁酒 500毫升丨Shen Rong Jing Jiu 500ml | 500.0 | 38.0 | 288.0/None
          JING | JING 參茸勁酒 100毫升*6丨Shen Rong Jing Jiu 100ml*6 | 100.0 | 38.0 | 348.0/None
@@ -172,23 +66,23 @@
   [可疑] 品牌未轉成英文: 128 筆（8%）
          波米歐立．樂高 | 波米歐立．樂高 Bormioli Rocco Premium Decanter 1930ml | 1930.0 | None | 1500.0/1310.0
          巴素．海頓 | 巴素．海頓 Basil Hayden's 8年 波本威士忌 1L | 1000.0 | 40.0 | 1480.0/1177.0
+  [可疑] 沒有價格: 110 筆（7%）
+         Beefeater | 英人 Beefeater 琴酒 | 750.0 | 40.0 | None/None
+         Tanqueray | 坦奎利 Tanqueray 藍袍琴酒 | 700.0 | 41.3 | None/None
   [可疑] 沒有容量: 25 筆（1%）
          波夏 | 波夏 Port Charlotte 2001/2008 7年 艾雷大麥 PC7 | None | 61.0 | 43860.0/36497.0
          High West | 西高廠 High West 仲冬夜之夢 黑麥威士忌 | None | 49.3 | 4780.0/4377.0
-  [可疑] 品牌全大寫: 19 筆（1%）
-         DITA | DITA 法國 荔枝 香甜酒 | 700.0 | 21.0 | 650.0/580.0
-         OMAR | OMAR 波本桶 單一麥芽 | 700.0 | 46.0 | 1100.0/898.0
-  [可疑] 沒有價格: 4 筆（0%）
-         Royal Salute | 皇家禮炮 Royal Salute 21年 大師調和 | 700.0 | 40.0 | None/None
-         Royal Salute | 皇家禮炮 Royal Salute 21年 王者之鑽 | 700.0 | 40.0 | None/None
   [可疑] 品牌長度異常: 4 筆（0%）
          頂 | 法國 頂B級 特洛堡 聖愛美濃 特級葡萄酒 | 750.0 | 13.5 | 3450.0/2980.0
          頂 | 法國 頂A級 歐頌堡副牌 聖愛美濃 特級 紅葡萄酒 | 750.0 | 14.5 | 1580.0/1450.0
+  [可疑] 品牌全大寫: 3 筆（0%）
+         DITA | DITA 法國 荔枝 香甜酒 | 700.0 | 21.0 | 650.0/580.0
+         NO.3 | NO.3 No.3 英國 倫敦 琴酒 | 700.0 | 46.0 | 1450.0/1250.0
 
-=== my9（2471 筆）===
-  [可疑] 品牌未轉成英文: 186 筆（8%）
-         丹丘蒸餾所 | 丹丘蒸餾所 雪之窗琴酒 / Yuki No Mado Dry Gin | 500.0 | None | 1300.0/1150.0
-         天上夢幻 | 天上夢幻 小雪人濁酒 *季節限定 | 720.0 | None | 1080.0/890.0
+=== my9（2479 筆）===
+  [可疑] 品牌未轉成英文: 192 筆（8%）
+         獅誠酒業 | 台灣 獅誠酒業 孚茗系列「梵礹」正欉鐵觀音利口酒 / Lionest FUMING Van Yan Tea L | 700.0 | None | 1360.0/None
+         獅誠酒業 | 台灣 獅誠酒業 孚茗系列「赤嶼」高海拔台灣紅茶利口酒 / Lionest FUMING Red Islet H | 700.0 | None | 1360.0/None
   [可疑] 沒有價格: 132 筆（5%）
          Yamazaki | 山崎 西班牙橡木 續蘊桶藏版 / The Yamazaki Single Malt Whisky Refill | 700.0 | None | None/None
          Hibiki | 響 繁花京韻 2026限定版 / Hibiki Japanese Harmony Chiso Collabor | 700.0 | None | None/None
@@ -198,30 +92,33 @@
   [可疑] 品牌含數字: 9 筆（0%）
          James E. Pepper 1776 | 1776 波本威士忌 / James E. Pepper 1776 Straight Bourbon Whis | 750.0 | None | 1780.0/1525.0
          Codigo 1530 | 高帝高 1530 祖傳梅斯卡爾龍舌蘭 / Codigo 1530 Ancestral Mezcal | 750.0 | None | 7500.0/None
-  [可疑] 品牌全大寫: 6 筆（0%）
+  [可疑] 品牌全大寫: 7 筆（0%）
          CASS | CASS韓系啤酒(24罐) / CASS Fresh Lager Beer | 330.0 | None | 1000.0/936.0
          TOSO | TOSO 氣泡酒微甜 / Toso Moscato Spumante Dolce | 750.0 | None | 2700.0/2160.0
   [可疑] 沒有容量: 2 筆（0%）
          Tequila Rose | 龍舌蘭玫瑰草莓奶酒 / Tequila Rose Strawberry Cream | None | None | 650.0/620.0
          Fruko Schulz | 火焰艾碧斯 / Fruko Schulz Absinth Red | None | None | 1100.0/1030.0
 
-=== icheers（8340 筆）===
+=== icheers（8267 筆）===
   [可疑] 品牌未轉成英文: 2847 筆（34%）
-         澳洲老藤王酒莊 | The Standish Wine Company, "The Standish" BaroSSa Valle | 750.0 | None | 4500.0/3800.0
-         澳洲老藤王酒莊 | The Standish Wine Company, "The Standish" BaroSSa Valle | 750.0 | None | 4500.0/3800.0
+         澳洲老藤王酒莊 | The Standish Wine Company, "The Standish" Barossa Valle | 750.0 | None | 4500.0/3800.0
+         澳洲老藤王酒莊 | The Standish Wine Company, "The Standish" Barossa Valle | 750.0 | None | 4500.0/3800.0
   [可疑] 品牌長度異常: 45 筆（1%）
          Domaine Pierre-Yves Colin | Domaine Pierre-Yves Colin-Morey, Bourgogne Hautes-Cotes | 750.0 | None | 5250.0/4725.0
          A | Champagne A R Lenoble Grand Cru Blanc de Blancs 2012 A  | 750.0 | None | 4500.0/3825.0
-  [可疑] 沒有圖片: 23 筆（0%）
-         Montes | Montes周邊, Taita 三入樺木箱 NA 蒙帝斯酒莊 周邊.Taita 三入樺木箱 | 750.0 | None | 101500.0/None
-         Glenmorangie | Glenmorangie 周邊, 格蘭傑限量Polo衫 格蘭傑 周邊.格蘭傑限量Polo衫 | 750.0 | None | 800.0/None
+  [可疑] 沒有圖片: 21 筆（0%）
+         Château Cos d'Estournel | Chateau Cos d Estournel 2020 愛斯圖內堡 愛斯圖內一軍紅酒 | 750.0 | None | 179597.0/163270.0
+         Château Pape Clement | Château Pape Clement Chateau Pape Clement Rouge 1978 克萊 | 750.0 | None | 6359.0/5780.0
+  [可疑] 沒有價格: 3 筆（0%）
+         Buvons | Buvons Nature, (Buvons Nature 喝自然葡萄酒生活誌 No1:直擊心靈的滋與味) | 15000.0 | None | None/None
+         Buvons | Buvons Nature, (Buvons Nature 喝自然葡萄酒生活誌 No2:飄浮酵母花&台味下酒菜 | 15000.0 | None | None/None
 
 === chateaux（11683 筆）===
   [可疑] 沒有圖片: 262 筆（2%）
          Lafite Rothschild | Lafite Rothschild 拉菲堡(WE百大窖藏精選#1) 2015 | 750.0 | None | 36500.0/None
          Latour Third | Pauillac de Ch. Latour 拉圖三軍 2009 | 3000.0 | None | 74100.0/None
   [可疑] 品牌未轉成英文: 120 筆（1%）
-         三和酒造 產國 日本 | 臥龍梅(がりゅうばい) 純米吟醸 無濾過生貯原酒 | 1800.0 | None | 2550.0/None
+         三和酒造 | 臥龍梅(がりゅうばい) 純米吟醸 無濾過生貯原酒 | 1800.0 | None | 2550.0/None
          三諸杉 | 酒未來純米大吟釀 容量 / 720ml | 720.0 | None | 2700.0/None
   [可疑] 沒有價格: 81 筆（1%）
          Fonbel | Château de Fonbel 芳貝頂級酒堡紅酒 2016 | 750.0 | None | None/None
@@ -240,7 +137,7 @@
   [可疑] 沒有容量: 33 筆（1%）
          Suntory | 角瓶 巨角 調和威士忌禮盒 | None | 40.0 | 1288.0/None
          Kirin | 富士山麓Signature Blend限量威士忌禮盒 | None | None | 1545.0/None
-  [可疑] 品牌全大寫: 10 筆（0%）
+  [可疑] 品牌全大寫: 8 筆（0%）
          HINE | 御鹿 VSOP干邑白蘭地 | 700.0 | 40.0 | 2400.0/None
          SOUR3 | SOUR3沙瓦 蘋果風味 350ML(24入) | 350.0 | 3.0 | 1180.0/None
   [可疑] 品牌含數字: 3 筆（0%）
