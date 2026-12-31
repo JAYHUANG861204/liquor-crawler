@@ -69,13 +69,21 @@ class Fetcher:
                 self.use_browser = True
         return self._browser_html(url)
 
-    def _browser_html(self, url: str, scroll: bool = False) -> str:
+    def _browser_html(self, url: str, scroll: bool = False, retry: bool = True) -> str:
         if self.ctx is None:
             from ..browser import browser
             self._cm = browser()
             self.ctx = self._cm.__enter__()
         from ..browser import open_page, slow_scroll, scroll_and_more
-        page = open_page(self.ctx, url, wait_ms=1500)
+        try:
+            page = open_page(self.ctx, url, wait_ms=1500)
+        except Exception as e:  # noqa: BLE001
+            if not retry or "has been closed" not in str(e):
+                raise
+            log.warning("9city 瀏覽器被關閉，重新開啟再試一次")
+            self.close()
+            self.ctx = self._cm = None
+            return self._browser_html(url, scroll, retry=False)
         try:
             if scroll:
                 slow_scroll(page, max_steps=60)
@@ -86,7 +94,10 @@ class Fetcher:
 
     def close(self):
         if self._cm:
-            self._cm.__exit__(None, None, None)
+            try:
+                self._cm.__exit__(None, None, None)
+            except Exception:  # noqa: BLE001  瀏覽器已經自己關掉
+                pass
 
 
 def collect_links(s) -> list[str]:
