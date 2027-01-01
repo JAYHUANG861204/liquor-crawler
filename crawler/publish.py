@@ -60,8 +60,20 @@ def wait_unlocked(path: str, timeout_s: int = 180) -> None:
             time.sleep(3)
 
 
+def clear_stale_lock(max_age_s: int = 600) -> None:
+    """git 上次被中斷（關視窗、關機）會留下 index.lock，之後每次上傳都失敗。放超過 10 分鐘就刪掉。"""
+    p = os.path.join(ROOT, ".git", "index.lock")
+    try:
+        if time.time() - os.path.getmtime(p) > max_age_s:
+            os.remove(p)
+            print("  清掉上次中斷留下的 git 鎖定檔", flush=True)
+    except OSError:
+        pass
+
+
 def recover() -> None:
     """上次如果中途失敗（同步到一半），先清乾淨。只動資料檔，不動程式和 .venv。"""
+    clear_stale_lock()
     git("rebase", "--abort", check=False, quiet=True)
     git("merge", "--abort", check=False, quiet=True)
     git("checkout", "--", *DATA_FILES, check=False, quiet=True)
@@ -69,6 +81,7 @@ def recover() -> None:
 
 def sync_latest() -> None:
     """程式和資料都換成 GitHub 最新版（.venv、紀錄檔等本機檔案不受影響）。"""
+    clear_stale_lock()
     wait_unlocked("docs/products.xlsx")
     git("fetch", "origin", "main")
     git("reset", "--hard", "origin/main")
